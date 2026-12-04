@@ -1,0 +1,1100 @@
+OpenAI Codex v0.171.0
+--------
+workdir: /home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a21b4c-276a-7342-a384-b31b36b76465
+--------
+user
+Review the complete Indonesian academic assignment as an independent reader.
+Return findings only. Do not rewrite the paper and do not edit files.
+
+This is a second-round review of a revision. The lecturer gave oral feedback on 9 November 2026, recorded in `working/Training Need Assessment Forum Anak Desa Kejapanan/Masukan dosen 9 November 2026.working.md`: (1) re-sort the fishbone in Tabel 3.1C into Man, Material, Method categories, with village officials who dismiss younger people's input as a Man cause; (2) add a task analysis of the perangkat desa's duties and what each duty needs from the pengurus; (3) decide, after task and person analysis, whether the pengurus, the perangkat desa, or both need training, with the lecturer leaning toward involving the perangkat desa. The pre-revision version is at `/tmp/claude-1000/-home-suji-document-Zettelkasten/e1574951-3de4-432c-902f-ac87341cbbbc/scratchpad/tna-before.md`. Judge first whether the revision answers each of the three points faithfully and coherently, then review the whole document as below.
+
+## Assignment
+
+Course: Intervensi Komunitas (psychology, Universitas Negeri Malang). Task: fill the lecturer's "Format Training Need Assessment (TNA) Komunitas" template as a continuation of the group's earlier village assessment of Desa Kejapanan. The template is the only instruction. There is no separate rubric.
+
+- Lecturer template (DOCX): `/home/suji/document/college/intervensi komunitas/assignments/intervensi komunitas_format tna.docx`
+- Canonical assignment to review: `Training Need Assessment Forum Anak Desa Kejapanan.md` (in the parent folder of this working folder, i.e. `/home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas/`)
+- Prior assessment the TNA must continue: `Makalah Social Mapping Desa Kejapanan.md` in the same folder (sections 5.2, 6.4, and 7.4 hold the priority decision and the fishbone).
+
+## Evidence
+
+- Interview findings (anonymized record of a 94-minute group interview with three core Forum Anak members, 28 October 2026): `working/Training Need Assessment Forum Anak Desa Kejapanan/Wawancara pengurus Forum Anak.working.md`. The raw transcript is deliberately withheld because informants are minors who were promised anonymity. Treat the working note, including the "Klarifikasi Suji" section, as the field evidence.
+- Confirmed document decisions: `working/Training Need Assessment Forum Anak Desa Kejapanan/Keputusan dokumen.working.md`
+- Source ledger with article locators: `working/Training Need Assessment Forum Anak Desa Kejapanan/source-ledger.md`
+- Regulation transcript: `/home/suji/document/college/intervensi komunitas/sources/other/penyelenggaraan partisipasi anak melalui forum anak - (permen pppa nomor 3 tahun 2025, 2025)/penyelenggaraan partisipasi anak melalui forum anak - (permen pppa nomor 3 tahun 2025, 2025).md` (page markers `<!-- page N -->`).
+- Village vision page: https://sites.google.com/view/kantor-desa-kejapanan/profil-desa/visi-dan-misi
+
+## Deliberate choices (do not report these as errors unless they cause a real defect)
+
+- The extra table "Tabel 2.2 (lanjutan)" is a deliberate addition to answer point (2).
+- Table numbering (Tabel 3.1A to 3.1C, then 2.2, 2.3, 2.4) and the header "Gap dari Tabel 2.1A" are the lecturer's template text and are kept verbatim.
+- Only the interview and document study were done. Pembina and pendamping were not interviewed in the TNA stage, so their baseline is inferred and the document says so. Check that no claim about them goes beyond that evidence. No baseline questionnaire, FGD, or practice observation, and the document says so.
+- Training now has two participant groups (pengurus, and pembina/pendamping) plus a joint session. For the pengurus, scope is limited to organizational management, recruitment and regeneration, and actor literacy/advocacy. Program planning is deliberately deferred. Leadership training for any individual officer is deliberately excluded.
+- Children are never named. Adults Pak Eki and the village head role are named, consistent with the earlier makalah.
+- Citation style APA 7 in Indonesian. Regulations are cited by italic title and year. Page locators only for direct quotations.
+- The writer never uses semicolons or em dashes.
+
+## Evaluate
+
+1. Whether the document fulfills the template and each section performs its intended job.
+2. Whether the TNA follows logically from the prior assessment (priority issue, fishbone roots) and from the interview evidence.
+3. Whether claims follow from the cited evidence without overstating population, method, certainty, or causality. Check every regulation claim against the regulation transcript.
+4. Whether citations and references are accurate, complete, and mutually reconciled.
+5. Whether terminology and scope remain consistent across the identity table, 1.1, 1.2, 3.1A to 3.1C, 3.2, 3.3, and 3.4, in particular whether every KSA gap in 3.3 traces to 3.2 and lands in the training row of 3.4.
+6. Whether Indonesian sentences are logical, direct, clear, economical, formal, and precise.
+7. Whether exact passages exhibit formulaic model patterns such as repeated paragraph machinery, empty signposting, rephrased repetition, automatic closure, forced grouping, generic filler, or excessive structural polish.
+8. Whether anything could identify an individual child.
+
+For each finding, provide the exact location, the problem, evidence from the assignment or sources, why it matters, and the direction of a correction. Distinguish demonstrable defects from subjective preferences. Order findings by impact. If no material findings exist, say so in one line.
+
+2026-11-27T04:38:26.938153Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer resource_metadata=\"https://mcp.postman.com/.well-known/oauth-protected-resource/mcp\"" })
+codex
+I’ll check the revision against the lecturer’s three requests first, then trace the assignment’s claims and training decisions back to the template and evidence. I’ll keep the review read-only.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/usr/bin/bash -lc "pwd
+rg --files | rg 'Training Need|Social Mapping' 
+rg -n -i 'kejapanan|forum anak' /home/suji/.codex/memories/MEMORY.md
+cat 'Training Need Assessment Forum Anak Desa Kejapanan.md' | nl -ba" in /home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+ succeeded in 0ms:
+/home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+Training Need Assessment Forum Anak Desa Kejapanan.md
+Makalah Social Mapping Desa Kejapanan.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/review-findings-r2.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/review-run-r2.log
+working/Training Need Assessment Forum Anak Desa Kejapanan/review-prompt-r2.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/Masukan dosen 9 November 2026.working.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/review-triage.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/Wawancara pengurus Forum Anak.working.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/review-findings.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/review-run.log
+working/Training Need Assessment Forum Anak Desa Kejapanan/review-prompt.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/source-ledger.md
+working/Training Need Assessment Forum Anak Desa Kejapanan/Keputusan dokumen.working.md
+working/Makalah Social Mapping Desa Kejapanan/Gambar 4 - Fishbone Forum Anak Desa Kejapanan.png
+working/Makalah Social Mapping Desa Kejapanan/Makalah Social Mapping Desa Kejapanan.working.md
+working/Makalah Social Mapping Desa Kejapanan/review-triage-r2.md
+working/Makalah Social Mapping Desa Kejapanan/review-findings-r2.md
+working/Makalah Social Mapping Desa Kejapanan/review-run-r2.log
+working/Makalah Social Mapping Desa Kejapanan/review-prompt-r2.md
+working/Makalah Social Mapping Desa Kejapanan/Changelog revisi 16 Oktober 2026.md
+working/Makalah Social Mapping Desa Kejapanan/Gambar 3 - Power-Interest Grid Desa Kejapanan.png
+working/Makalah Social Mapping Desa Kejapanan/Gambar 2 - Actor Map Desa Kejapanan.png
+working/Makalah Social Mapping Desa Kejapanan/Gambar 1 - Peta Kecamatan Gempol.png
+working/Makalah Social Mapping Desa Kejapanan/build_fishbone.py
+working/Makalah Social Mapping Desa Kejapanan/fishbone.svg
+working/Makalah Social Mapping Desa Kejapanan/7.4 Sintesis Fishbone.working.md
+working/Makalah Social Mapping Desa Kejapanan/1.1 Latar Belakang.working.md
+working/Makalah Social Mapping Desa Kejapanan/review-triage.md
+working/Makalah Social Mapping Desa Kejapanan/review-findings.md
+working/Makalah Social Mapping Desa Kejapanan/review-run.log
+working/Makalah Social Mapping Desa Kejapanan/review-prompt.md
+working/Makalah Social Mapping Desa Kejapanan/4.5 Interpretasi Struktur Kuasa.working.md
+working/Makalah Social Mapping Desa Kejapanan/4.3 Power-Interest Grid.working.md
+working/Makalah Social Mapping Desa Kejapanan/1.2 Tujuan Asesmen.working.md
+     1	# FORMAT TRAINING NEED ASSESSMENT (TNA) KOMUNITAS
+     2	
+     3	| | |
+     4	|---|---|
+     5	| **Nama Kelompok / Mahasiswa** | Kelompok 1: Nizar Ardiyanto Dihan Priyatama (240811600550), Rafi Mahadika Sujianto (240811606606), Rafi Yusuf Novianto (240811610441) |
+     6	| **Desa / Komunitas Sasaran** | Forum Anak Desa Kejapanan, Kecamatan Gempol, Kabupaten Pasuruan |
+     7	| **Isu Prioritas Need Assessment (USG)** | Rendahnya keaktifan Forum Anak (skor APKL 17, skor USG 13). Dalam wujud paling konkretnya, forum belum pernah menjalankan program atas prakarsa dan keputusan sendiri |
+     8	| **Mitra / Kelompok Sasaran Pelatihan** | (1) Pengurus inti Forum Anak dan anggota yang masih bersekolah (SMP dan SMA). (2) Pembina dan pendamping Forum Anak, yaitu kepala desa, perangkat desa yang menjalankan peran pendamping, dan pendamping dari unsur mantan pengurus Karang Taruna |
+     9	
+    10	# 1. KESINAMBUNGAN DARI NEED ASSESSMENT DESA SEBELUMNYA
+    11	
+    12	## 1.1 Sintesis Hasil Need Assessment Sebagai Dasar TNA
+    13	
+    14	Asesmen sebelumnya memetakan Desa Kejapanan melalui *social mapping*, MAP, APKL, USG, dan fishbone. Dari lima masalah yang ditemukan, rendahnya keaktifan Forum Anak memperoleh skor tertinggi pada APKL dan USG sehingga ditetapkan sebagai isu kunci. Fishbone menelusuri masalah ini sampai ke tiga akar, yaitu forum yang dibentuk untuk status desa, forum yang tidak dibina dan dikelola setelah SK terbit, serta anak yang tidak memegang kendali atas kegiatan forum. Lingkungan desa yang belum menopang, seperti Karang Taruna yang stagnan, memperberat ketiga akar tersebut.
+    15	
+    16	Wawancara dengan pengurus inti Forum Anak pada tahap TNA memperjelas bagaimana akar-akar itu bekerja di dalam forum. Anggota direkrut melalui kegiatan *camping fun* tanpa mengetahui bahwa mereka akan dijadikan pengurus dan anggota Forum Anak. Sebagian RW bahkan mengenakan denda kepada RT yang tidak mengirim anak, sedangkan RW lain langsung menunjuk anak. Struktur dalam SK memuat jabatan dan divisi, tetapi pengurus tidak mengetahui tugas masing-masing, belum pernah mengadakan rapat pengurus tahun ini, dan tidak memiliki cara untuk menarik anggota baru. Sekitar separuh anggota sudah bekerja atau kuliah, sehingga forum menyusut tanpa regenerasi. Ketika ingin mengajukan kegiatan, pengurus menitipkan usulan melalui perantara dan tidak mengenali aktor desa yang sebenarnya pernah membuka ruang bagi mereka. Wawancara juga memperhalus rumusan kepala fishbone. Forum pernah merancang satu kegiatan, yaitu lomba anak pada festival Harmoni, tetapi kegiatan itu dibuat atas permintaan desa, dan jumlah lombanya berulang kali dipangkas oleh orang dewasa. Masalahnya karena itu lebih tepat dirumuskan sebagai forum yang belum pernah menjalankan program atas prakarsa dan keputusan sendiri.
+    17	
+    18	Sebagian dari masalah ini berkaitan dengan pengetahuan, keterampilan, dan sikap (KSA) pengurus, sehingga dapat ditangani melalui pelatihan. Pengurus belum memahami fungsi struktur organisasi dan ketentuan Forum Anak, belum berpengalaman menjalankan rapat, merekrut anggota secara sukarela, maupun menyiapkan seleksi pengurus berikutnya, dan belum mengenali aktor desa yang dapat mendukung forum. Namun, kesenjangan KSA tidak hanya ada pada anak. Orang dewasa yang seharusnya membina forum, termasuk perangkat desa, menempatkan anak terutama sebagai pembantu acara, memangkas rancangan lomba anak, dan tidak menindaklanjuti usulan forum. Ketentuan Forum Anak menetapkan bahwa pendamping di tingkat desa berasal dari perangkat pemerintah desa atau seseorang yang memenuhi syarat, dan pendamping harus mampu serta berkomitmen membangun kerja sama dengan anak (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Cara orang dewasa menanggapi prakarsa anak karena itu merupakan kebutuhan KSA, sehingga pembina dan pendamping juga menjadi sasaran pelatihan. Melatih pengurus saja akan menyiapkan anak untuk mengusulkan kegiatan kepada orang dewasa yang belum siap menerima usulan itu. Bagian lain dari masalah, yaitu ketiadaan anggaran, surat kegiatan yang tidak keluar, dan belum adanya kesepakatan pembinaan, berada pada kewenangan pemerintah desa. Bagian ini tidak dapat diselesaikan dengan pelatihan dan ditempatkan sebagai kebutuhan non-pelatihan pada bagian 3.4.
+    19	
+    20	## 1.2 Matriks Transisi: Hasil Need Assessment ke Fokus Pelatihan
+    21	
+    22	| Isu Prioritas (USG) | Akar Masalah Utama (Fishbone) | Alasan Memilih Pelatihan | Aset/Resources Desa (MAP) | Kelompok Sasaran Pelatihan |
+    23	|---|---|---|---|---|
+    24	| Rendahnya keaktifan Forum Anak Desa Kejapanan, yang belum pernah menjalankan program atas prakarsa dan keputusan sendiri | Tanpa pembinaan dan pengelolaan: struktur tidak berjalan dan regenerasi tidak ada. Anak tidak memegang kendali: kegiatan bergantung pada undangan orang dewasa, dan pengurus tidak tahu kepada siapa usulan harus disampaikan | Pengurus belum memahami fungsi struktur dan ketentuan Forum Anak, belum berpengalaman memimpin rapat, merekrut anggota, dan menyampaikan usulan, serta belum terbiasa berinisiatif. Ketiganya dapat ditingkatkan melalui pelatihan partisipatif. Pengurus juga menyatakan sendiri bahwa kebutuhan terpentingnya adalah penataan organisasi dan regenerasi | SK Forum Anak dengan perwakilan dari tiap RW, pendamping dari unsur mantan pengurus Karang Taruna, Pak Eki (Ketua Pokdarwis) yang pernah mengumpulkan dan meminta masukan anggota, status Desa Ramah Anak, perpustakaan desa, kafe desa, dan pendopo balai desa | Pengurus inti dan anggota Forum Anak yang masih bersekolah. Grid *power-interest* sebelumnya menempatkan Forum Anak secara sementara pada pengaruh rendah dan kepentingan rendah, dengan keaktifan lembaga sebagai proksi. Wawancara menunjukkan kepentingan pengurus inti lebih tinggi karena mereka menyatakan sanggup berkegiatan dan menginginkan regenerasi |
+    25	| Sama dengan di atas | Anak tidak memegang kendali dan tanpa pembinaan: orang dewasa menempatkan anak sebagai pembantu acara, rancangan anak dipangkas, usulan tidak ditindaklanjuti, dan pembinaan hanya tampak pada masa pembentukan | Cara pembina dan pendamping menanggapi prakarsa anak menyangkut pengetahuan tentang bentuk partisipasi anak, keterampilan memfasilitasi tanpa mengambil alih, dan sikap terhadap masukan anak. Ketiganya dapat dilatih. Tanpa perubahan di pihak ini, usulan pengurus yang sudah terlatih tetap dapat berhenti | Kepala desa sebagai pembina dengan dukungan pada masa pembentukan, Pak Eki sebagai penasihat kepala desa dengan pengaruh setara, pendamping yang kini lebih aktif merangkul forum, dan status Desa Ramah Anak | Kepala desa, perangkat desa yang menjalankan peran pendamping, dan pendamping dari unsur mantan pengurus Karang Taruna. Grid *power-interest* menempatkan kepala desa pada pengaruh tinggi dan kepentingan tinggi, sehingga keterlibatannya menentukan apakah hasil pelatihan pengurus dapat dijalankan |
+    26	
+    27	# 2. METODOLOGI TRAINING NEED ASSESSMENT (TNA) KOMUNITAS
+    28	
+    29	## 2.1 Metode dan Instrumen Pengumpulan Data TNA
+    30	
+    31	| Metode Pengumpulan Data | Tujuan Spesifik TNA | Informan / Subjek | Instrumen yang Digunakan | Waktu & Lokasi |
+    32	|---|---|---|---|---|
+    33	| Wawancara semi-terstruktur kelompok | Menggali kondisi forum, mengukur pengetahuan, keterampilan, dan sikap awal pengurus, serta menggali harapan tentang materi, metode, waktu, dan tempat pelatihan | Pengurus inti Forum Anak (n = 3): S, ISI NAMA INFORMANT SUJI LUPA, dan ISI NAMA INFORMANT SUJI LUPA | Pedoman wawancara | 28 Oktober 2026, Chance Cafe |
+    34	| Studi dokumen | Membandingkan kondisi forum dengan ketentuan penyelenggaraan Forum Anak, termasuk tugas pembina dan pendamping, serta arah pembangunan desa | SK Forum Anak Desa Kejapanan, *Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, visi dan misi Desa Kejapanan, laporan asesmen kelompok | Telaah dokumen | Oktober 2026 |
+    35	| Data asesmen sebelumnya (MAP) | Menyediakan latar tentang aktor, sumber daya, dan akar masalah desa | Kepala desa, Pak Eki, dan warga | Hasil wawancara dan observasi tahap MAP | Tahap asesmen sebelumnya, Desa Kejapanan |
+    36	
+    37	Informan ditulis dengan inisial, tanpa jabatan, untuk melindungi kerahasiaan anak. Kuesioner *baseline*, FGD, dan observasi praktik tidak dilakukan karena keterbatasan waktu dan jarak ke lokasi. Data KSA awal pengurus diambil dari wawancara. Informan merupakan pengurus yang paling aktif, sehingga data ini menggambarkan kondisi inti forum, bukan seluruh anggota. KSA anggota yang tidak diwawancarai belum diukur. Pembina dan pendamping juga tidak diwawancarai pada tahap TNA. Kondisi awal mereka disimpulkan dari keterangan pengurus, data MAP, dan ketentuan Forum Anak, sehingga perlu diperiksa langsung sebelum pelatihan.
+    38	
+    39	# 3. ANALISIS TNA MODEL OTP (ORGANIZATIONAL, TASK, PERSON) VERSI KOMUNITAS
+    40	
+    41	## 3.1 LEVEL ORGANISASI (Level Desa / Lembaga Komunitas)
+    42	
+    43	**Tabel 3.1A: Dukungan dan Kesiapan Desa / Kelompok Sasaran dalam Melakukan Pelatihan**
+    44	
+    45	| Dimensi Organisasi Komunitas | Kondisi Saat Ini di Desa | Tantangan / Hambatan Lingkungan | Implikasi Bagi Pelatihan |
+    46	|---|---|---|---|
+    47	| Kesesuaian dengan Tujuan Desa / Program RW | Misi desa memuat pembinaan lembaga kemasyarakatan dan peningkatan peran aktif kelembagaan pemuda dalam pembangunan (Pemerintah Desa Kejapanan, t.t.). Forum Anak sudah memiliki SK dan menjadi bagian dari status Desa Ramah Anak (Hidayatie, 2025) | Forum tidak memiliki anggaran khusus setelah pembentukan, dan surat kegiatan yang diajukan pengurus tidak keluar | Pelatihan dirancang berbiaya rendah dan menghasilkan rancangan struktur serta rekrutmen yang dapat diajukan kepada kepala desa sebagai pembina |
+    48	| Dukungan Tokoh & Relasi Kuasa (Actor Map) | Kepala desa berkedudukan sebagai pembina Forum Anak di tingkat desa (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Dukungannya tampak pada masa pembentukan, tetapi tidak tampak tahun ini. Pendamping berasal dari mantan pengurus Karang Taruna, dan sebagian sudah tidak aktif. Pak Eki pernah mengumpulkan anggota dan meminta masukan | Usulan pengurus berhenti di perantara. Orang dewasa memangkas rancangan anak dan lebih sering melibatkan anak sebagai pembantu acara. Pengurus menilai kepala desa sebagai pendukung utama dan tidak melihat Pak Eki sebagai aktor yang dapat membantu. Sebagian pengurus inti tidak aktif dan sulit dihubungi | Pak Eki dilibatkan sebagai jembatan menuju kepala desa, bukan sebagai pengganti pembina. Pembina dan pendamping menjadi peserta sesi tersendiri, bukan hanya pemberi izin. Pelatihan pengurus memuat sesi pemetaan aktor desa agar pengurus mengetahui kepada siapa usulan disampaikan |
+    49	| Ketersediaan Fasilitas & Sarana Desa | Pendopo balai desa, perpustakaan desa (Hidayatie, 2025), kafe desa, dan Lumbung sebagai tempat berkumpul yang disukai anak | Pendopo balai desa dinilai sempit dan panas. Ruang rapat desa disebut sebagai ruangan khusus yang tidak dapat dipakai untuk kegiatan forum | Pelatihan diadakan di tempat yang disukai anak atau di pendopo, dengan peralatan dibawa sendiri oleh tim |
+    50	| Norma Sosial, Budaya & Musim Kerja | Anak lebih sering dilibatkan sebagai pembantu acara desa atau tenaga dokumentasi. Rekrutmen dilakukan melalui penunjukan dan denda. Peserta bersekolah sampai hari Sabtu | Hari biasa hanya tersedia sore hari sepulang sekolah. Sebagian anggota sudah bekerja atau kuliah di luar desa. Waktu pembina dan pendamping mengikuti jam kerja pemerintah desa | Sesi pengurus dijadwalkan pada hari Minggu dalam beberapa sesi pendek, atau sore hari sepulang sekolah. Sesi pembina dan pendamping menyesuaikan jadwal pemerintah desa |
+    51	
+    52	**Tabel 3.1B: Pencapaian Visi, Misi, dan Target Pembangunan Desa / Kelompok Sasaran**
+    53	
+    54	| Visi, Misi, & Target Pembangunan Desa / Lembaga | Strategi / Program Kerja Desa yang Relevan (Hasil Need Assessment) | Target Ideal / Indikator Capaian Komunitas (Kondisi Ideal) | Kondisi Realita Saat Ini (Yang Sudah Tercapai) | Kesenjangan Organisasi / Komunitas (Gap Belum Tercapai) | Alat Pengumpul Data TNA |
+    55	|---|---|---|---|---|---|
+    56	| Visi desa "Maju Desanya Sejahtera Warganya" (Pemerintah Desa Kejapanan, t.t., bagian Visi Desa). Misinya mencakup penumbuhan peran serta masyarakat melalui pembinaan lembaga kemasyarakatan dan peningkatan peran aktif kelembagaan pemuda (Pemerintah Desa Kejapanan, t.t.). Forum Anak berfungsi sebagai sarana strategis bagi anak untuk berpartisipasi dalam pembangunan (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025) | Pembentukan Forum Anak dan status Desa Ramah Anak | Anggota ikut atas kesadaran sendiri tanpa paksaan. Pengurus berusia 12 sampai 17 tahun dan dipilih melalui seleksi administratif, substantif, dan wawancara. Struktur kepengurusan disusun melalui musyawarah anggota. Masa bakti pengurus paling lama dua tahun (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Forum menjalankan program yang diputuskan anak | Forum memiliki SK dengan sekitar 30-an nama, tetapi yang aktif hanya dua sampai empat pengurus inti. Anggota direkrut tanpa seleksi, sebagian melalui penunjukan atau denda. Pengurus mengira masa jabatannya lima tahun. Tahun ini belum ada rapat pengurus. Kegiatan yang dirancang forum baru satu, dibuat atas permintaan desa, dan jumlah lombanya dipangkas orang dewasa | Tidak ada mekanisme rekrutmen dan regenerasi. Struktur dalam SK tidak dijalankan. Forum belum menjalankan program atas prakarsa dan keputusan sendiri, dan kegiatannya bergantung pada undangan orang dewasa | Wawancara pengurus inti, studi dokumen (SK, peraturan, visi dan misi desa), data MAP |
+    57	
+    58	**Tabel 3.1C: Analisis Penyebab Permasalahan Komunitas (Adaptasi Fishbone ke OTP)**
+    59	
+    60	| Permasalahan Utama Komunitas (Gap dari Tabel 2.1A) | Analisis Penyebab Masalah (Kategori Adaptasi Fishbone Komunitas) | Penjelasan Simpulan Penyebab Masalah | Alat Pengumpulan Data |
+    61	|---|---|---|---|
+    62	| Forum Anak Desa Kejapanan belum pernah menjalankan program atas prakarsa dan keputusan sendiri | • **Man (Pengurus Forum Anak):** pengurus tidak mengetahui tugas masing-masing dan belum berpengalaman memimpin rapat maupun merekrut anggota. Sebagian pengurus inti sibuk bekerja dan sulit dihubungi, sedangkan pengurus yang masih bersekolah baru longgar pada hari Minggu. Komitmen pengurus yang tidak aktif rendah, dan pengurus lain enggan menegur mereka demi menjaga pertemanan.<br>• **Man (Perangkat Desa, Pembina, dan Pendamping):** orang dewasa di desa menempatkan diri sebagai pihak yang lebih tahu. Anak dilibatkan sebagai pembantu acara, jumlah lomba rancangan anak berulang kali dipangkas, dan usulan forum tidak ditindaklanjuti. Dukungan kepala desa hanya tampak pada masa pembentukan, dan sebagian pendamping tidak aktif.<br>• **Method (Metode/Program):** forum dibentuk agar SK terbit, bersamaan dengan status Desa Ramah Anak. Anak direkrut melalui *camping fun* tanpa mengetahui tujuannya, lalu ditetapkan melalui penunjukan atau denda tanpa seleksi. Tidak ada rapat rutin, data anggota, atau alur pengajuan kegiatan. Forum tidak memiliki otonomi untuk menyusun program sehingga kegiatannya berupa undangan membantu acara desa.<br>• **Material (Infrastruktur Desa):** tidak ada anggaran khusus maupun kas, dan surat kegiatan yang diajukan tidak keluar. Pendopo balai desa sempit dan panas, sedangkan ruang rapat desa tidak dapat dipakai forum.<br>• **Environment (Norma & Relasi):** anak lebih sering dipandang sebagai pembantu kegiatan orang dewasa. Karang Taruna belum terbentuk kembali sehingga forum tidak memiliki mitra kepemudaan, dan sebagian anggota sudah bekerja atau kuliah di luar desa. | Masalah bersumber pada kombinasi tiga hal. Pertama, pengurus belum memiliki pengetahuan dan pengalaman untuk menjalankan struktur, merekrut anggota baru, dan menyampaikan usulan kepada aktor yang tepat (Man pengurus). Kedua, pembina dan pendamping belum menjalankan peran memfasilitasi prakarsa anak, dan cara mereka memandang anak membuat forum tidak memiliki otonomi (Man perangkat desa dan Method). Ketiga, forum tidak didukung anggaran dan prosedur desa (Material). Hal pertama dan kedua menjadi sasaran pelatihan bagi dua kelompok peserta, sedangkan hal ketiga memerlukan intervensi non-pelatihan | Diagram fishbone laporan asesmen, wawancara pengurus inti, data MAP, studi dokumen |
+    63	
+    64	Kategori pada tabel ini mengikuti templat (*Man*, *Method*, *Material*, *Environment*). Akar dalam fishbone makalah tidak berubah, tetapi dipetakan ulang. "Dibentuk untuk status" masuk ke *Method*. "Tanpa pembinaan dan pengelolaan" terbagi ke *Man* (pembina dan pendamping), *Method* (tanpa rapat dan data anggota), dan *Material* (tanpa anggaran). "Anak tidak memegang kendali" terbagi ke *Man* (sikap orang dewasa) dan *Method* (forum tanpa otonomi). "Lingkungan desa yang belum menopang" menjadi *Environment*. Kategori *Man* dipisah menjadi dua karena penyebab dari pengurus dan dari orang dewasa memerlukan peserta pelatihan yang berbeda. Penyebab pada kelompok perangkat desa bersumber dari keterangan pengurus dan data MAP, bukan dari wawancara dengan perangkat desa sendiri.
+    65	
+    66	## 3.2 LEVEL TUGAS (Level Peran / Fungsi Komunitas)
+    67	
+    68	**Tabel 2.2: Analisis Kebutuhan Level Tugas (Role & Competency Analysis)**
+    69	
+    70	| Peran / Kelompok Sasaran Komunitas yang Bertanggung Jawab | Deskripsi Peran / Tugas Komunitas | Standar Kompetensi Ideal Komunitas (KSA Dibutuhkan) |
+    71	|---|---|---|
+    72	| Pengurus inti Forum Anak Desa Kejapanan | Memimpin rapat rutin, membagi tugas antardivisi, merekrut anggota baru secara sukarela, menyiapkan seleksi pengurus periode berikutnya bersama pendamping, dan menyampaikan usulan kegiatan kepada pendamping atau pembina | • **Pengetahuan (Knowledge):**<br>- Fungsi tiap jabatan dan divisi dalam struktur forum.<br>- Ketentuan keanggotaan sukarela, seleksi pengurus, dan masa bakti Forum Anak.<br>- Peran pembina, pendamping, dan tokoh desa yang dapat mendukung forum.<br><br>• **Keterampilan (Skill):**<br>- Memimpin rapat dan menyusun pembagian tugas.<br>- Merancang dan menjalankan rekrutmen anggota yang terbuka dan sukarela.<br>- Menyiapkan seleksi pengurus bersama pendamping.<br>- Menyusun dan menyampaikan usulan kegiatan kepada aktor yang tepat.<br><br>• **Sikap Kerja (Attitude):**<br>- Mampu memberi umpan balik kepada sesama pengurus dan tetap menjaga hubungan.<br>- Terbuka terhadap anggota baru dari semua dusun.<br>- Berinisiatif menyampaikan usulan tanpa menunggu undangan orang dewasa. |
+    73	| Anggota Forum Anak yang masih bersekolah | Menghadiri rapat, menjalankan tugas divisi, dan mengajak teman sebaya untuk bergabung | • **Pengetahuan (Knowledge):**<br>- Tujuan Forum Anak dan hak anak untuk berpartisipasi.<br>- Tugas divisi masing-masing.<br><br>• **Keterampilan (Skill):**<br>- Bekerja dalam tim dan mengajak teman sebaya.<br><br>• **Sikap Kerja (Attitude):**<br>- Rasa memiliki terhadap forum dan komitmen hadir. |
+    74	| Kepala desa sebagai pembina dan perangkat desa sebagai pendamping Forum Anak, bersama pendamping dari unsur mantan pengurus Karang Taruna | Pembina menetapkan Forum Anak, membentuk tim pengawas, serta membina dan menjamin pemenuhan hak anak dalam penyelenggaraan forum. Pendamping menyiapkan kepengurusan, meningkatkan kapasitas anak, memastikan tidak ada intervensi orang dewasa yang disuarakan oleh anak, menerima masukan anggota dan meneruskannya kepada pihak terkait, melakukan pemantauan dan evaluasi, serta memastikan pendanaan kegiatan forum (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025) | • **Pengetahuan (Knowledge):**<br>- Bentuk partisipasi anak, yaitu konsultatif, kolaboratif, dan dipimpin anak.<br>- Tugas pembina dan pendamping serta kode etik penyelenggaraan Forum Anak.<br>- Ketentuan keanggotaan, seleksi, dan masa bakti pengurus.<br><br>• **Keterampilan (Skill):**<br>- Memfasilitasi rapat dan rancangan anak tanpa mengambil alih keputusan.<br>- Menanggapi dan menindaklanjuti usulan forum dengan jawaban yang jelas.<br>- Mendampingi seleksi pengurus bersama anak.<br><br>• **Sikap Kerja (Attitude):**<br>- Terbuka terhadap masukan anak dan pemuda.<br>- Memandang anak sebagai pengambil keputusan dalam forum, bukan pembantu acara. |
+    75	
+    76	Tugas pembina dan pendamping saling bergantung dengan tugas pengurus. Tabel berikut memasangkan tugas pendamping dengan hal yang dibutuhkannya dari pengurus. Pasangan inilah yang menentukan materi pelatihan bagi kedua kelompok.
+    77	
+    78	**Tabel 2.2 (lanjutan): Keterkaitan Tugas Pembina dan Pendamping dengan Tugas Pengurus**
+    79	
+    80	| Tugas Pembina / Pendamping | Hal yang Dibutuhkan dari Pengurus | Materi Pelatihan Pengurus | Materi Pelatihan Pembina dan Pendamping |
+    81	|---|---|---|---|
+    82	| Menyiapkan kepengurusan dan seleksi pengurus | Data anggota, rancangan rekrutmen, dan kesiapan menjalankan seleksi | Rekrutmen sukarela dan simulasi seleksi pengurus | Ketentuan keanggotaan dan seleksi, serta cara mendampingi seleksi tanpa menunjuk |
+    83	| Menerima masukan anggota dan meneruskannya | Usulan kegiatan yang tertulis dan disampaikan langsung | Pemetaan aktor dan latihan menyusun serta menyampaikan usulan | Menanggapi usulan anak dan memberi jawaban yang jelas |
+    84	| Meningkatkan kapasitas anak dan memastikan tidak ada intervensi orang dewasa | Keputusan yang diambil melalui rapat dan musyawarah anggota | Simulasi rapat dan pembagian tugas | Bentuk partisipasi anak dan latihan memfasilitasi tanpa mengambil alih |
+    85	| Pemantauan, evaluasi, dan pendanaan | Catatan rapat, data anggota, dan usulan yang memuat kebutuhan kegiatan | Pencatatan rapat dan data anggota sebagai bagian dari struktur | Tidak dilatih. Pendanaan dan alur surat masuk kebutuhan non-pelatihan |
+    86	
+    87	## 3.3 LEVEL INDIVIDU (Level Peserta / KSA Gap Analysis)
+    88	
+    89	**Tabel 2.3: Analisis Kebutuhan Level Individu / Peserta Pelatihan**
+    90	
+    91	| Permasalahan Root Cause (Need Assessment) | Target Sasaran Peserta Pelatihan | KSA yang Dibutuhkan (Standar Ideal) | KSA yang Dimiliki Saat Ini (Kondisi Baseline) | Gap KSA / Kebutuhan Materi Pelatihan | Alat Pengumpul Data TNA |
+    92	|---|---|---|---|---|---|
+    93	| Struktur dalam SK tidak dijalankan. Pengurus tidak mengetahui tugas masing-masing dan tidak pernah rapat | Pengurus inti dan anggota yang masih bersekolah. Jumlah pastinya belum diketahui. Informan memperkirakan hanya sekitar sepertiga anggota dalam SK yang masih dapat diajak | • K: Paham fungsi tiap jabatan dan divisi.<br>• S: Mampu memimpin rapat dan membagi tugas.<br>• A: Mampu memberi umpan balik kepada sesama pengurus dan tetap menjaga hubungan. | • K: Tahu ada jabatan dan divisi dalam SK, tetapi tidak tahu tugasnya.<br>• S: Belum pernah mengadakan rapat pengurus tahun ini.<br>• A: Enggan menegur sesama pengurus yang tidak aktif demi menjaga pertemanan. | • K: Struktur organisasi dan uraian tugas tiap divisi.<br>• S: Simulasi rapat, pencatatan rapat, dan penyusunan pembagian tugas.<br>• A: Diskusi tentang membedakan pertemanan dan tanggung jawab organisasi, serta latihan memberi umpan balik. | Wawancara pengurus inti, studi dokumen SK |
+    94	| Tidak ada regenerasi. Anggota direkrut melalui penunjukan atau denda, dan sebagian sudah melewati usia sekolah | Sama dengan di atas | • K: Paham ketentuan keanggotaan sukarela, seleksi pengurus, dan masa bakti.<br>• S: Mampu merancang rekrutmen anggota yang terbuka dan menyiapkan seleksi pengurus bersama pendamping.<br>• A: Terbuka terhadap anggota baru dari semua dusun. | • K: Mengira masa jabatan lima tahun dan tidak mengetahui mekanisme seleksi.<br>• S: Belum pernah merekrut anggota.<br>• A: Keterbukaan terhadap anak dari dusun lain belum tergali. Informan sudah menginginkan regenerasi. | • K: Ketentuan penyelenggaraan Forum Anak tentang keanggotaan dan kepengurusan.<br>• S: Menyusun rancangan rekrutmen anggota dan bermain peran wawancara seleksi pengurus.<br>• A: Merumuskan rekrutmen yang menjangkau semua dusun dalam rencana tindak lanjut. | Wawancara pengurus inti, studi dokumen peraturan |
+    95	| Usulan kegiatan berhenti di perantara, dan pengurus tidak mengenali aktor yang dapat mendukung forum | Sama dengan di atas | • K: Paham peta aktor desa dan peran masing-masing.<br>• S: Mampu menyusun dan menyampaikan usulan kegiatan secara langsung.<br>• A: Berinisiatif menyampaikan usulan tanpa menunggu undangan orang dewasa. | • K: Menilai kepala desa sebagai pendukung utama dan tidak melihat peran Pak Eki.<br>• S: Menitipkan usulan melalui perantara.<br>• A: Menunggu undangan dari orang dewasa. | • K: Pemetaan aktor desa sederhana.<br>• S: Latihan menyusun usulan singkat dan mempresentasikannya kepada pembina dan pendamping pada sesi gabungan.<br>• A: Latihan menyampaikan usulan dan debat untuk membiasakan berinisiatif dan berargumen. | Wawancara pengurus inti, data MAP |
+    96	| Rancangan dan usulan anak diubah atau tidak ditindaklanjuti oleh orang dewasa, dan pembinaan berhenti setelah SK terbit | Kepala desa sebagai pembina, perangkat desa yang menjalankan peran pendamping, dan pendamping dari unsur mantan pengurus Karang Taruna. Jumlah dan nama perangkat yang ditugaskan sebagai pendamping belum diketahui | • K: Paham bentuk partisipasi anak serta tugas pembina dan pendamping.<br>• S: Mampu memfasilitasi rancangan anak dan menindaklanjuti usulan forum.<br>• A: Terbuka terhadap masukan anak dan memandang anak sebagai pengambil keputusan dalam forum. | Disimpulkan dari keterangan pengurus dan data MAP, belum diukur langsung.<br>• K: Pemahaman tentang bentuk partisipasi anak belum diketahui. Gagasan program forum datang dari kepala desa, yaitu sosialisasi ke SD, bukan dari anak.<br>• S: Surat kegiatan yang diajukan forum tidak keluar, dan tidak ada pembinaan tahun ini.<br>• A: Anak dilibatkan terutama sebagai pembantu acara dan dokumentasi, dan jumlah lomba rancangan anak berulang kali dipangkas. | • K: Bentuk partisipasi anak, tugas pembina dan pendamping, serta kode etik Forum Anak.<br>• S: Latihan memfasilitasi rapat anak dan menanggapi usulan, dipraktikkan pada sesi gabungan dengan pengurus.<br>• A: Diskusi kasus lomba anak festival Harmoni untuk merefleksikan perbedaan antara melibatkan anak dan memutuskan untuk anak. | Keterangan pengurus inti, data MAP, studi dokumen peraturan. Perlu dikonfirmasi melalui wawancara singkat dengan pembina dan pendamping sebelum pelatihan |
+    97	
+    98	Peserta pengurus menyatakan lebih menyukai permainan, diskusi kelompok berbasis masalah, dan debat dibandingkan ceramah. Ketiga bentuk ini dipakai sebagai metode utama dalam materi pengurus di atas. Kondisi *baseline* pengurus diambil dari pengurus inti, sehingga KSA anggota yang masih bersekolah perlu diperiksa pada awal pelatihan. *Baseline* pembina dan pendamping merupakan kesimpulan sementara dari sudut pandang anak dan data MAP. Kesimpulan ini dapat berubah setelah pembina dan pendamping ditanya langsung.
+    99	
+   100	## 3.4 Simpulan Analisis Kebutuhan TNA & Rekomendasi Intervensi
+   101	
+   102	**Tabel 2.4: Matriks Pemisahan Kebutuhan Pelatihan vs Non-Pelatihan**
+   103	
+   104	| Kategori Kebutuhan | Faktor Penyebab / Gap | Bentuk Intervensi Rekomendasi | Penanggung Jawab / Mitra Komunitas |
+   105	|---|---|---|---|
+   106	| 1. Kebutuhan Pelatihan (Training Needs) | Pengurus belum berpengalaman menjalankan struktur organisasi dan memberi umpan balik, belum memahami ketentuan keanggotaan dan seleksi pengurus, belum pernah merekrut anggota, dan belum mengenali aktor desa yang dapat mendukung forum. Pembina dan pendamping belum memfasilitasi prakarsa anak, menempatkan anak sebagai pembantu acara, dan belum menindaklanjuti usulan forum | Pelatihan partisipatif dalam tiga bagian. Pertama, sesi pengurus dalam beberapa pertemuan pendek pada hari Minggu: simulasi rapat, penyusunan uraian tugas, latihan memberi umpan balik, penyusunan rancangan rekrutmen dan rencana tindak lanjutnya, bermain peran seleksi pengurus, pemetaan aktor, latihan menyampaikan usulan, dan debat. Kedua, sesi pembina dan pendamping: bentuk partisipasi anak, tugas pendamping dan kode etik, serta diskusi kasus lomba festival Harmoni. Ketiga, sesi gabungan, tempat pengurus mempresentasikan rancangan rekrutmen dan usulan kegiatan kepada pembina dan pendamping, yang berlatih menanggapi dan menindaklanjutinya | Tim mahasiswa sebagai fasilitator, Pak Eki sebagai narasumber sesi pemetaan aktor dan penghubung untuk mengundang kepala desa |
+   107	| 2. Kebutuhan Non-Pelatihan (Non-Training Needs) | Belum ada kesepakatan pembinaan setelah SK terbit. Forum tidak memiliki anggaran, dan surat kegiatan tidak keluar. Sebagian pengurus inti tidak aktif. Rekrutmen awal tidak melalui seleksi dan tidak sepenuhnya sukarela | Kesepakatan pembinaan dengan kepala desa melalui Pak Eki, termasuk alur pengajuan kegiatan yang jelas. Penataan ulang kepengurusan, termasuk penggantian pengurus yang tidak aktif oleh perwakilan dari Kelompok Anak yang sama dengan persetujuan paling sedikit 50% dari keseluruhan pengurus. Pembentukan tim seleksi untuk pemilihan pengurus berikutnya. Kejelasan anggaran | Kepala desa sebagai pembina, pendamping Forum Anak, dan Pak Eki |
+   108	
+   109	Hasil analisis tugas dan individu menunjukkan bahwa pelatihan dibutuhkan oleh kedua pihak. Pengurus membutuhkan pelatihan untuk menjalankan struktur, merekrut anggota, dan menyampaikan usulan. Pembina dan pendamping membutuhkan pelatihan untuk menanggapi usulan itu tanpa mengambil alih keputusan anak. Ketentuan Forum Anak memberi dasar bagi keduanya. Pengurus dan anggota berhak memperoleh peningkatan kapasitas terkait hak anak, sedangkan pendamping bertugas menyiapkan kepengurusan, meningkatkan kapasitas anak, dan memastikan tidak ada intervensi orang dewasa yang disuarakan oleh anak (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Sesi gabungan dipilih karena kedua kesenjangan bertemu pada satu peristiwa, yaitu saat usulan anak sampai ke orang dewasa. Peraturan yang sama mengizinkan perubahan kepengurusan dalam masa jabatan apabila pengurus tidak aktif atau kegiatan forum tidak berjalan baik. Pengganti berasal dari Kelompok Anak yang sama, dan perubahan harus disetujui paling sedikit 50% dari keseluruhan pengurus (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Kesepakatan pembinaan tetap diusulkan sebagai syarat pendukung, karena pelatihan tidak dapat menciptakan anggaran atau alur surat. Kesepakatan itu juga menjadi jalan untuk menghadirkan kepala desa dalam sesi pembina. Apabila kepala desa tidak dapat hadir, sesi tersebut tetap dijalankan bersama pendamping.
+   110	
+   111	Perencanaan program belum dijadikan materi pelatihan. Forum yang belum memiliki struktur yang berjalan dan anggota baru belum dapat menjalankan program secara berkelanjutan, sehingga pelatihan perencanaan program lebih tepat diberikan setelah kepengurusan tertata.
+   112	
+   113	# Daftar Pustaka
+   114	
+   115	Hidayatie, A. (2025, 15 September). *Kejapanan-Gempol, desa ke-20 dinilai Lomba Kampung Pancasila: Harmoni warga dan 4 gereja*. JatimSatuNews. https://jatimsatunews.com/2025/09/kejapanan-gempol-desa-ke-20-dinilai.html
+   116	
+   117	Pemerintah Desa Kejapanan. (t.t.). *Visi dan misi*. Diakses 29 Oktober 2026, dari https://sites.google.com/view/kantor-desa-kejapanan/profil-desa/visi-dan-misi
+   118	
+   119	*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025 tentang Penyelenggaraan Partisipasi Anak melalui Forum Anak*. (2025). https://peraturan.bpk.go.id/Details/318209/permen-pppa-no-3-tahun-2025
+
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/usr/bin/bash -lc "rtk read 'working/Training Need Assessment Forum Anak Desa Kejapanan/Masukan dosen 9 November 2026.working.md' 'working/Training Need Assessment Forum Anak Desa Kejapanan/Keputusan dokumen.working.md' 'working/Training Need Assessment Forum Anak Desa Kejapanan/Wawancara pengurus Forum Anak.working.md' 'working/Training Need Assessment Forum Anak Desa Kejapanan/source-ledger.md'" in /home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+ succeeded in 0ms:
+# Working: Masukan dosen atas TNA (9 November 2026)
+
+Sumber: rekaman WhatsApp 4 menit 19 detik, `~/Downloads/WhatsApp Audio 2026-11-09 at 13.40.33.mp3`, transkrip Whisper di sebelahnya (`.txt`). Transkrip banyak salah dengar, terutama 00:00 sampai 00:40, sekitar 02:20, dan sekitar 02:50. "Perumahan" pada 01:25 adalah salah dengar untuk pengurus Forum Anak.
+
+## Masukan
+
+1. Fishbone (Tabel 3.1C) disusun ulang dengan kategori Man, Material, Method.
+   - Man, perangkat desa: kebanyakan orang tua, merasa lebih paham, masukan dari yang lebih muda sering ditepis.
+   - Man, pengurus: sibuk, mungkin tidak punya komitmen.
+   - Material: anggaran tidak ada.
+   - Method: kurang memberdayakan, forum tidak memiliki otonomi membuat program.
+2. Analisis tugas menjabarkan tugas perangkat desa (misalnya membuat anggaran) dan, untuk setiap tugas, apa yang dibutuhkan dari pengurus. Dari situ didapat materi pelatihan pengurus.
+3. Pelatihan dapat melibatkan perangkat desa juga, mungkin digabung. Setelah analisis tugas dan analisis individu, akan terlihat siapa yang perlu dilatih: pengurus, perangkat desa, atau keduanya.
+4. 00:00 sampai 00:40 tidak terbaca dengan baik. Kira-kira: masalahnya lebih dari sekadar pendampingan karena anak belum mencapai target.
+
+## Penerapan (27 November 2026)
+
+- 3.1C memakai Man (dipisah pengurus dan perangkat desa), Method, Material, Environment sesuai templat. Pemetaan dari empat akar makalah dijelaskan di bawah tabel.
+- 3.2 menambah baris pembina dan pendamping (Permen Pasal 7 ayat 2, Pasal 10 huruf a, Pasal 11 ayat 3) dan tabel lanjutan yang memasangkan tugas pendamping dengan kebutuhan dari pengurus.
+- 3.3 menambah baris pembina dan pendamping dengan baseline yang disimpulkan dari keterangan pengurus dan MAP, ditandai belum diukur langsung.
+- 3.4 menjadikan pelatihan tiga bagian: sesi pengurus, sesi pembina dan pendamping, sesi gabungan.
+- Sikap "merasa lebih paham" ditulis sebagai sikap orang dewasa yang menempatkan diri lebih tahu, dengan bukti lomba yang dipangkas dan usulan yang tidak ditindaklanjuti. Klaim usia tidak dipakai karena tidak ada data usia perangkat desa.
+# Working: Keputusan tingkat dokumen
+
+## Assignment context
+
+- Assignment: Format Training Need Assessment (TNA) Komunitas, lanjutan asesmen Desa Kejapanan.
+- Course: Intervensi Komunitas.
+- Instructions: templat dosen `/home/suji/document/college/intervensi komunitas/assignments/intervensi komunitas_format tna.docx`. Tidak ada rubrik terpisah.
+- Section owner: seluruh dokumen dikerjakan sekarang, tanpa pembagian per anggota.
+- Pendahulu: `Makalah Social Mapping Desa Kejapanan.md` (fishbone revisi, Bab 7) dan `Laporan Asesmen APKL, USG, dan Fishbone - Forum Anak Desa Kejapanan.md`.
+
+## Keputusan yang sudah dikonfirmasi
+
+1. Tidak ada kunjungan lapangan tambahan (Malang ke Pasuruan 2 sampai 3 jam).
+2. Metode TNA yang dilaporkan hanya yang benar-benar dilakukan: wawancara pengurus inti Forum Anak (28 Oktober 2026, Chance Cafe) dan studi dokumen (SK Forum Anak, laporan asesmen sebelumnya, Permen PPPA 3/2025, pemberitaan). Data MAP sebelumnya (wawancara kepala desa dan Pak Eki, observasi) dipakai sebagai latar. Tidak ada kuesioner baseline, FGD, atau observasi praktik.
+3. Baseline KSA diambil dari wawancara. Keterbatasan dicatat: informan adalah pengurus paling aktif, sehingga baseline menggambarkan inti forum, bukan anggota pasif.
+4. Akar "anak tidak memegang kendali" tetap berlaku. Dukungan kepala desa hanya pada masa pembentukan. Pak Eki adalah aktor bermanfaat yang tidak dikenali anak, diposisikan sebagai jembatan menuju kepala desa.
+5. Pengurus inti yang tidak aktif diperlakukan sebagai hambatan nyata, ditulis tanpa menyebut jabatan. Informan disebut I1, I2, dan I3 tanpa jabatan.
+6. Sasaran pelatihan: pengurus inti Forum Anak dan anggota yang masih bersekolah (SMP dan SMA). Anggota yang sudah bekerja atau kuliah tidak menjadi sasaran. Diperluas 27 November 2026: pembina dan pendamping (kepala desa, perangkat desa yang menjalankan peran pendamping, pendamping dari unsur mantan Karang Taruna) menjadi kelompok sasaran kedua.
+7. Kebutuhan pelatihan yang dianalisis: (1) manajemen organisasi, yaitu struktur, tugas divisi, dan rapat internal; (2) rekrutmen dan regenerasi dengan seleksi; (3) literasi aktor dan advokasi, yaitu mengenali aktor desa yang dapat mendukung forum (Pak Eki sebagai jembatan menuju kepala desa) dan menyampaikan usulan kepada mereka. Kepemimpinan individu pengurus tidak dijadikan sasaran pelatihan.
+8. Penempatan temuan di luar pelatihan: Pak Eki juga masuk Tabel 3.1A (baris dukungan tokoh) sebagai strategi pelibatan. Hambatan prosedural (surat desa tidak keluar, perantara, tidak ada anggaran, pengurus inti tidak aktif, belum ada kesepakatan pembinaan) masuk Tabel 2.4 sebagai kebutuhan non-pelatihan. Perencanaan program disebut di 3.4 sebagai kebutuhan yang ditunda sampai struktur dan anggota baru tersedia.
+9. Kepala masalah diperhalus setelah review: forum belum pernah menjalankan program atas prakarsa dan keputusan sendiri. Lomba anak pada festival Harmoni dibuat atas permintaan desa, dan jumlah lombanya berulang kali dipangkas orang dewasa (klarifikasi Suji, 29 Oktober 2026). Temuan review 2 sampai 11 yang valid diterapkan.
+
+10. Revisi atas masukan dosen 9 November 2026 (lihat `Masukan dosen 9 November 2026.working.md`): fishbone 3.1C memakai kategori templat, analisis tugas memuat pembina dan pendamping beserta keterkaitannya dengan tugas pengurus, dan pelatihan terdiri atas sesi pengurus, sesi pembina dan pendamping, serta sesi gabungan. Baseline pembina dan pendamping disimpulkan, belum diukur. Kesepakatan pembinaan, anggaran, dan alur surat tetap non-pelatihan.
+
+## Batas privasi
+
+Vault publik. Nama anak dan rincian yang diminta tidak disebarkan (aliran dana lomba Harmoni, cerita tentang pengurus tertentu) tidak masuk ke file kanonis maupun working.
+
+## Pertanyaan terbuka
+
+- Jumlah nama dalam SK (30 sampai 36). Suji mungkin memegang dokumen SK.
+# Working: Wawancara pengurus Forum Anak (28 Oktober 2026)
+
+## Status sumber
+
+- Rekaman: wawancara kelompok dengan pengurus inti Forum Anak Desa Kejapanan, 28 Oktober 2026 malam, di Chance Cafe **[cek ejaan]**, sekitar 94 menit.
+- Transkrip mentah (faster-whisper large-v3-turbo, belum dikoreksi) disimpan di luar vault: `~/Downloads/WhatsApp Audio 2026-10-28 at 21.25.35.txt`. Rentang 04:40 sampai 08:17 ditranskripsi ulang karena putaran berulang. Sekitar 04:44 sampai 05:10 tetap hilang.
+- Informan dijanjikan anonimitas, dan sebagian masih berusia anak. Vault ini publik. Catatan ini hanya memakai peran, bukan nama. Rincian yang diminta informan untuk tidak disebarkan tidak dicatat di sini.
+- Semua butir di bawah adalah bacaan awal atas transkrip yang banyak salah dengar. Butir bertanda **[cek]** menunggu konfirmasi Suji.
+
+## Informan
+
+- Tiga pengurus inti, disebut I1, I2, dan I3. Jabatan masing-masing sengaja tidak dicatat karena setiap jabatan dipegang satu orang.
+- Masih bersekolah (SMA kelas 12 dan SMK). Salah satu informan berasal dari Penanggungan. Seorang informan pernah ikut Forum Anak tingkat kecamatan dan kabupaten melalui rekrutmen bertes di kecamatan.
+
+## Temuan per tema
+
+### Pembentukan
+
+- Anak diminta mewakili tiap RW atau dusun (minimal dua anak) untuk ikut kegiatan *camping fun* sekitar Hari Anak (22 Juli 2025). Mereka tidak tahu akan dijadikan anggota Forum Anak. Pembentukan difasilitasi mahasiswa KKN UM.
+- Kepala desa awalnya menyebut kelompok ini "posyandu remaja", lalu namanya diganti menjadi Forum Anak (dikonfirmasi Suji).
+- Sekitar seminggu setelah pembentukan ada acara yang dianggap peresmian dengan bupati atau ibu bupati. Informan menyebut "10 Agustus", tetapi maknanya (tanggal SK atau pembentukan) tidak diketahui, sehingga tanggal ini tidak dipakai.
+- Alasan pembentukan yang dipahami informan: desa memperoleh status Desa Ramah Anak pada 2025, dan pembentukan dilakukan "biar ada SK-nya turun". Informan sendiri tidak yakin tentang status Desa Ramah Anak.
+- Pemilihan ketua dan wakil disampaikan oleh pembina tanpa proses yang jelas. Pengurus yang ditunjuk memimpin tidak punya pengalaman organisasi. Pengurus inti yang tidak aktif diperlakukan sebagai hambatan nyata dalam TNA, ditulis tanpa menyebut jabatan.
+
+### Keanggotaan dan regenerasi
+
+- SK memuat sekitar 30 sampai 36 nama **[cek angka]**. Yang aktif hanya dua sampai empat pengurus inti.
+- Batas usia yang disebut informan 10 sampai 18 tahun.
+- Sekitar separuh anggota sudah bekerja atau kuliah (sebagian di luar kota). Yang masih SMA hanya empat sampai lima orang, sisanya SMP. Diperkirakan hanya sepertiga yang masih dapat diajak.
+- Tidak ada rekrutmen maupun kriteria. RW menunjuk anak tanpa seleksi. Informan menilai regenerasi sebagai kebutuhan paling penting.
+
+### Struktur dan tata kelola internal
+
+- SK memuat ketua, wakil, dan divisi, tetapi pembagian tugas tidak jelas dan hierarki dirasakan kabur.
+- Tahun ini belum pernah ada rapat pengurus inti. Grup WhatsApp ada tetapi tidak aktif.
+- Masa jabatan dipahami lima tahun, mengikuti periode kepala desa **[cek]**.
+- Sebagian pengurus inti sulit dihubungi karena bekerja. Pengurus lain enggan menegur secara langsung demi menjaga pertemanan.
+- Tidak ada kas. Tidak ada anggaran khusus setelah pembentukan.
+- Untuk mengajukan kegiatan, forum memerlukan surat dari desa. Pengajuan disampaikan melalui perantara, bukan langsung kepada kepala desa, dan suratnya tidak keluar.
+
+### Pembina, pendamping, dan aktor sekitar
+
+- Pembina dan pendamping dipahami sebagai pihak yang sama, yaitu beberapa mantan pengurus Karang Taruna. Sebagian sudah tidak aktif. Satu pendamping kini lebih aktif merangkul forum.
+- Karang Taruna sendiri belum terbentuk resmi karena masa jabatan ketuanya habis. Musyawarah pemuda untuk membentuknya kembali dijadwalkan sekitar Sumpah Pemuda **[cek tanggal]**.
+- Kepala desa dinilai mendukung anak muda, sering mengirim ajakan melalui grup, dan pernah mendorong forum membuat program sendiri. Gagasan kepala desa: sosialisasi ke SD tentang keselamatan anak, bahaya gim, dan kenakalan remaja. Gagasan ini belum terlaksana.
+- Pak Eki (Pokdarwis) pernah mengajak anggota berkumpul dan meminta masukan.
+- Perangkat desa dan kasun di luar itu tidak dikenal dekat oleh informan.
+
+### Kegiatan selama ini
+
+- Sebagian besar kegiatan berupa diundang membantu acara desa: lomba 17-an, karnaval, festival Harmoni, *camping fun* kedua (mendampingi anak bimbel), sosialisasi di posyandu, dan *fashion show* bersama KKN. Peran forum sering hanya pendukung atau dokumentasi.
+- Program yang dirancang forum sendiri hanya satu, yaitu lomba anak pada festival Harmoni. Jumlah lomba dipangkas oleh orang dewasa dari rencana awal. Undangan disebar per dusun, tetapi hanya beberapa dusun yang datang **[rincian dana sengaja tidak dicatat]**.
+- Pernah ada konflik dengan mahasiswa KKN pada awal pembentukan yang membuat satu anggota pulang.
+
+### Kebutuhan pelatihan yang diungkapkan informan
+
+- **Materi:** keorganisasian, yaitu struktur dan pembagian divisi yang jelas, serta rekrutmen dan regenerasi dengan seleksi (tes, wawancara).
+- **Metode:** permainan, diskusi kelompok berbasis masalah, dan debat sebagai latihan berargumen. Ceramah murni kurang diminati.
+- **Waktu:** Minggu paling aman karena Sabtu masih sekolah. Hari biasa hanya mungkin sepulang sekolah **[cek jam]**.
+- **Tempat:** Lumbung, tempat favorit anak, pendopo balai desa (sempit dan panas, sedangkan ruang rapat desa disebut ruangan khusus yang tidak boleh dipakai, sekitar menit 86), posyandu, atau kafe desa.
+- **Motivasi:** informan senang berkumpul dan menyatakan sanggup, tetapi keberlanjutan bergantung pada "atasnya", yaitu pimpinan forum dan pihak di atas forum.
+
+## Klarifikasi Suji (29 Oktober 2026)
+
+- Dukungan kepala desa yang disebut informan berlaku pada tahun lalu, saat desa memutuskan membentuk Forum Anak. Tahun ini dukungan itu tidak tampak. Penilaian informan bahwa kepala desa "mendukung" dibaca sebagai kegagalan anak mengenali aktor yang benar-benar bermanfaat bagi forum, bukan sebagai bukti bahwa anak memegang kendali.
+- Aktor yang sebenarnya bermanfaat tetapi tidak dikenali anak adalah Pak Eki (Ketua Pokdarwis). Ia pernah mengumpulkan anggota dan meminta masukan, dan pengaruhnya setara kepala desa. Dalam TNA, Pak Eki diposisikan sebagai jembatan menuju kepala desa sebagai pembina formal, bukan pengganti.
+- Rekrutmen: kepala desa meminta setiap RW mengirim satu sampai dua anak untuk kegiatan *outbound* bernama *camping fun*. Setelah kegiatan, anak-anak itu dijadikan anggota Forum Anak. Sebagian RW mengenakan denda kepada seluruh RT apabila tidak ada anak yang dikirim, sedangkan RW lain langsung menunjuk anak.
+
+## Ketegangan dengan fishbone yang sudah ada
+
+- Akar "dibentuk untuk status" diperkuat langsung oleh pernyataan informan bahwa pembentukan dilakukan agar SK turun.
+- Akar "anak tidak memegang kendali" tetap berlaku (keputusan Suji). Dukungan kepala desa bersifat sesaat pada masa pembentukan. Anak juga belum mampu memetakan aktor desa yang dapat mendukung forum, sehingga pengajuan kegiatan berhenti di perantara.
+- Temuan baru yang belum ada di fishbone: anggota direkrut melalui kegiatan lain tanpa tahu akan dijadikan Forum Anak, sebagian dengan tekanan denda atau penunjukan, tanpa seleksi, dan sebagian besar anggota sudah melewati masa sekolah. Hambatan internal (pengurus inti tidak aktif, struktur kabur) memperberat akar yang sudah ada.
+# Source ledger: TNA Forum Anak Desa Kejapanan
+
+Permen = *Peraturan Menteri PPPA Nomor 3 Tahun 2025*, `/home/suji/document/college/intervensi komunitas/sources/other/penyelenggaraan partisipasi anak melalui forum anak - (permen pppa nomor 3 tahun 2025, 2025)/` (PDF asli dari peraturan.bpk.go.id, transkrip `.md` dengan penanda halaman).
+
+| ID | Klaim atau penggunaan | Sumber | Dukungan | Lokasi | Status |
+|---|---|---|---|---|---|
+| P1 | Kepala desa adalah pembina Forum Anak tingkat desa | Permen | Pasal 7 ayat (1) huruf a | hlm. 5 sampai 6 | verified |
+| P2 | Pengurus berusia 12 sampai 17 tahun, aktif atas kesadaran sendiri tanpa paksaan, bersedia ikut seleksi | Permen | Pasal 15 ayat (1) huruf a, d, e | hlm. 11 | verified |
+| P3 | Pengurus dan anggota berhak atas peningkatan kapasitas terkait hak anak | Permen | Pasal 15 ayat (2), Pasal 17 ayat (3) | hlm. 11 sampai 12 | verified |
+| P4 | Anggota terlibat atas kesadaran diri, tanpa paksaan, dengan persetujuan orang tua | Permen | Pasal 17 ayat (2) | hlm. 12 | verified |
+| P5 | Masa bakti pengurus paling lama dua tahun, dapat dipilih kembali satu kali | Permen | Pasal 14 ayat (7) | hlm. 11 | verified |
+| P6 | Seleksi pengurus: administratif, substantif, wawancara. Struktur disusun melalui musyawarah anggota | Permen | Pasal 22 ayat (1) huruf c, ayat (5) | hlm. 13 sampai 14 | verified |
+| P7 | Perubahan kepengurusan bila pengurus tidak aktif atau kegiatan tidak berjalan, disetujui paling sedikit 50% pengurus | Permen | Pasal 23 ayat (2) sampai (4) | hlm. 14 | verified |
+| P8 | Forum Anak sebagai sarana strategis partisipasi anak dalam pembangunan | Permen | Pasal 25 | hlm. 15 | verified |
+| P9 | Pendamping menyiapkan kepengurusan dan meningkatkan kapasitas anak | Permen | Pasal 11 ayat (3) huruf b dan butir lanjutan di hlm. 9 | hlm. 8 sampai 9 | verified |
+| P10 | Bentuk partisipasi anak: konsultatif, kolaboratif, dipimpin anak | Permen | Pasal 5 ayat (1) sampai (4) | hlm. 5 | verified |
+| P11 | Tugas pembina: menetapkan forum, membentuk tim pengawas, membina dan menjamin pemenuhan hak anak | Permen | Pasal 7 ayat (2) | hlm. 6 | verified |
+| P12 | Pendamping tingkat desa berasal dari perangkat pemerintah desa atau seseorang yang memenuhi syarat | Permen | Pasal 10 huruf a | hlm. 8 | verified |
+| P13 | Syarat pendamping: mampu dan berkomitmen membangun kerja sama dengan anak, memahami kode etik | Permen | Pasal 11 ayat (1) huruf b dan d | hlm. 8 | verified |
+| P14 | Tugas pendamping: memastikan tidak ada intervensi orang dewasa yang disuarakan anak, menerima masukan anggota dan meneruskannya, pemantauan dan evaluasi, memastikan pendanaan | Permen | Pasal 11 ayat (3) huruf g dan butir lanjutan | hlm. 8 sampai 9 | verified (hlm. 9 transkrip butir tanpa huruf) |
+| V1 | Visi "Maju Desanya Sejahtera Warganya", misi pembinaan lembaga kemasyarakatan dan peran aktif kelembagaan pemuda | Pemerintah Desa Kejapanan (t.t.), Google Sites desa | Bidang Sosial Ekonomi misi 5, Bidang Kebudayaan dan Kepemudaan misi 2. Situs tidak bertanggal dan periode misi tidak disebut | laman visi dan misi | verified, status resmi situs belum dipastikan |
+| H1 | Status Desa Ramah Anak dan perpustakaan desa | Hidayatie (2025) | Dipakai dan diverifikasi pada makalah social mapping | artikel | verified (makalah) |
+| W1 | Semua temuan lapangan tentang forum | Wawancara pengurus inti, 28 Oktober 2026 | Lihat `Wawancara pengurus Forum Anak.working.md` | rekaman 00:00 sampai 94:16 | Suji confirmed key points |
+
+exec
+/usr/bin/bash -lc "python - <<'PY'
+from zipfile import ZipFile
+import xml.etree.ElementTree as E
+p='/home/suji/document/college/intervensi komunitas/assignments/intervensi komunitas_format tna.docx'
+root=E.fromstring(ZipFile(p).read('word/document.xml'))
+for x in root.findall('.//{*}p'):
+ print(''.join(t.text or '' for t in x.findall('.//{*}t')))
+PY
+rg -n '"'^#|Hidayatie|pengaruh setara'"' 'Makalah Social Mapping Desa Kejapanan.md' | tail -90
+wc -l /tmp/claude-1000/-home-suji-document-Zettelkasten/e1574951-3de4-432c-902f-ac87341cbbbc/scratchpad/tna-before.md" in /home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+ succeeded in 0ms:
+FORMAT TRAINING NEED ASSESSMENT (TNA) KOMUNITAS
+
+Nama Kelompok / Mahasiswa:
+[Isi Nama Anggota Kelompok & NIM]
+Desa / Komunitas Sasaran:
+[Isi Nama Desa, Kecamatan, Kabupaten]
+Isu Prioritas Need Assessment (USG):
+[Isi Isu Utama yang Terpilih dari Hasil USG & Fishbone]
+Mitra / Kelompok Sasaran Pelatihan:
+[Misal: Kader Posyandu / Pengurus Karang Taruna / Anggota PKK / Dll.]
+1. KESINAMBUNGAN DARI NEED ASSESSMENT DESA SEBELUMNYA
+1.1 Sintesis Hasil Need Assessment Sebagai Dasar TNA
+[Petunjuk Pengisian: Jelaskan secara ringkas bagaimana TNA ini bersambung secara logis dari hasil Social Mapping dan Need Analysis yang telah dilakukan sebelumnya. Jelaskan mengapa bentuk intervensi yang dipilih adalah PELATIHAN (training) untuk mengatasi akar masalah tersebut, bukan intervensi non-pelatihan (seperti pembangunan fisik/infrastruktur atau advokasi kebijakan).]
+Berdasarkan hasil Need Assessment awal yang mencakup analisis pemetaan sosial (Social Mapping), identifikasi masalah dan sumber daya (MAP), penapisan isu (APKL & USG), serta analisis akar masalah (Fishbone Diagram), ditetapkan bahwa masalah prioritas utama membutuhkan penanganan pada tingkat kapasitas SDM dan perilaku masyarakat. Oleh karena itu, intervensi difokuskan pada program pelatihan (training). TNA ini disusun untuk mengidentifikasi kebutuhan belajar spesifik dari kelompok sasaran.
+1.2 Matriks Transisi: Hasil Need Assessment ke Fokus Pelatihan
+[Petunjuk Pengisian: Isi tabel berikut dengan mengambil data langsung dari laporan Need Assessment sebelumnya. Tabel ini membuktikan kesinambungan antara analisis masalah desa dan rancangan pelatihan.]
+Isu Prioritas (USG)
+Akar Masalah Utama (Fishbone)
+Alasan Memilih Pelatihan
+Aset/Resources Desa (MAP)
+Kelompok Sasaran Pelatihan
+[Tuliskan Isu Prioritas nomor 1 dari analisis USG sebelumnya]
+[Tuliskan akar masalah tingkat mikro/meso dari diagram Fishbone yang terkait kurangnya pengetahuan/keterampilan]
+[Uraikan mengapa masalah ini dapat diselesaikan melalui peningkatan Pengetahuan, Keterampilan, atau Sikap (KSA)]
+[Sebutkan aset manusia/sosial/fasilitas dari tabel MAP yang dapat mendukung pelatihan]
+[Sebutkan aktor/kelompok masyarakat dari Actor Map yang akan menjadi peserta]
+
+2. METODOLOGI TRAINING NEED ASSESSMENT (TNA) KOMUNITAS
+2.1 Metode dan Instrumen Pengumpulan Data TNA
+[Petunjuk Pengisian: Jelaskan metode yang digunakan mahasiswa untuk menggali kebutuhan pelatihan di lapangan. Karena ini konteks komunitas, gunakan pendekatan partisipatif.]
+Metode Pengumpulan Data
+Tujuan Spesifik TNA
+Informan / Subjek
+Instrumen yang Digunakan
+Waktu & Lokasi
+Wawancara Terstruktur / Kuisioner Baseline
+Mengukur tingkat pengetahuan & sikap awal peserta
+Calon Peserta Pelatihan (n=...)
+Panduan Wawancara / Lembar Angket Baseline
+[Tanggal/Lokasi]
+FGD Kebutuhan Belajar
+Gali harapan, kendala, dan gaya belajar warga
+Tokoh & Perwakilan Peserta
+Panduan Diskusi FGD TNA
+[Tanggal/Lokasi]
+Observasi Unjuk Kerja / Praktik
+Amati keterampilan riil warga saat ini dalam tugas terkait
+Kelompok Sasaran
+Lembar Ceklis Observasi Praktik
+[Tanggal/Lokasi]
+Studi Dokumen / Laporan Desa
+Melihat standar/prosedur atau data sekunder relevan
+Dokumen Desa / Posyandu / PKK
+Format Form Analisis Dokumen
+[Tanggal/Lokasi]
+
+3. ANALISIS TNA MODEL OTP (ORGANIZATIONAL, TASK, PERSON) VERSI KOMUNITAS
+Model OTP yang biasa digunakan dalam organisasi industri disesuaikan ke dalam konteks komunitas desa. Analisis dilakukan pada 3 tingkatan: (1) Tingkat Komunitas/Organisasi Desa, (2) Tingkat Peran/Tugas Komunitas, dan (3) Tingkat Individu/Peserta.
+3.1 LEVEL ORGANISASI (Level Desa / Lembaga Komunitas)
+Analisis level organisasi bertujuan memastikan bahwa pelatihan yang dirancang sejalan dengan arah pembangunan desa, didukung oleh struktur tata kelola desa, serta memanfaatkan aset/modal sosial yang ada.
+Tabel 3.1A: Dukungan dan Kesiapan Desa / Kelompok Sasaran dalam Melakukan Pelatihan
+Dimensi Organisasi Komunitas
+Kondisi Saat Ini di Desa
+Tantangan / Hambatan Lingkungan
+Implikasi Bagi Pelatihan
+Kesesuaian dengan Tujuan Desa / Program RW
+[Jelaskan apakah pelatihan mendukung program kerja Pemdes/PKK/Karang Taruna]
+[Ketersediaan anggaran desa atau program kerja yang berbenturan]
+[Bagaimana pelatihan disesuaikan dengan agenda desa]
+Dukungan Tokoh & Relasi Kuasa (Actor Map)
+[Dukungan dari Kades, RT/RW, Tokoh Agama, Tokoh Perempuan]
+[Potensi hambatan dari pihak tertentu / resistensi perubahan]
+[Strategi pelibatan tokoh untuk legitimasi pelatihan]
+Ketersediaan Fasilitas & Sarana Desa
+[Kondisi Balai Desa, POSYANDU, peralatan, jaringan listrik/internet]
+[Keterbatasan alat bantu visual atau tempat pertemuan]
+[Kebutuhan membawa peralatan sendiri / moda outdoor]
+Norma Sosial, Budaya & Musim Kerja
+[Kebiasaan warga, waktu luang (pagi/malam), musim panen/hajatan]
+[Kesibukan mata pencaharian warga pada jam tertentu]
+[Penentuan jadwal & durasi pelatihan yang fleksibel]
+
+Tabel 3.1B: Pencapaian Visi, Misi, dan Target Pembangunan Desa / Kelompok Sasaran
+Visi, Misi, & Target Pembangunan Desa / Lembaga
+Strategi / Program Kerja Desa yang Relevan (Hasil Need Assessment)
+Target Ideal / Indikator Capaian Komunitas (Kondisi Ideal)
+Kondisi Realita Saat Ini (Yang Sudah Tercapai)
+Kesenjangan Organisasi / Komunitas (Gap Belum Tercapai)
+Alat Pengumpul Data TNA
+[Diisi visi desa/lembaga sasaran, misal: 'Mewujudkan Desa Sehat Bebas Stunting melalui Posyandu Aktif']
+[Diisi program desa hasil Need Assessment, misal: 'Program Pendampingan Gizi Ibu Hamil & Balita oleh Kader']
+[Diisi indikator ideal, misal: '100% Balita tertimbang rutin, cakupan pemantauan gizi terdata digital, 0 kasus baru']
+[Diisi realita lapangan, misal: '60% Balita tertimbang, pencatatan masih manual di buku, kader belum mampu konseling']
+[Diisi Gap, misal: '40% Balita belum terpantau rutin, sistem data gizi manual terlambat, kader kurang percaya diri']
+[Dokumen Laporan MAP, Dokumen RKPDes, Wawancara Kepala Desa/Ketua Posyandu, Observasi Posyandu]
+
+Tabel 3.1C: Analisis Penyebab Permasalahan Komunitas (Adaptasi Fishbone ke OTP)
+Permasalahan Utama Komunitas (Gap dari Tabel 2.1A)
+Analisis Penyebab Masalah (Kategori Adaptasi Fishbone Komunitas)
+Penjelasan Simpulan Penyebab Masalah
+Alat Pengumpulan Data
+[Diisi masalah utama dari USG/Fishbone, misal: 'Rendahnya Efektivitas Pemantauan Gizi Balita oleh Kader Posyandu']
+• Man (Individu/Kader): Pengetahuan kader tentang modul gizi baru masih minim.• Method (Metode/Program): Belum ada SOP penyuluhan yang terstruktur.• Material (Infrastruktur Desa): Alat ukur antropometri terbatas & belum ada media edukasi menarik.• Environment (Norma & Relasi): Norma warga menganggap stunting takdir; dukungan pemdes belum optimal.
+[Simpulan: Masalah utama bersumber pada kombinasi lemahnya keterampilan teknik kader (Man/Method) serta minimnya media edukasi dan kesadaran warga (Material/Environment).]
+[Diagram Fishbone Laporan Need Assessment, FGD Kader & Tokoh Desa, Observasi Kegiatan Posyandu]
+
+3.2 LEVEL TUGAS (Level Peran / Fungsi Komunitas)
+Analisis level tugas mengidentifikasi standar standar kompetensi ideal yang dibutuhkan oleh pemangku peran komunitas (misal: Kader, Pengurus Karang Taruna, Aparat Desa) agar dapat menjalankan fungsi pemecahan masalah di desa.
+Tabel 2.2: Analisis Kebutuhan Level Tugas (Role & Competency Analysis)
+(Disesuaikan dari Format Tabel OTP Corporate: Deskripsi Tugas & Pengetahuan, Keterampilan, Sikap Kerja Dibutuhkan)
+Peran / Kelompok Sasaran Komunitas yang Bertanggung Jawab
+Deskripsi Peran / Tugas Komunitas
+Standar Kompetensi Ideal Komunitas (KSA Dibutuhkan)
+[Isi peran sasaran, misal: 'Kader Posyandu Desa X / Pengurus Karang Taruna']
+[Isi deskripsi tugas ideal, misal: 'Melakukan penimbangan balita presisi, melakukan pencatatan gizi, dan memberikan konseling psikoedukasi gizi kepada ibu balita saat Posyandu']
+• Pengetahuan (Knowledge):  - Pemahaman standar tumbuh kembang balita & tanda stunting.  - Prinsip komunikasi persuasif & empati.• Keterampilan (Skill):  - Keterampilan teknik pengukuran antropometri presisi.  - Keterampilan memfasilitasi konseling & penyuluhan kelompok.• Sikap Kerja (Attitude):  - Ramah, sabar, proaktif, dan tidak menghakimi warga.
+
+3.3 LEVEL INDIVIDU (Level Peserta / KSA Gap Analysis)
+Analisis level individu membandingkan kondisi riil pengetahuan, keterampilan, dan sikap (KSA) peserta saat ini (*baseline*) dengan standar ideal, sehingga ditemukan kesenjangan (*Gap KSA*) yang akan menjadi materi pelatihan.
+Tabel 2.3: Analisis Kebutuhan Level Individu / Peserta Pelatihan
+(Disesuaikan dari Format Tabel OTP Corporate: Permasalahan, Target Peserta, KSA Dibutuhkan vs KSA Dimiliki vs Gap KSA)
+Permasalahan Root Cause (Need Assessment)
+Target Sasaran Peserta Pelatihan
+KSA yang Dibutuhkan (Standar Ideal)
+KSA yang Dimiliki Saat Ini (Kondisi Baseline)
+Gap KSA / Kebutuhan Materi Pelatihan
+Alat Pengumpul Data TNA
+[Masalah spesifik, misal: 'Kader canggung dan kesulitan menyampaikan edukasi gizi secara persuasif kepada ibu balita']
+[Kelompok peserta, misal: 'Kader Posyandu RW 01 - RW 04 (Jumlah: 15 Orang)']
+• K: Paham konsep MPASI Sehat.• S: Mampu teknik micro-counseling.• A: Percaya diri & komunikatif.
+• K: Tahu konsep umum MPASI tapi membingungkan.• S: Belum pernah latihan micro-counseling.• A: Canggung & ragu saat ditanya warga.
+• K: Edukasi MPASI gizi seimbang.• S: Simulasi & Roleplay micro-counseling empati.• A: Latihan membangun percaya diri kader.
+[Kuesioner Baseline KSA, FGD Kader, Observasi Praktik Posyandu]
+
+3.4 Simpulan Analisis Kebutuhan TNA & Rekomendasi Intervensi
+Tidak seluruh gap dapat diselesaikan dengan pelatihan. Mahasiswa wajib menggolongkan mana masalah yang menjadi domain **Kebutuhan Pelatihan (Training Needs)** dan mana yang merupakan **Kebutuhan Non-Pelatihan (Non-Training Needs)**.
+Tabel 2.4: Matriks Pemisahan Kebutuhan Pelatihan vs Non-Pelatihan
+Kategori Kebutuhan
+Faktor Penyebab / Gap
+Bentuk Intervensi Rekomendasi
+Penanggung Jawab / Mitra Komunitas
+1. Kebutuhan Pelatihan (Training Needs)
+Defisit Pengetahuan, Keterampilan, atau Sikap (KSA) pada kader/warga.
+Pelatihan Partisipatif, Workshop Praktis, Roleplay, & Simulasi Komunitas.
+Tim Mahasiswa Psikologi & Fasilitator Desa
+2. Kebutuhan Non-Pelatihan (Non-Training Needs)
+Keterbatasan alat fisik, insentif, regulasi desa, atau sarana infrastruktur.
+Advokasi Kebijakan Desa, Pengadaan Media Edukasi, Pemasangan Banner, atau Rintangan Usulan RKPDes.
+Pemerintah Desa, Tokoh Masyarakat, & Pengurus Lembaga Desa
+
+1:# Asesmen Social Mapping dan Need Analysis Desa
+3:## Desa Kejapanan
+13:# 1. Pendahuluan
+15:## 1.1 Latar Belakang
+19:Tuntutan tersebut menjadi nyata di Desa Kejapanan, Kecamatan Gempol, Kabupaten Pasuruan. Desa ini dihuni 21.545 jiwa dalam 7.897 kepala keluarga (Pemerintah Desa Kejapanan, 2026), dan dalam pemberitaan Camat Gempol menyebut Kejapanan sebagai desa dengan penduduk terbanyak di Kabupaten Pasuruan (Hidayatie, 2025). Penduduk sebanyak itu tidak dikelola dalam satu lapisan. Wilayah desa terbagi atas 12 dusun, 27 RW, dan 152 RT (Pemerintah Desa Kejapanan, 2026). Sebagian besar penduduk menggantungkan penghasilan pada lapangan usaha industri pengolahan. Desa ini juga memiliki produk unggulan berupa Kampung Pia, peternakan bebek atau itik, industri keset, dan batik Sumolewo (Badan Pusat Statistik [BPS] Kabupaten Pasuruan, 2024). Dengan skala dan susunan seperti ini, tidak ada satu sudut pandang yang cukup untuk memahami desa secara utuh.
+21:Desa Kejapanan juga aktif dalam berbagai program pemerintah. Pada 2024, desa ini dibina BPS Kabupaten Pasuruan melalui Program Pembinaan Statistik Sektoral Desa Cinta Statistik atau Desa Cantik (BPS Kabupaten Pasuruan, 2024). Pada 2025, Kejapanan dinilai dalam Lomba Kampung Pancasila Kabupaten Pasuruan. Dalam penilaian itu, kepala desa memaparkan sejumlah capaian, antara lain status Desa Ramah Anak sejak Juli 2025, Festival Kebangsaan Kampung Pancasila yang digelar setiap Agustus, status *zero stunting*, dan jumlah Nomor Induk Berusaha (NIB) pelaku UMKM yang terbanyak di Kabupaten Pasuruan (Hidayatie, 2025). Capaian dan status tersebut memberi gambaran awal yang berguna. Namun, dokumen perencanaan Desa Cantik sendiri mencatat bahwa pengelolaan dan penyimpanan data desa belum optimal dan sebagian data hanya dimiliki serta diketahui oleh beberapa personel (BPS Kabupaten Pasuruan, 2024). Data sekunder tentang desa ini karena itu perlu dilengkapi dengan data yang dikumpulkan langsung di lapangan.
+27:## 1.2 Tujuan Asesmen
+41:## 1.3 Identitas Umum Desa
+53:# 2. Metodologi Asesmen
+55:## 2.1 Desain dan Strategi Pengumpulan Data
+63:| Telaah dokumen | Validasi profil dan tren | Kecamatan Gempol Dalam Angka 2023 (BPS Kabupaten Pasuruan, 2023), statistik Desa Cantik 2024 (BPS Kabupaten Pasuruan, 2024), proposal pemerintah desa (Pemerintah Desa Kejapanan, 2026), serta pemberitaan JatimSatuNews (Hidayatie, 2025) dan Pawarta Jawa Timur (Sutrisno, 2026) | 5 sumber | Data BPS tahun 2022 dan 2024, berita 15 September 2025 dan 20 Januari 2026, proposal pemerintah desa 21 Agustus 2026 |
+67:## 2.2 Komposisi Partisipan
+77:## 2.3 Keterbatasan Metodologis
+83:# 3. Gambaran Desa dan Analisis Demografi
+85:## 3.1 Profil Wilayah
+96:## 3.2 Struktur Penduduk
+110:# 4. Analisis Aktor dan Relasi Kuasa
+112:## 4.1 Identifikasi Aktor
+130:## 4.2 Actor Map
+140:## 4.3 Power-Interest Grid
+169:## 4.5 Interpretasi Struktur Kuasa
+183:# 5. MAP: Pemetaan Resources dan Problem
+185:## 5.1 Inventarisasi Sumber Daya
+190:| Sosial | Kerukunan lintas agama, hubungan antarwarga, gotong royong, jaringan 27 RW dan 152 RT, serta jaringan sosial berbasis keluarga | Warga, tokoh agama, RT/RW | Terbuka bagi masyarakat. Jaringan sosial dapat mendukung mobilisasi warga | Hubungan sosial relatif kuat dan didukung kegiatan bersama seperti Festival Kebangsaan Kampung Pancasila | Wawancara, observasi, dan Hidayatie (2025) |
+192:| Fisik/infrastruktur | Kantor desa, Pasar Kejapanan, SDN Kejapanan I, II, dan V, perpustakaan desa, jalan desa, akses jalur provinsi, serta akses jaringan tol di kawasan Gempol | Pemerintah desa/pemerintah kabupaten dan pengelola masing-masing fasilitas | Terbuka bagi warga | Aksesibilitas relatif baik karena dekat dengan pusat Kecamatan Gempol (±1 km) dan didukung jaringan jalan utama. Sarana kebencanaan masih dalam proses pengajuan | Observasi, wawancara, Hidayatie (2025), dan Pemerintah Desa Kejapanan (2026) |
+194:| Ekonomi/finansial | Industri rumahan pia di Kampung Pia Warurejo, sentra bebek dan telur asin, keset, batik, ecobrick, pasar, tanah kas desa, kafe desa, hidroponik, dan APBDes | Pelaku usaha rumah tangga dan pemerintah desa | Terbuka bagi warga, dengan akses modal dan jejaring pemasaran yang bervariasi | Produk telah dipasarkan hingga luar daerah. Kapasitas modal berbeda antarpelaku usaha. Kafe desa dan hidroponik belum terkelola optimal | Observasi, BPS Kabupaten Pasuruan (2024), Hidayatie (2025), dan Pemerintah Desa Kejapanan (2026) |
+197:## 5.2 Inventarisasi Masalah
+201:| 1. Rendahnya keaktifan dan keberfungsian Forum Anak sebagai wadah partisipasi anak, meskipun secara kelembagaan sudah terbentuk. | Anak di Desa Kejapanan, pengurus dan pendamping Forum Anak | Wawancara dan observasi, informasi mengenai Forum Anak dan status Desa Ramah Anak (Hidayatie, 2025) |
+202:| 2. Stagnasi peran Karang Taruna sebagai organisasi kepemudaan desa. | Pengurus dan anggota Karang Taruna serta pemuda Desa Kejapanan | Wawancara dan observasi, pemberitaan mengenai kegiatan Karang Taruna (Hidayatie, 2025) |
+207:# 6. Prioritas Masalah: APKL dan USG
+209:## 6.1 Analisis APKL
+217:| A         | 5      | Forum Anak sudah terbentuk, tetapi belum pernah menjalankan program. Kondisi ini sedang terjadi dan ditemukan melalui wawancara dan observasi. Kesenjangan ini menonjol karena, menurut pernyataan kepala desa dalam pemberitaan, Kejapanan berstatus Desa Ramah Anak sejak Juli 2025 (Hidayatie, 2025).                                                              |
+228:| P         | 4      | Karang Taruna seharusnya menjadi penggerak kegiatan kepemudaan desa. Pemberitaan menyebut kegiatan seperti bimbingan belajar gratis oleh Karang Taruna (Hidayatie, 2025), tetapi temuan lapangan menunjukkan program kerjanya tidak berjalan. Kesenjangan antara citra resmi dan kondisi lapangan ini memperjelas masalahnya. |
+263:## 6.2 Matriks Skoring APKL
+275:## 6.3 Matriks Skoring USG
+344:## 6.4 Konsolidasi Keputusan Prioritas
+366:# 7. Analisis Fishbone
+373:## 7.4 Sintesis Fishbone
+377:Tiga kategori diperlakukan sebagai akar masalah karena ketiganya berada dalam jangkauan forum dan pembinanya. Kategori pertama memperlihatkan forum yang dibentuk untuk status. Forum Anak Desa dipaparkan sebagai capaian desa, berdampingan dengan status Desa Ramah Anak (Hidayatie, 2025), tetapi pembentukannya berhenti pada penerbitan SK. Kategori kedua, tanpa pembinaan dan pengelolaan, menjelaskan mengapa forum tidak bergerak setelah SK terbit. Menurut temuan lapangan kelompok, pendamping dari pemerintah desa dan SDN Kejapanan V memang ada, tetapi pendampingan itu belum terencana. Kelompok juga tidak menemukan kejelasan anggaran, data anggota, maupun evaluasi, dan regenerasi pengurus tidak berjalan. Padahal, peraturan tentang Forum Anak menempatkan forum sebagai wadah partisipasi anak yang dibina oleh pemerintah dan menugaskan pendamping untuk memantau, mengevaluasi, serta memastikan pendanaan kegiatannya (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Kelompok menduga kedua kategori ini saling menguatkan: forum yang dibentuk terutama untuk dicatat tidak mendorong pembinaan, dan forum yang tidak dibina tidak pernah menghasilkan program.
+381:Kategori keempat, lingkungan desa yang belum menopang, berada di luar forum. Isinya adalah kegiatan desa yang terpusat di wilayah tertentu (Masalah 3), akses antardusun yang dinilai cukup jauh, ruang kumpul anak yang minim, dan Karang Taruna yang stagnan sehingga forum tidak memiliki mitra (Masalah 2). Kondisi ini memperberat ketiga akar, tetapi tidak menjelaskan mengapa forum tidak pernah memulai program. Kategori ini juga memperlihatkan hubungan dua arah yang dibahas pada bagian 6.4 dan sejalan dengan struktur kuasa yang terpecah per wilayah pada bagian 4.5. Akar masalahnya dirumuskan sebagai berikut: Forum Anak berdiri sebagai bagian dari capaian status desa tanpa sistem pembinaan dan pengelolaan yang berkelanjutan, dan tanpa ruang yang memberi anak peran nyata dalam menentukan kegiatan serta keputusan. Pembenahannya memerlukan kesepakatan pembinaan dengan kepala desa, yang menurut peraturan tentang Forum Anak berkedudukan sebagai pembina di tingkat desa, dan dengan pendamping forum. Program pertama forum kemudian disusun bersama anak melalui partisipasi kolaboratif yang bertahap menuju partisipasi yang dipimpin anak (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Modal lain yang tersedia adalah status Desa Ramah Anak dan perpustakaan desa (Hidayatie, 2025), serta pendampingan dari SDN Kejapanan V dan perwakilan forum di setiap dusun menurut temuan lapangan kelompok. Hubungan sebab-akibat dalam fishbone ini masih perlu dikonfirmasi langsung dengan anak, pengurus, dan pendamping forum.
+383:# Daftar Pustaka
+393:Hidayatie, A. (2025, 15 September). *Kejapanan-Gempol, desa ke-20 dinilai Lomba Kampung Pancasila: Harmoni warga dan 4 gereja*. JatimSatuNews. https://jatimsatunews.com/2025/09/kejapanan-gempol-desa-ke-20-dinilai.html
+103 /tmp/claude-1000/-home-suji-document-Zettelkasten/e1574951-3de4-432c-902f-ac87341cbbbc/scratchpad/tna-before.md
+
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/usr/bin/bash -lc 'p=$(rg --files '"'/home/suji/document/college/intervensi komunitas/sources/other' | rg 'nomor 3 tahun 2025.*md"'$'"' | head -1)
+sed -n '/<"'!-- page 5 -->/,/<!-- page 16 -->/p'"' \""'$p"
+rg -n '"'baseline|pendamping|fishbone|Kebutuhan Pelatihan' /tmp/claude-1000/-home-suji-document-Zettelkasten/e1574951-3de4-432c-902f-ac87341cbbbc/scratchpad/tna-before.md | cut -c1-250" in /home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+ succeeded in 0ms:
+<!-- page 5 -->
+
+Pasal 5
+
+(1) Penyelenggaraan Partisipasi Anak melalui Forum Anak sebagaimana dimaksud dalam Pasal 4 ayat (1) dilaksanakan melalui 3 (tiga) bentuk Partisipasi Anak, yang terdiri atas:
+a. konsultatif;
+b. kolaboratif; dan/atau
+c. dipimpin oleh Anak.
+(2) Bentuk partisipasi konsultatif sebagaimana dimaksud pada ayat 1 huruf (a) digunakan untuk menyusun kebijakan, kegiatan maupun program atas dasar prakarsa orang dewasa dan hasilnya dikonsultasikan kepada Anak demi kepentingan terbaik bagi Anak.
+(3) Bentuk partisipasi kolaboratif sebagaimana dimaksud pada ayat 1 huruf (b) digunakan untuk menyusun kebijakan, kegiatan maupun program atas dasar prakarsa orang dewasa bersama Anak dan hasilnya dikolaborasikan untuk mewujudkan kepentingan terbaik bagi Anak.
+(4) Bentuk partisipasi dipimpin oleh Anak sebagaimana dimaksud pada ayat 1 huruf (c) digunakan untuk menyusun kebijakan, kegiatan maupun program atas dasar prakarsa yang dipimpin Anak dan proses pelaksanaannya difasilitasi orang dewasa, untuk mewujudkan kepentingan terbaik bagi Anak.
+BAB II PENYELENGGARAAN FORUM ANAK
+
+Bagian Kesatu Kelengkapan
+
+Pasal 6 Alat kelengkapan pembentukan Forum Anak terdiri atas:
+
+|a.|pembina;||
+|---|---|---|
+|b.|tim pengawas;||
+|c.|pendamping;||
+|d.|fasilitator;||
+|e.|pengurus;dan||
+|f.|anggota. merupakan kewilayahannya, terdiri atas: a. b. c. d.|kepala desa/lurah merupakan pembina di tingkat desa/kelurahan; camat merupakan pembina di tingkat kecamatan; bupati/walikota merupakan pembina di tingkat kabupaten/kota; gubernur merupakan pembina di tingkat provinsi;|
+||e.|dan Menteri merupakan pembina di tingkat nasional.|
+
+(1) Pembina sebagaimana dimaksud dalam Pasal 6 huruf a
+
+## Pasal 7
+
+## pembina sesuai dengan jenjang
+
+<!-- page 6 -->
+
+(2) Pembina sebagaimana dimaksud pada ayat (1) mempunyai tugas meliputi:
+a. menetapkan Forum Anak di wilayahnya;
+b. membentuk tim pengawas; dan
+c. membina dan menjamin pelaksanaan Pemenuhan Hak Anak dan Perlindungan Khusus Anak dalam penyelenggaraan Forum Anak.
+Pasal 8
+
+(1) Tim pengawas sebagaimana dimaksud dalam Pasal 6 huruf b, dibentuk sesuai dengan jenjang kewilayahannya, terdiri atas:
+a. tim pengawas di tingkat desa/kelurahan terdiri dari unsur:
+1. sekretariat desa;
+2. seksi kesejahteraan; dan
+3. pemerhati Anak.
+b. tim pengawas di tingkat kecamatan terdiri dari unsur:
+1. sekretariat kecamatan;
+2. seksi kesejahteraan; dan
+3. pemerhati Anak.
+c. tim pengawas di tingkat kabupaten/kota terdiri dari unsur:
+1. sekretariat daerah;
+2. inspektorat; dan
+3. pemerhati Anak.
+d. tim pengawas di tingkat provinsi terdiri dari unsur:
+1. sekretariat daerah;
+2. inspektorat; dan
+3. pemerhati Anak.
+e. tim pengawas di tingkat nasional terdiri dari:
+1. pejabat pimpinan tinggi madya yang membidangi Pemenuhan Hak Anak pada kementerian yang menyelenggarakan sinkronisasi dan koordinasi serta pengendalian pelaksanaan urusan kementerian dalam penyelenggaraan pemerintahan di bidang pembangunan manusia dan kebudayaan;
+2. aparat pengawas intern pemerintah pada Kementerian;
+3. pejabat pimpinan tinggi pratama yang membidangi layanan anak yang memerlukan perlindungan khusus di Kementerian;
+4. psikolog; dan
+5. pemerhati Anak.
+(2) Tim pengawas yang dibentuk oleh pembina sebagaimana dimaksud pada ayat (1) huruf a sampai dengan huruf e dapat mempertimbangkan rekomendasi dari anggota Forum Anak sesuai dengan jenjangnya.
+(3) Tim pengawas sebagaimana dimaksud pada ayat (1) paling sedikit 5 (lima) orang dan/atau berjumlah ganjil, yaitu:
+a. 1 (satu) orang ketua merangkap anggota;
+b. 1 (satu) orang sekretaris merangkap anggota; dan
+
+<!-- page 7 -->
+
+(4)
+(5)
+(6)
+(1)
+-7-
+
+c. 3 (tiga) orang anggota. Ketua sebagaimana dimaksud pada ayat (3) huruf a bertanggung jawab memimpin penegakan kode etik penyelenggaraan Forum Anak dan proses koordinasi lintas sektoral dengan pihak terkait. Sekretaris sebagaimana dimaksud pada ayat (3) huruf b bertanggung jawab dalam melakukan tugas administrasi terkait pelaksanaan tugas dan tanggung jawab Tim Pengawas. Anggota sebagaimana dimaksud pada ayat (3) huruf c bertanggung jawab dalam membantu Ketua dalam pelaksanaan penegakan kode etik penyelenggaraan Forum Anak.
+Pasal 9 Tim pengawas sebagaimana dimaksud dalam Pasal 6 huruf b harus memenuhi syarat sebagai berikut:
+
+a. memahami dan mematuhi 9 (sembilan) kriteria Partisipasi Anak;
+b. mampu, bersedia dan berkomitmen untuk menegakkan kode etik;
+c. mampu memberikan pertimbangan objektif dalam penegakkan kode etik;
+d. mampu memberikan rekomendasi tindak lanjut penyelesaian pelanggaran kode etik;
+e. berperilaku baik dan tidak pernah memiliki riwayat melakukan tindak pidana kekerasan;
+f. tidak pernah menjalani hukuman pidana penjara; dan
+g. tidak pernah melakukan pelanggaran kode etik. Syarat sebagaimana dimaksud pada ayat (1) dibuktikan dengan penandatanganan dokumen pakta integritas. Tim pengawas sebagaimana dimaksud pada ayat (1) mempunyai tugas meliputi:
+a. melakukan penyadaran dengan memastikan pendamping, fasilitator, mitra, dan orang dewasa lain yang berkegiatan dengan Forum Anak mengetahui, memahami, dan menerapkan kode etik serta kriteria Partisipasi Anak;
+b. melakukan pencegahan dengan mengidentifikasi dan mengantisipasi setiap risiko pelanggaran kode etik dalam setiap kegiatan Forum Anak;
+c. melakukan pengawasan penyelenggaraan Partisipasi Anak melalui Forum Anak dengan membangun sistem pengaduan terhadap dugaan pelanggaran kode etik serta tetap memberikan jaminan perlindungan terhadap pelapor;
+d. melakukan penegakan kode etik dalam penyelenggaraan Partisipasi Anak melalui Forum Anak; dan
+e. melakukan koordinasi lintas pelaksanaan tugas antara pengawas di setiap jenjang wilayah di mana tim pengawas berada.
+(2)
+(3)
+
+<!-- page 8 -->
+
+Pasal 10 Pendamping sebagaimana dimaksud dalam Pasal 6 huruf c dibentuk sesuai dengan jenjang kewilayahannya, terdiri atas:
+
+a. perangkat pemerintah desa/kelurahan atau seseorang yang telah memenuhi syarat merupakan pendamping di tingkat desa/kelurahan;
+b. pejabat kecamatan atau seseorang yang telah memenuhi syarat merupakan pendamping di tingkat kecamatan;
+c. kepala perangkat daerah yang menyelenggarakan urusan pemberdayaan perempuan dan perlindungan anak merupakan pendamping di tingkat kabupaten/kota;
+d. kepala perangkat daerah yang menyelenggarakan urusan pemberdayaan perempuan dan perlindungan anak;dan
+e. pimpinan tinggi madya yang membidangi Pemenuhan Hak Anak pada Kementerian merupakan pendamping di tingkat nasional.
+Pasal 11
+
+(1) Pendamping sebagaimana dimaksud dalam Pasal 6 huruf c harus memenuhi syarat sebagai berikut:
+a. memahami dan mematuhi 9 (sembilan) kriteria Partisipasi Anak;
+b. mampu dan berkomitmen untuk membangun kerja sama dengan Anak;
+c. berkelakuan baik dan tidak pernah melakukan tindak pidana; dan
+d. memahami dan mematuhi kode etik.
+(2) Syarat sebagaimana dimaksud pada ayat (1) dibuktikan dengan penandatanganan dokumen pakta integritas dan pernyataan terkait kode etik.
+(3) Pendamping sebagaimana dimaksud pada ayat (1) mempunyai tugas meliputi:
+a. bertanggung jawab kepada pembina dalam penyelenggaraan pemenuhan hak Partisipasi Anak melalui Forum Anak;
+b. menyiapkan kepengurusan Forum Anak di wilayah tempat pendamping bertugas;
+c. melakukan sosialisasi penyelenggaraan Forum Anak;
+d. mengimplementasikan kode etik;
+e. menyusun Komunikasi, Informasi, dan Edukasi (KIE) untuk memastikan bahwa setiap fasilitator, mitra Forum Anak, dan orang dewasa lain yang berkegiatan dengan Forum Anak mengetahui dan menerapkan kode etik;
+f. memastikan dan menjamin Anak dapat terlibat dalam proses pembangunan tanpa adanya diskriminasi dan atau intimidasi;
+g. memastikan tidak adanya mobilisasi atau intervensi orang dewasa yang disuarakan oleh Anak;
+
+<!-- page 9 -->
+
+h.
+i.
+j.
+k.
+l.
+m.
+n.
+o.
+p.
+q.
+(1)
+(2)
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+-9-
+
+memberikan akses kepada Forum Anak dalam menyuarakan aspirasi Anak di legislatif, eksekutif, dan yudikatif; mendampingi dan mengedukasi Anak terkait Hak Anak berdasarkan KHA dan konvensi/instrumen internasional terkait lainnya, termasuk untuk tidak melakukan kekerasan kepada sesama Anak; meningkatkan kapasitas fasilitator terkait penyelenggaraan Partisipasi Anak melalui Forum Anak; meningkatkan kapasitas Anak dalam menjalankan peran Partisipasi Anak dalam proses pembangunan dengan berdasarkan pada nilai- nilai luhur Forum Anak; mengedukasi dan mendampingi Anak dalam menjalankan peran sebagai agen pelopor dan pelapor; melindungi Anak dari segala bentuk kekerasan dengan melakukan dan menindaklanjuti asesmen risiko di setiap kegiatan Forum Anak, termasuk menentukan pihak yang akan dilibatkan dan berinteraksi dengan Anak; menerima masukan anggota Forum Anak terkait implementasi Pemenuhan Hak Anak di daerah dan meneruskannya kepada perangkat daerah terkait; menyelesaikan konflik yang terjadi dalam kepengurusan Forum Anak yang disampaikan oleh fasilitator; melakukan pemantauan, evaluasi, dan pelaporan penyelenggaraan Forum Anak; dan memastikan terpenuhinya pendanaan penyelenggaraan kegiatan Forum Anak.
+
+## Pasal 12
+
+warga negara Indonesia yang berusia paling rendah 18 (delapan belas) tahun dan paling tinggi 24 (dua puluh empat) tahun; memahami dan mematuhi 9 (sembilan) kriteria Partisipasi Anak; pernah menjadi pengurus Forum Anak; bersedia berada dalam 1 (satu) wilayah yang sama dengan Forum Anak yang difasilitasi paling singkat 2 (dua) tahun; berkomitmen menjaga nama baik diri sendiri dan Forum Anak; pernah mengikuti pelatihan KHA dan/atau pelatihan sejenisnya; berkelakuan baik dan tidak pernah melakukan tindak pidana;
+
+Fasilitator sebagaimana dimaksud dalam Pasal 6 huruf d, diangkat oleh pembina berdasarkan rekomendasi dari pendamping dengan masa bakti 2 (dua) tahun dan dapat dipilih kembali dalam jabatan yang sama untuk 1 (satu) kali masa jabatan. Fasilitator sebagaimana dimaksud dalam Pasal 6 huruf d harus memenuhi syarat sebagai berikut:
+
+<!-- page 10 -->
+
+(3)
+(4)
+(1)
+-10-
+
+h. mendapat rekomendasi dari pengurus Forum Anak;
+i. mampu dan berkomitmen untuk membangun kerja sama dengan Anak yang dinyatakan secara tertulis melalui surat pernyataan resmi bermaterai; dan
+j. memahami dan mematuhi kode etik. Dalam hal syarat usia paling tinggi 24 (dua puluh empat) tahun sebagaimana dimaksud pada ayat (2) huruf a tidak dapat dipenuhi, fasilitator dapat berasal dari orang yang dipercaya oleh anak. Dalam hal syarat pernah menjadi pengurus Forum Anak sebagaimana dimaksud pada ayat (2) huruf c tidak dapat dipenuhi, fasilitator dapat diambil dengan syarat pernah terlibat dalam Kelompok Anak lainnya.
+Pasal 13 Fasilitator sebagaimana dimaksud dalam Pasal 12 ayat
+
+(1), memiliki tugas:
+a. memfasilitasi pengurus dan anggota Forum Anak untuk terlibat dalam proses pembangunan tanpa adanya diskriminasi maupun intimidasi;
+b. berkoordinasi dan bertanggung jawab kepada Pendamping dalam memfasilitasi Forum Anak;
+c. mengimplementasikan kode etik;
+d. mensosialisasikan KIE untuk memastikan setiap mitra Forum Anak, dan orang dewasa lain yang berkegiatan dengan Forum Anak mengetahui dan menerapkan kode etik;
+e. melaporkan dugaan pelanggaran kode etik dalam penyelenggaraan Forum Anak kepada pengawas;
+f. mendampingi dan menjadi penghubung Forum Anak dalam menyampaikan pandangan mereka pada orang dewasa;
+g. mengedukasi Anak terkait Hak Anak berdasarkan KHA, termasuk untuk tidak melakukan kekerasan kepada sesama Anak berdasarkan nilai-nilai luhur Forum Anak;
+h. memberikan saran strategis kepada anggota Forum Anak dalam menjalankan peran Partisipasi Anak dalam proses pembangunan serta pelopor dan pelapor;
+i. memfasilitasi setiap kegiatan yang diikuti maupun yang diselenggarakan oleh Forum Anak; dan
+j. menyelesaikan konflik yang terjadi dalam kepengurusan Forum Anak, dan dalam hal fasilitator tidak dapat menyelesaikan maka menyampaikan kepada pendamping. Pembina memberikan sertifikat kepada fasilitator yang telah menyelesaikan kepengurusan Forum Anak dengan hasil evaluasi minimal predikat baik. Sertifikat sebagaimana dimaksud pada ayat (2) tercantum dalam Format 1 Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.
+(2)
+(3)
+
+<!-- page 11 -->
+
+Pasal 14
+
+(1) Pengurus sebagaimana dimaksud dalam Pasal 6 huruf e dibentuk sesuai dengan jenjang kewilayahannya, yang terdiri atas:
+a. pengurus Forum Anak desa/kelurahan;
+b. pengurus Forum Anak kecamatan;
+c. pengurus Forum Anak kabupaten/kota;
+d. pengurus Forum Anak provinsi; dan
+e. pengurus Forum Anak nasional.
+(2) Pengurus Forum Anak desa/kelurahan sebagaimana dimaksud pada ayat (1) huruf a merupakan perwakilan dari Kelompok Anak yang berada di lingkungan setempat;
+(3) Pengurus Forum Anak kecamatan sebagaimana dimaksud pada ayat (1) huruf b merupakan perwakilan dari Forum Anak desa/kelurahan;
+(4) Pengurus Forum Anak kabupaten/kota sebagaimana dimaksud pada ayat (1) huruf c merupakan perwakilan dari Forum Anak kecamatan;
+(5) Pengurus Forum Anak provinsi sebagaimana dimaksud pada ayat (1) huruf d merupakan perwakilan dari Forum Anak kabupaten/kota;
+(6) Pengurus Forum Anak nasional sebagaimana dimaksud pada ayat (1) huruf e merupakan perwakilan dari Forum Anak provinsi.
+(7) Pengurus sebagaimana dimaksud pada ayat (1) memiliki masa bakti paling lama 2 (dua) tahun sejak ditetapkan dan dapat dipilih kembali dalam jabatan yang sama untuk 1 (satu) kali masa jabatan.
+Pasal 15
+
+(1) Untuk dapat diangkat menjadi Pengurus harus memenuhi syarat sebagai berikut:
+a. warga negara Indonesia yang berusia paling rendah 12 (dua belas) tahun dan paling tinggi berusia 17 (tujuh belas) tahun;
+b. memahami dan melaksanakan prinsip Perlindungan Anak sesuai KHA;
+c. berasal dari Kelompok Anak, dan/atau perseorangan;
+d. aktif dalam Forum Anak atas dasar kesadaran diri sendiri dan tanpa paksaan;
+e. bersedia mengikuti rangkaian seleksi Pengurus Forum Anak;
+f. bersedia menjaga nama baik diri sendiri dan Forum Anak; dan
+g. mengisi surat pernyataan kesediaan dan melampirkan surat persetujuan dari orang tua atau wali.
+(2) Pengurus sebagaimana dimaksud pada ayat (1) berhak mendapatkan peningkatan kapasitas terkait Hak Anak dan mematuhi nilai luhur Forum Anak.
+(3) Kepengurusan Forum Anak dapat melibatkan AMPK.
+(4) Pendamping wajib memfasilitasi kebutuhan dan memperhatikan kondisi khusus anak dalam melibatkan AMPK pada kepengurusan Forum Anak.
+
+<!-- page 12 -->
+
+Pasal 16 Nilai luhur Forum Anak sebagaimana dimaksud dalam Pasal 15 ayat (2) terdiri dari:
+
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+(1)
+(2)
+(3)
+(4)
+(1)
+(2) bertaqwa kepada Tuhan Yang Maha Esa, sesuai dengan agama dan kepercayaan yang dianut; menjunjung tinggi etika dan sopan santun dalam interaksi yang dilakukan pada setiap tahapan pelaksanaan peran Forum Anak termasuk interaksinya di media sosial; bersikap saling menghargai tanpa membedakan agama, suku, etnis, pendapat, sikap, dan tindakan orang lain yang berbeda dari dirinya; berpikir, bersikap, dan berperilaku yang mencerminkan kecintaan terhadap tanah air; mematuhi ketentuan dan aturan yang berlaku sesuai dengan norma hukum, agama, sosial, dan budaya serta menjunjung tinggi adat istiadat daerah setempat; membangun persahabatan dan persaudaraan yang saling mendukung; menjaga nama baik diri sendiri, keluarga, dan organisasi Forum Anak; menumbuhkan semangat solidaritas dan kepedulian untuk saling menjaga satu sama lain; menumbuhkan semangat untuk berpartisipasi secara bermakna; menumbuhkan sikap kepemimpinan dalam kehidupan sehari-hari; dan menumbuhkan rasa tanggung jawab dan komitmen terhadap setiap keputusan yang telah diambil bersama.
+Pasal 17 Anggota sebagaimana dimaksud dalam Pasal 6 huruf f berasal dari semua Anak termasuk AMPK. Keterlibatan anggota sebagaimana dimaksud pada ayat
+
+(1) dilakukan berdasarkan kesadaran diri, tanpa paksaan, dan surat persetujuan dari orangtua atau wali. Anggota sebagaimana dimaksud pada ayat (1) berhak mendapatkan peningkatan kapasitas terkait Pemenuhan Hak Anak dan Perlindungan Khusus Anak. Peningkatan kapasitas sebagaimana dimaksud pada ayat (3) dilakukan oleh pemerintah pusat, pemerintah daerah, dan/atau organisasi kemasyarakatan.
+Bagian Kedua Pembentukan Kepengurusan Forum Anak
+
+Pasal 18 Forum Anak dibentuk secara berjenjang mulai dari tingkat desa/kelurahan, kecamatan, kabupaten/kota, provinsi, dan nasional. Pembentukan Forum Anak dilaksanakan oleh pemerintah pusat dan daerah sesuai dengan kewenangan.
+
+<!-- page 13 -->
+
+(3) Forum Anak yang sudah dibentuk ditetapkan melalui keputusan pembina sesuai dengan jenjang tingkat pemerintahan sebagaimana dimaksud pada ayat (1).
+(4) Forum Anak sebagaimana dimaksud pada ayat (1) berkedudukan sesuai dengan jenjang pembentukannya.
+Pasal 19 Pembentukan Forum Anak merupakan tanggung jawab pembina yang dibantu secara teknis oleh pendamping sesuai dengan jenjang wilayah di mana Forum Anak itu dibentuk.
+
+Pasal 20 Pembentukan Forum Anak sebagaimana dimaksud dalam Pasal 19 melalui tahapan:
+
+|a.|persiapan;||
+|---|---|---|
+|b.|seleksi fasilitator dan pengurus Forum Anak;||
+|c.|legalisasi; dan||
+|d.|publikasi. huruf a dilaksanakan oleh pemerintah daerah melalui pendamping yang ditunjuk. pada ayat (1) bertugas melakukan: a. b. c. d. e.|pendataan calon fasilitator; pendataan Kelompok Anak; pemilihan perwakilan dari tiap Kelompok Anak dan sebagai calon pengurus Forum Anak; advokasi; dan sosialisasi.|
+
+(1) Persiapan sebagaimana
+(2) Pendamping yang ditunjuk sebagaimana dimaksud
+(3) Pendamping sebagaimana dimaksud pada ayat (2)
+
+Pasal 21 dimaksud dalam Pasal 20
+
+harus melakukan tugasnya dengan memperhatikan 9 (sembilan) kriteria Partisipasi Anak.
+
+Pasal 22
+
+(1) Seleksi fasilitator dan pengurus Forum Anak sebagaimana dimaksud dalam Pasal 20 huruf b, dilakukan dengan:
+a. membentuk tim seleksi di tingkat nasional, provinsi, kabupaten/kota, kecamatan, dan desa/kelurahan sebagai tim *ad hoc* yang akan bertanggung jawab secara administratif dalam proses pemilihan fasilitator dan pengurus Forum Anak;
+b. melakukan seleksi fasilitator melalui tahapan seleksi administratif, seleksi substantif, wawancara dan penetapan fasilitator;
+c. melakukan seleksi perwakilan dari masing-masing Kelompok Anak melalui tahapan seleksi administratif, seleksi substantif, wawancara, dan penetapan pengurus yang memperhatikan 9 (sembilan) kriteria Partisipasi Anak.
+
+<!-- page 14 -->
+
+(2) Tim seleksi fasilitator sebagaimana dimaksud pada ayat
+(1) huruf a terdiri atas unsur:
+a. pendamping Forum Anak;
+b. fasilitator Forum Anak periode sebelumnya; dan
+c. pakar dan/atau pemerhati di bidang Perlindungan Anak.
+(3) Tim seleksi pengurus sebagaimana dimaksud pada ayat
+(1) huruf terdiri atas unsur:
+a. pendamping Forum Anak;
+b. fasilitator Forum Anak periode sebelumnya; dan
+c. pengurus Forum Anak periode sebelumnya.
+(4) Penyusunan struktur kepengurusan dilakukan dengan mempertimbangkan kebutuhan dan kemampuan Anak.
+(5) Penyusunan struktur kepengurusan sebagaimana dimaksud pada ayat (4) dilakukan dengan mekanisme musyawarah anggota Forum Anak.
+(6) Mekanisme seleksi fasilitator dan pembentukan pengurus Forum Anak sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.
+Pasal 23
+
+(1) Legalisasi sebagaimana dimaksud dalam Pasal 20 huruf c, merupakan penetapan kepengurusan Forum Anak melalui keputusan pembina sesuai dengan jenjang kewilayahan dimana Forum Anak itu berada.
+(2) Penetapan kepengurusan Forum Anak sebagaimana dimaksud pada ayat (1) dapat dilakukan perubahan dalam masa jabatan, apabila adanya kondisi sebagai berikut:
+a. pengurus Forum Anak tidak aktif dalam kegiatan dan kepengurusan Forum Anak;
+b. pelaksanaan kegiatan Forum Anak tidak berjalan dengan baik; dan/atau
+c. pengurus Forum Anak mengundurkan diri atau tidak memenuhi syarat untuk masuk dalam kepengurusan Forum Anak.
+(3) Dalam hal terjadi kondisi sebagaimana dimaksud pada ayat (2), pengurus digantikan oleh perwakilan dari Kelompok Anak yang sama.
+(4) Perubahan kepengurusan Forum Anak sebagaimana dimaksud pada ayat (2) harus disetujui paling sedikit 50% (lima puluh persen) dari jumlah keseluruhan kepengurusan Forum Anak.
+Pasal 24
+
+(1) Publikasi sebagaimana dimaksud dalam Pasal 20 huruf d dilakukan kepada masyarakat dalam bentuk pengenalan keberadaan Forum Anak sebagai model wadah Partisipasi Anak.
+(2) Publikasi sebagaimana dimaksud pada ayat (1) dapat dilakukan melalui media elektronik, media cetak, media sosial, dan/atau laman situs resmi forum anak nasional.
+
+<!-- page 15 -->
+
+(3) Pengelolaan publikasi melalui laman situs resmi forum anak nasional sebagaimana dimaksud pada ayat (2), dilakukan melalui Pendamping dibantu oleh admin situs resmi Forum Anak.
+Bagian Ketiga Fungsi dan Peran
+
+Pasal 25 Forum Anak mempunyai fungsi sebagai sarana strategis bagi anak untuk berpartisipasi dalam proses pembangunan sesuai dengan jenjang wilayah di mana Forum Anak itu berada.
+
+Pasal 26
+
+(1) Forum Anak mempunyai peran meliputi:
+a. sebagai pelopor; dan
+b. sebagai pelapor.
+(2) Pelaksanaan peran sebagai pelopor dan pelapor sebagaimana dimaksud pada ayat (1) meliputi isu terkait Pemenuhan Hak Anak dan Perlindungan Khusus Anak.
+(3) Peran Forum Anak sebagai pelopor dan pelapor sebagaimana dimaksud pada ayat (1) dilakukan melalui tahapan persiapan, pelaksanaan, dan pengakhiran.
+Pasal 27
+
+(1) Tahapan persiapan sebagaimana dimaksud dalam Pasal 26 ayat (3) dilakukan melalui kegiatan sosialisasi, peningkatan kapasitas dan asesmen risiko.
+(2) Tahapan pelaksanaan sebagaimana dimaksud dalam Pasal 26 ayat (3) dilakukan melalui proses:
+a. menemukan dan mengenali isu/permasalahan terkait Pemenuhan Hak Anak dan Perlindungan Khusus Anak;
+b. menganalisis isu/permasalahan terkait Pemenuhan Hak Anak dan Perlindungan Khusus Anak;
+c. merencanakan aksi kepeloporan dan pelaporan kasus serta mempengaruhi pengambil keputusan; dan
+d. melaksanakan rencana yang telah dirumuskan.
+(3) Tahapan pengakhiran sebagaimana dimaksud dalam Pasal 26 ayat (3) dilakukan melalui kegiatan penerimaan umpan balik, monitoring, evaluasi, dan dokumentasi.
+(4) Uraian tahapan Forum Anak sebagai pelopor dan pelapor sebagaimana dimaksud dalam Pasal 26 ayat (3) tercantum dalam Lampiran III yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.
+Pasal 28 Peran sebagai pelopor sebagaimana dimaksud dalam Pasal 26 ayat (1) huruf a dilakukan dengan:
+
+a. menjadi teladan dalam upaya Pemenuhan Hak Anak maupun Perlindungan Khusus Anak sesuai dengan tahap perkembangan usia Anak;
+
+<!-- page 16 -->
+14:Asesmen sebelumnya memetakan Desa Kejapanan melalui *social mapping*, MAP, APKL, USG, dan fishbone. Dari lima masalah yang ditemukan, rendahnya keaktifan Forum Anak memperoleh skor tertinggi pada APKL dan USG sehingga ditetapkan sebagai isu kunci.
+16:Wawancara dengan pengurus inti Forum Anak pada tahap TNA memperjelas bagaimana akar-akar itu bekerja di dalam forum. Anggota direkrut melalui kegiatan *camping fun* tanpa mengetahui bahwa mereka akan dijadikan pengurus dan anggota Forum Anak. Seba
+24:| Rendahnya keaktifan Forum Anak Desa Kejapanan, yang belum pernah menjalankan program atas prakarsa dan keputusan sendiri | Tanpa pembinaan dan pengelolaan: struktur tidak berjalan dan regenerasi tidak ada. Anak tidak memegang kendali: kegiatan b
+36:Informan ditulis dengan inisial, tanpa jabatan, untuk melindungi kerahasiaan anak. Kuesioner *baseline*, FGD, dan observasi praktik tidak dilakukan karena keterbatasan waktu dan jarak ke lokasi. Data KSA awal diambil dari wawancara. Informan merup
+61:| Forum Anak Desa Kejapanan belum pernah menjalankan program atas prakarsa dan keputusan sendiri | • **Dibentuk untuk status:** pembentukan dilakukan agar SK terbit, bersamaan dengan status Desa Ramah Anak. Anak direkrut melalui *camping fun* tanp
+69:| Pengurus inti Forum Anak Desa Kejapanan | Memimpin rapat rutin, membagi tugas antardivisi, merekrut anggota baru secara sukarela, menyiapkan seleksi pengurus periode berikutnya bersama pendamping, dan menyampaikan usulan kegiatan kepada pendampi
+79:| Tidak ada regenerasi. Anggota direkrut melalui penunjukan atau denda, dan sebagian sudah melewati usia sekolah | Sama dengan di atas | • K: Paham ketentuan keanggotaan sukarela, seleksi pengurus, dan masa bakti.<br>• S: Mampu merancang rekrutmen
+82:Peserta menyatakan lebih menyukai permainan, diskusi kelompok berbasis masalah, dan debat dibandingkan ceramah. Ketiga bentuk ini dipakai sebagai metode utama dalam materi di atas. Kondisi *baseline* dalam tabel ini diambil dari pengurus inti. KSA
+86:**Tabel 2.4: Matriks Pemisahan Kebutuhan Pelatihan vs Non-Pelatihan**
+90:| 1. Kebutuhan Pelatihan (Training Needs) | Pengurus belum berpengalaman menjalankan struktur organisasi dan memberi umpan balik, belum memahami ketentuan keanggotaan dan seleksi pengurus, belum pernah merekrut anggota, dan belum mengenali aktor d
+91:| 2. Kebutuhan Non-Pelatihan (Non-Training Needs) | Pembinaan dari pemerintah desa tidak berjalan setelah SK terbit. Forum tidak memiliki anggaran, dan surat kegiatan tidak keluar. Sebagian pengurus inti tidak aktif. Rekrutmen awal tidak melalui s
+93:Ketentuan Forum Anak memberi dasar bagi kedua jenis kebutuhan ini. Pengurus dan anggota berhak memperoleh peningkatan kapasitas terkait hak anak, sedangkan pendamping bertugas menyiapkan kepengurusan dan meningkatkan kapasitas anak dalam menjalank
+
+mcp: hound/mcp_smart_fetch started
+mcp: hound/mcp_smart_fetch (completed)
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/usr/bin/bash -lc "sed -n '263,285p;344,355p;375,382p' 'Makalah Social Mapping Desa Kejapanan.md'
+sed -n '30,36p' /tmp/claude-1000/-home-suji-document-Zettelkasten/e1574951-3de4-432c-902f-ac87341cbbbc/scratchpad/tna-before.md
+rg -in 'harmoni|perangkat desa|perantara' 'Makalah Social Mapping Desa Kejapanan.md' | cut -c1-550" in /home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+ succeeded in 0ms:
+## 6.2 Matriks Skoring APKL
+
+| No. | Masalah                                         | A   | P   | K   | L   | Total /20 | Bukti/alasan skor                                                                                                                                                                                                                                                                                                                                                                                                | Peringkat |
+| --- | ----------------------------------------------- | --- | --- | --- | --- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| 1   | Rendahnya keaktifan Forum Anak                  | 5   | 4   | 3   | 5   | 17        | A5: Forum Anak belum pernah menjalankan program menurut wawancara dan observasi, berbeda dengan status Desa Ramah Anak sejak Juli 2025. P4: forum terbentuk secara kelembagaan, tetapi belum berfungsi sebagai wadah partisipasi anak. K3: kelompok usia 8-18 tahun berjumlah 4.142 jiwa atau sekitar 19% penduduk. L5: forum sudah memiliki struktur serta pendamping dari pemerintah desa dan SDN Kejapanan V. | 1         |
+| 2   | Stagnasi Karang Taruna                          | 4   | 4   | 4   | 3   | 15        | A4: kegiatan Karang Taruna belum berjalan menurut wawancara dan observasi. P4: ada kesenjangan antara kegiatan yang diberitakan, seperti bimbingan belajar gratis, dan kondisi lapangan. K4: memengaruhi keterlibatan pemuda dan regenerasi kepemimpinan desa. L3: perbaikan bergantung pada kondisi internal organisasi sehingga kelompok berperan sebagai fasilitator.                                         | 2         |
+| 3   | Jangkauan partisipasi lintas dusun belum merata | 4   | 4   | 5   | 2   | 15        | A4: pemerintah desa kesulitan menjangkau seluruh dusun, sesuai keterangan tentang ego wilayah. P4: kegiatan dan partisipasi belum merata di 12 dusun. K5: mencakup seluruh warga, sekitar 21.545 jiwa. L2: membutuhkan koordinasi 12 dusun, 27 RW, dan 152 RT di luar kewenangan kelompok.                                                                                                                       | 2         |
+| 4   | Keterbatasan sumber daya pengelola peluang baru | 4   | 3   | 4   | 2   | 13        | A4: kafe desa dan hidroponik sudah tersedia, tetapi belum termanfaatkan optimal. P3: ada kesenjangan antara potensi dan kemampuan SDM, waktu, dan dana. K4: berpotensi memberi manfaat ekonomi dan kesempatan kerja. L2: membutuhkan modal, kemampuan teknis, dan waktu yang panjang.                                                                                                                            | 4         |
+| 5   | Dominasi partisipasi dalam musyawarah desa      | 4   | 3   | 3   | 3   | 13        | A4: dalam rapat besar hanya Pak Eki, Pak Toni, dan Pak Putut yang aktif berpendapat. P3: musyawarah tetap berjalan dan menghasilkan keputusan. K3: keputusan menyangkut seluruh warga, tetapi pembatasan ruang bersuara terutama dialami peserta musyawarah. L3: dapat dibantu teknik fasilitasi, tetapi membutuhkan persetujuan pemimpin rapat.                                                                 | 4         |
+
+Masalah dengan total skor yang sama diberi peringkat yang sama karena APKL berfungsi sebagai penyaring, bukan penentu prioritas akhir (Pambudi, 2026). Kelima masalah dilanjutkan ke analisis USG.
+
+## 6.3 Matriks Skoring USG
+
+USG menilai seberapa mendesak suatu masalah, seberapa serius dampak yang dapat ditimbulkannya, dan seberapa besar kemungkinan masalah memburuk apabila tidak segera ditangani, dengan skala 1 sampai 5. Masalah dengan skor tertinggi menjadi isu yang dibahas lebih lanjut dan dicarikan penanganannya (Pambudi, 2026). Slide perkuliahan tidak merinci arti setiap angka, sehingga kelompok menetapkan patokan berikut agar kelima masalah diukur dengan cara yang sama. *Urgency* diukur dari akibat penundaan terhadap kesempatan pihak terdampak. *Seriousness* diukur dari dampak masalah dan keterkaitannya dengan masalah lain hasil MAP. Keterkaitan hanya dihitung apabila hubungan sebabnya teramati dalam data lapangan, bukan dari manfaat yang diharapkan dari intervensi. *Growth* diukur dari arah perubahan kondisi apabila masalah dibiarkan.
+
+| Skor | *Urgency* (U): akibat penundaan | *Seriousness* (S): dampak dan keterkaitan | *Growth* (G): arah perubahan apabila dibiarkan |
+|---|---|---|---|
+| 5 | Kerugian sedang terjadi dan mengancam keselamatan atau kebutuhan dasar | Dampak serius dan berkaitan dengan dua masalah lain atau lebih | Memburuk dengan cepat |
+| 4 | Pihak terdampak hanya memiliki masa kesempatan yang pendek, sehingga setiap penundaan membuat sebagian dari mereka kehilangan kesempatan itu sepenuhnya | Dampak serius dan berkaitan dengan satu masalah lain | Memburuk secara bertahap karena unsur yang masih ada akan hilang apabila dibiarkan |
+| 3 | Penundaan menunda manfaat, tetapi masa kesempatan pihak terdampak cukup panjang untuk memperolehnya kemudian | Dampak nyata, tetapi tidak ditemukan keterkaitannya dengan masalah lain | Menetap dan tidak akan pulih tanpa penanganan karena penyebabnya struktural |
+| 2 | Penanganan dapat ditunda tanpa kerugian berarti | Dampak ringan | Stabil dan dapat berubah melalui penyesuaian kecil |
+| 1 | Tidak perlu ditangani dalam waktu dekat | Dampak sangat kecil | Cenderung membaik tanpa penanganan |
+## 6.4 Konsolidasi Keputusan Prioritas
+
+| Masalah                                         | Skor APKL | Skor USG | Justifikasi                                                                                                                                                                         | Keputusan     |
+| ----------------------------------------------- | --------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| Rendahnya keaktifan Forum Anak                  | 17        | 13       | Skor tertinggi pada APKL dan USG. Masa kesempatan anak pendek, masalah ini berkaitan dengan Masalah 2 dan Masalah 3, dan kelembagaannya sudah tersedia sebagai titik awal.          | Utama         |
+| Stagnasi Karang Taruna                          | 15        | 11       | Berhubungan dua arah dengan Forum Anak. Perbaikannya bergantung pada dinamika internal Karang Taruna, sehingga lebih tepat menjadi mitra dan fokus lanjutan.                        | Cadangan      |
+| Jangkauan partisipasi lintas dusun belum merata | 15        | 10       | Cakupannya paling luas, tetapi menuntut koordinasi 12 dusun, 27 RW, dan 152 RT di luar kewenangan kelompok. Sebagian dapat dijangkau melalui perwakilan Forum Anak di setiap dusun. | Cadangan      |
+| Keterbatasan sumber daya pengelola peluang baru | 13        | 9        | Pengembangannya membutuhkan modal, kemampuan teknis, dan waktu yang panjang, sehingga kurang sesuai dengan kapasitas dan ruang lingkup intervensi kelompok saat ini.                | Tidak dipilih |
+| Dominasi partisipasi dalam musyawarah desa      | 13        | 8        | Musyawarah berlangsung berulang, dan penanganannya bergantung pada persetujuan serta cara fasilitasi pemimpin rapat.                                                                | Tidak dipilih |
+
+Masalah 1 didahulukan terutama karena kesempatan yang hilang selama penundaan tidak dapat diperoleh kembali. Anak hanya dapat menjadi anggota Forum Anak sampai berusia 18 tahun, dan kepengurusannya terbatas pada usia 12 sampai 17 tahun (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Setiap tahun forum tidak berkegiatan, sebagian anak di desa melewati masa itu. Karang Taruna juga memiliki batas usia, tetapi rentangnya 16 sampai 30 tahun (*Peraturan Menteri Sosial Nomor 9 Tahun 2025*, 2025), sehingga pemuda yang terlewat masih memiliki waktu untuk terlibat ketika organisasi dibenahi. Panjang masa kesempatan itulah yang membedakan skor U kedua masalah.
+
+Gambar 4 menguraikan Masalah 1 dalam wujudnya yang paling konkret, yaitu Forum Anak yang belum pernah menjalankan program sejak dibentuk. Penyebab yang ditemukan melalui wawancara dan observasi kelompok dikelompokkan berdasarkan kondisi yang digambarkannya, lalu setiap kelompok dinamai sesuai keadaan di Desa Kejapanan. Slide perkuliahan menyebut individu, organisasi, relasi kuasa, norma sosial, struktur peluang, dan tata kelola sebagai kategori yang digunakan sesuai konteks (Pambudi, 2026), sehingga kategori dalam analisis ini disusun dari data. Beberapa temuan awal tidak dimasukkan ke dalam diagram. Waktu yang tersita kegiatan sekolah dan prestasi akademik yang diutamakan dialami hampir semua anak usia sekolah, sehingga keduanya tidak menjelaskan mengapa forum di Kejapanan khususnya tidak berjalan. Program yang kurang menarik, tidak adanya kegiatan unggulan, manfaat yang tidak dirasakan, dan motivasi anak yang rendah juga dikeluarkan karena penilaian semacam itu mengandaikan adanya program, sedangkan forum ini belum pernah menjalankannya.
+
+Tiga kategori diperlakukan sebagai akar masalah karena ketiganya berada dalam jangkauan forum dan pembinanya. Kategori pertama memperlihatkan forum yang dibentuk untuk status. Forum Anak Desa dipaparkan sebagai capaian desa, berdampingan dengan status Desa Ramah Anak (Hidayatie, 2025), tetapi pembentukannya berhenti pada penerbitan SK. Kategori kedua, tanpa pembinaan dan pengelolaan, menjelaskan mengapa forum tidak bergerak setelah SK terbit. Menurut temuan lapangan kelompok, pendamping dari pemerintah desa dan SDN Kejapanan V memang ada, tetapi pendampingan itu belum terencana. Kelompok juga tidak menemukan kejelasan anggaran, data anggota, maupun evaluasi, dan regenerasi pengurus tidak berjalan. Padahal, peraturan tentang Forum Anak menempatkan forum sebagai wadah partisipasi anak yang dibina oleh pemerintah dan menugaskan pendamping untuk memantau, mengevaluasi, serta memastikan pendanaan kegiatannya (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Kelompok menduga kedua kategori ini saling menguatkan: forum yang dibentuk terutama untuk dicatat tidak mendorong pembinaan, dan forum yang tidak dibina tidak pernah menghasilkan program.
+
+Kategori ketiga, anak tidak memegang kendali, mencakup anak yang tidak dilibatkan dalam menentukan kegiatan, kegiatan yang bergantung pada inisiatif orang dewasa, aspirasi anak yang tidak ditanggapi, dan pandangan bahwa anak adalah objek kegiatan. Dalam forum yang belum berprogram, kondisi ini berarti tidak ada pihak yang memulai. Orang dewasa tidak membina, sedangkan anak tidak diberi ruang untuk berinisiatif. Keluhan tentang aspirasi yang tidak ditanggapi serupa dengan contoh yang digolongkan Hart (1992) sebagai manipulasi, yaitu konsultasi dengan anak tanpa umpan balik, yang ia tempatkan pada tingkat nonpartisipasi. Peraturan yang sama mengartikan partisipasi anak sebagai keikutsertaan anak dalam proses pengambilan keputusan sehingga anak dapat menikmati proses, hasil, dan manfaatnya. Apabila anak memang tidak dilibatkan, forum ini belum memenuhi pengertian tersebut.
+
+Kategori keempat, lingkungan desa yang belum menopang, berada di luar forum. Isinya adalah kegiatan desa yang terpusat di wilayah tertentu (Masalah 3), akses antardusun yang dinilai cukup jauh, ruang kumpul anak yang minim, dan Karang Taruna yang stagnan sehingga forum tidak memiliki mitra (Masalah 2). Kondisi ini memperberat ketiga akar, tetapi tidak menjelaskan mengapa forum tidak pernah memulai program. Kategori ini juga memperlihatkan hubungan dua arah yang dibahas pada bagian 6.4 dan sejalan dengan struktur kuasa yang terpecah per wilayah pada bagian 4.5. Akar masalahnya dirumuskan sebagai berikut: Forum Anak berdiri sebagai bagian dari capaian status desa tanpa sistem pembinaan dan pengelolaan yang berkelanjutan, dan tanpa ruang yang memberi anak peran nyata dalam menentukan kegiatan serta keputusan. Pembenahannya memerlukan kesepakatan pembinaan dengan kepala desa, yang menurut peraturan tentang Forum Anak berkedudukan sebagai pembina di tingkat desa, dan dengan pendamping forum. Program pertama forum kemudian disusun bersama anak melalui partisipasi kolaboratif yang bertahap menuju partisipasi yang dipimpin anak (*Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, 2025). Modal lain yang tersedia adalah status Desa Ramah Anak dan perpustakaan desa (Hidayatie, 2025), serta pendampingan dari SDN Kejapanan V dan perwakilan forum di setiap dusun menurut temuan lapangan kelompok. Hubungan sebab-akibat dalam fishbone ini masih perlu dikonfirmasi langsung dengan anak, pengurus, dan pendamping forum.
+
+| Metode Pengumpulan Data | Tujuan Spesifik TNA | Informan / Subjek | Instrumen yang Digunakan | Waktu & Lokasi |
+|---|---|---|---|---|
+| Wawancara semi-terstruktur kelompok | Menggali kondisi forum, mengukur pengetahuan, keterampilan, dan sikap awal pengurus, serta menggali harapan tentang materi, metode, waktu, dan tempat pelatihan | Pengurus inti Forum Anak (n = 3): S, ISI NAMA INFORMANT SUJI LUPA, dan ISI NAMA INFORMANT SUJI LUPA | Pedoman wawancara | 28 Oktober 2026, Chance Cafe |
+| Studi dokumen | Membandingkan kondisi forum dengan ketentuan penyelenggaraan Forum Anak dan arah pembangunan desa | SK Forum Anak Desa Kejapanan, *Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025*, visi dan misi Desa Kejapanan, laporan asesmen kelompok | Telaah dokumen | Oktober 2026 |
+| Data asesmen sebelumnya (MAP) | Menyediakan latar tentang aktor, sumber daya, dan akar masalah desa | Kepala desa, Pak Eki, dan warga | Hasil wawancara dan observasi tahap MAP | Tahap asesmen sebelumnya, Desa Kejapanan |
+
+Informan ditulis dengan inisial, tanpa jabatan, untuk melindungi kerahasiaan anak. Kuesioner *baseline*, FGD, dan observasi praktik tidak dilakukan karena keterbatasan waktu dan jarak ke lokasi. Data KSA awal diambil dari wawancara. Informan merupakan pengurus yang paling aktif, sehingga data ini menggambarkan kondisi inti forum, bukan seluruh anggota. KSA anggota yang tidak diwawancarai belum diukur.
+179:Bagian bawah grid menunjukkan pihak yang paling jauh dari pengambilan keputusan. Pelaku UMKM dan perwakilan perempuan berkepentingan tinggi, tetapi pengaruh mereka di tingkat desa tidak ditemukan dalam asesmen ini, sedangkan Karang Taruna dan Forum Anak berkuasa rendah dan belum aktif. Suara kelompok ini tidak otomatis sampai ke rapat desa yang hanya diisi segelintir pembicara. Dalam struktur yang terpecah per wilayah, suara mereka cenderung bergantung pada perantaraan kepala dusun, RW, dan RT sebelum mencapai tingkat desa.
+203:| 3. Belum meratanya jangkauan partisipasi dan kegiatan lintas dusun, sehingga aktivitas desa terpusat pada wilayah tertentu. | Warga di 12 dusun, perangkat desa, serta pengurus RW/RT | Wawancara dengan Pak Eki mengenai ego wilayah dan sulitnya kegiatan gabungan |
+205:| 5. Dominasi partisipasi segelintir pihak dalam forum musyawarah desa sehingga partisipasi deliberatif belum merata. | Peserta musyawarah desa, meliputi warga, tokoh masyarakat, perangkat desa, dan kepala desa | Wawancara dengan Pak Eki mengenai pihak yang aktif menyampaikan pendapat dalam rapat besar |
+393:Hidayatie, A. (2025, 15 September). *Kejapanan-Gempol, desa ke-20 dinilai Lomba Kampung Pancasila: Harmoni warga dan 4 gereja*. JatimSatuNews. https://jatimsatunews.com/2025/09/kejapanan-gempol-desa-ke-20-dinilai.html
+
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/usr/bin/bash -lc 'p=$(rg --files '"'/home/suji/document/college/intervensi komunitas/sources/other' | rg 'nomor 3 tahun 2025.*md"'$'"' | head -1)
+rg -in 'diundangkan|ditetapkan di|2025|peralihan' \""'$p" | head -30
+sed -n '"'67,76p;344,351p' 'Makalah Social Mapping Desa Kejapanan.md'" in /home/suji/document/Zettelkasten/College 101/Zettelkasten/Literature Notes/Intervensi Komunitas
+ succeeded in 0ms:
+2:source_pdf: "penyelenggaraan partisipasi anak melalui forum anak - (permen pppa nomor 3 tahun 2025, 2025).pdf"
+14:PERATURAN MENTERI PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PENYELENGGARAAN PARTISIPASI ANAK MELALUI FORUM ANAK
+38:8. Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 1 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Berita Negara Republik Indonesia Tahun 2025 Nomor 132);
+668:BAB V KETENTUAN PERALIHAN
+670:Pasal 50 Forum Anak yang telah terbentuk sebelum Peraturan Menteri ini diundangkan, tetap menjalankan fungsi dan peran serta penyelenggaraannya dan wajib menyesuaikan dengan Peraturan Menteri ini paling lama 1 (satu) tahun sejak diundangkan.
+678:Pasal 52 Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.
+684:Ditetapkan di Jakarta pada tanggal 25 April 2025 MENTERI PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK REPUBLIK INDONESIA, Œ ARIFATUL CHOIRI FAUZI Diundangkan di Jakarta pada tanggal Д DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM REPUBLIK INDONESIA, Ѽ DHAHANA PUTRA
+686:BERITA NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR Ж
+690:LAMPIRAN I PERATURAN MENTERI PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PENYELENGGARAAN PARTISIPASI ANAK MELALUI FORUM ANAK
+793:LAMPIRAN II PERATURAN MENTERI PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PENYELENGGARAAN PARTISIPASI ANAK MELALUI FORUM ANAK
+936:||KELIMA|:|Keputusan ini mulai pada tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal MENTERI PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK REPUBLIK INDONESIA, (……………………………………………………..)||
+955:Ditetapkan di Jakarta pada tanggal
+977:LAMPIRAN III PERATURAN MENTERI PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG PENYELENGGARAAN PARTISIPASI ANAK MELALUI FORUM ANAK
+1232:|A.||Formulir Pemantauan, Evaluasi dan Pelaporan Personalia|-64- LAMPIRAN IV REPUBLIK INDONESIA NOMOR 3 TAHUN 2025 TENTANG MELALUI FORUM ANAK FORMULIR PEMANTAUAN, EVALUASI DAN PELAPORAN FORMULIR PEMANTAUAN, EVALUASI DAN PELAPORAN PERSONALIA DALAM PENYELENGGARAAN FORUM ANAK TAHUN …|PERATURAN MENTERI PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK PENYELENGGARAAN PARTISIPASI ANAK||
+## 2.2 Komposisi Partisipan
+
+| Kategori | Laki-laki | Perempuan | Kelompok usia | Disabilitas/kerentanan | Total |
+|---|---|---|---|---|---|
+| Pemerintah desa | 1 | - | Dewasa | - | 1 |
+| Tokoh masyarakat/agama | 1 | - | Dewasa | - | 1 |
+| Kelompok ekonomi | 1 | 1 | Dewasa | - | 2 |
+| Pemuda/perempuan | - | - | - | - | - |
+| Kelompok rentan lain | - | - | - | - | - |
+
+## 6.4 Konsolidasi Keputusan Prioritas
+
+| Masalah                                         | Skor APKL | Skor USG | Justifikasi                                                                                                                                                                         | Keputusan     |
+| ----------------------------------------------- | --------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| Rendahnya keaktifan Forum Anak                  | 17        | 13       | Skor tertinggi pada APKL dan USG. Masa kesempatan anak pendek, masalah ini berkaitan dengan Masalah 2 dan Masalah 3, dan kelembagaannya sudah tersedia sebagai titik awal.          | Utama         |
+| Stagnasi Karang Taruna                          | 15        | 11       | Berhubungan dua arah dengan Forum Anak. Perbaikannya bergantung pada dinamika internal Karang Taruna, sehingga lebih tepat menjadi mitra dan fokus lanjutan.                        | Cadangan      |
+| Jangkauan partisipasi lintas dusun belum merata | 15        | 10       | Cakupannya paling luas, tetapi menuntut koordinasi 12 dusun, 27 RW, dan 152 RT di luar kewenangan kelompok. Sebagian dapat dijangkau melalui perwakilan Forum Anak di setiap dusun. | Cadangan      |
+| Keterbatasan sumber daya pengelola peluang baru | 13        | 9        | Pengembangannya membutuhkan modal, kemampuan teknis, dan waktu yang panjang, sehingga kurang sesuai dengan kapasitas dan ruang lingkup intervensi kelompok saat ini.                | Tidak dipilih |
+
+codex
+**Lecturer’s feedback.** (1) **Partly met.** Tabel 3.1C now places adults dismissing children’s input under *Man* and lack of autonomy under *Method*. The table retains a fourth category and classifies an administrative bottleneck under *Material*. (2) **Partly met.** The new task table connects several *pendamping* duties to concrete contributions from *pengurus*. It leaves the *pembina* duties unmapped and gives little detail for the lecturer’s budgeting example. (3) **Answered, with an evidence problem.** The revision explicitly selects both groups and gives the joint session a clear purpose. The evidence supports inviting both groups, but it establishes the adults’ specific learning needs less firmly than the conclusion claims.
+
+### Material findings, ordered by impact
+
+1. **A child may be identifiable, and an instruction to insert names remains in the submission.** In §2.1, line 33, the interview row contains a single-letter identifier followed twice by “ISI NAMA INFORMANT SUJI LUPA.” Line 37 says initials protect confidentiality. The public document also gives the interview date, café, village, and the estimate that only two to four core officers are active. Together these details narrow the group considerably. The confirmed document decision specifies neutral codes I1–I3. Since no finding needs individual attribution, “tiga pengurus inti” alone would serve the analysis. Remove the identifier and placeholders, correct the confidentiality statement, and generalize the venue while retaining the template’s time-and-location information.
+
+2. **The recommendation attributes particular conduct and attitudes to adults whom the evidence does not identify.** In §1.1, line 18, and Tabel 3.1C, line 62, the paper attributes the competition cuts and unanswered proposals to the adults responsible for guiding the forum. Tabel 2.4, line 106, then states that *pembina dan pendamping* treated children as event helpers and failed to follow up. The interview establishes that adults cut the competition list and that a letter submitted through an intermediary did not emerge. It does not establish who cut the list, whether the intended recipient received the request, or why it stalled. One mentor was reportedly becoming more active. Tabel 2.3 correctly calls adult knowledge unknown, then §3.4 loses that qualification. Retain both participant groups and the joint exercise. Attribute the incidents to the actors actually identified, and present the adult KSA priorities as provisional until the proposed conversation confirms them.
+
+3. **The task analysis does not finish the lecturer’s requested duty-to-input mapping.** Tabel 2.2, line 74, lists the village head’s duties to establish the forum, form a supervisory team, and safeguard children’s rights. The continuation, lines 78–85, names both *pembina* and *pendamping* in its title, but its rows cover *pendamping* functions. The last row combines monitoring, evaluation, and funding, then explains only why funding and correspondence fall outside training. That leaves the reader unable to tell what the children contribute to budgeting or what becomes of monitoring and evaluation. Identify the responsible role for each selected duty, the specific input needed from *pengurus*, and the resulting learning or administrative need. Where a formal act requires no officer input, say so. For budgeting, distinguish a child-prepared statement of activity needs or estimated costs from the adult responsibility to secure funding. Pasal 8(2) also offers a concrete *pembina* example: members may recommend people for the supervisory team.
+
+4. **The recruitment diagnosis blurs ordinary membership and selection for office.** Tabel 3.1B, line 56, places “Anggota direkrut tanpa seleksi” opposite the statutory selection stages for *pengurus*. Tabel 2.4, line 107, again treats initial recruitment without selection as a defect. Pasal 17(1)–(2) provides for voluntary membership with written parent or guardian consent. Pasal 15 and Pasal 22 apply selection requirements to prospective officers. As written, a reader could introduce competitive screening for ordinary members while overlooking consent. Carry the distinction already present in §3.2 through the diagnosis and recommendations. For the proposed officer-selection team, Pasal 22(3) identifies the *pendamping*, previous-period *fasilitator*, and previous-period *pengurus*. The responsible-parties cell currently omits the latter two.
+
+5. **The person analysis applies officer standards to ordinary school-age members.** Tabel 2.2, lines 72–73, distinguishes officers who chair meetings and prepare selection from members who attend meetings, perform division tasks, and invite peers. Tabel 2.3, lines 93–95, puts both groups under the officer standards for all three rows. The adult row then follows, leaving no member-specific comparison. The limitation at line 98 acknowledges that members were not interviewed, but the table still presents their supposed gaps and §3.4 calls the entire child component “sesi pengurus.” Identify which activities both groups can use, which belong to officers, and which member needs remain to be checked. This preserves the stated participant scope without assigning officer deficits to every child.
+
+6. **Several youth KSA findings turn constraints or unmeasured attitudes into personal deficits.** Tabel 3.1C, line 62, declares “Komitmen pengurus yang tidak aktif rendah.” The interview records work obligations and difficulty contacting some officers. The lecturer’s note says “mungkin tidak punya komitmen.” Tabel 2.3, line 93, similarly says “tidak pernah rapat” where the field evidence specifies *this year*. At line 95, “Menunggu undangan” becomes an attitude deficit even though the officers had already initiated a request through an intermediary. At line 94, openness to children from other hamlets is explicitly unassessed. These distinctions change whether the response should be practice, a clearer submission route, or a scheduling adjustment. Preserve the observed behaviour and time period, distinguish practice needs from demonstrated inability, and label inclusion across hamlets as a design objective pending assessment.
+
+7. **Some explicit KSA priorities disappear between the task table and the final training row.** Tabel 2.3, lines 93 and 96, calls for recording meetings and practising adult facilitation of a child-led meeting. Tabel 2.4, line 106, names a meeting simulation for children and adult practice responding to presentations. Neither activity explicitly covers those two skills. The final row also names *tugas pendamping* where the identified knowledge need covers both *pembina* and *pendamping*. In the other direction, adult guidance during officer selection appears at lines 74 and 82, then disappears from the adult person analysis. Give each retained skill a corresponding action in line 106, such as producing minutes in the simulation or having an adult facilitate while children retain the decision. Mark adult selection support as provisional or give it a corresponding baseline and exercise.
+
+8. **The fishbone still has overlapping categories and an unresolved classification choice.** Tabel 3.1C, lines 62–64, follows the written template’s four-category example despite the lecturer naming three categories for the revision. Retaining environmental context has a basis in the prior assessment, whose §7.4 explicitly treats it as an aggravating condition. The current row, however, repeats the treatment of children as helpers under both *Man* and *Environment*, and its synthesis puts “prosedur desa” under *Material* although the same row puts the missing submission route under *Method*. Use the three requested categories for the main causal analysis and retain environmental constraints as context. Classify the correspondence route once under *Method* and reserve *Material* for resources such as funds and space.
+
+9. **The adult participant list does not reconcile two field accounts.** The prior assessment, §7.4, identifies mentoring support from the village government and SDN Kejapanan V. The TNA interview identifies former Karang Taruna officers and records that informants understood *pembina* and *pendamping* as the same people. The identity table and §1.2 list village officials and former Karang Taruna officers, while Tabel 3.1A, line 48, says simply that mentors come from former Karang Taruna officers. The school connection disappears without explanation. Pasal 10(a) establishes who may serve, not who currently holds the local appointment. Distinguish formal roles, the earlier MAP account, and the people recognized by the children. Make confirmation of current assignments part of identifying invitees, without presuming the school representative still serves.
+
+10. **The statutory duty to forward input is broader in the paper than in the regulation.** Tabel 2.2, lines 74 and 83, describes receiving member input and forwarding it to “pihak terkait,” then derives a requirement for a written activity proposal delivered directly. Pasal 11(3), transcript page 9, specifically concerns members’ input on the local implementation of children’s rights and forwarding it to the relevant *perangkat daerah*. The article does not prescribe a direct written route for every village activity proposal. Preserve the narrower legal duty and identify the written proposal as a locally proposed exercise. This also avoids treating use of an intermediary as evidence, by itself, of poor advocacy.
+
+11. **Some field details are more definite in the paper than in the authorized record.** In §1.1, line 16, the fine falls on “RT yang tidak mengirim anak.” *Klarifikasi Suji* describes a collective fine on all RTs in certain RWs if no child was sent. These are different mechanisms of pressure. Tabel 3.1B and Tabel 2.3 also present belief in a five-year term as established, although the interview note marks that item **[cek]**. Tabel 3.1A, line 50, assigns government working hours to the adult group even though some mentors are former Karang Taruna officers and adult availability was not measured. Correct the scope of the fine, qualify the unconfirmed interview detail, and describe adult scheduling as an arrangement to confirm.
+
+12. **The document-study trail is incomplete where the source of a claim matters.** In §2.1, line 34, “Telaah dokumen” repeats the method in the instrument column. The document list omits the news report used in Tabel 3.1A. The earlier group assessment supplies the priority scores, actor grid, and fishbone throughout §§1.1–1.2 and 3.1C, but appears only as “laporan asesmen kelompok” and has no identifiable reference entry. At line 47, the placement of the Hidayatie citation also makes it appear to support the SK. The article reports the village head’s account of child-friendly status, the forum, and the library. It does not document the decree. Identify the earlier report by title, distinguish the SK evidence from the news attribution, and describe the actual document-review procedure or instrument used. [Hidayatie article](https://jatimsatunews.com/2025/09/kejapanan-gempol-desa-ke-20-dinilai.html)
+
+### Editorial findings
+
+13. **Several expressions obscure the level of precision the evidence supports.** In §2.1, line 33, “mengukur pengetahuan, keterampilan, dan sikap” implies a measurement procedure, while the method elicited participants’ accounts and included no practice observation. In Tabel 3.1B, line 56, “sekitar 30-an” marks approximation twice. In Tabel 2.2, line 76, “Tugas pembina dan pendamping saling bergantung dengan tugas pengurus” leaves the direction of dependence unclear. Describe the interview as eliciting self-reports, use one marker of approximation, and identify who needs which contribution from whom.
+
+14. **Editorial preference: the explanation after Tabel 3.1C repeats the table’s structure.** Lines 62–64 first enumerate the causes, regroup them as “Pertama … Kedua … Ketiga,” and then map each root to a category again. The repeated machinery makes the substantive distinctions harder to find. The paragraph’s most useful contributions are the relationship to the earlier fishbone and the evidentiary limit on adult causes. Retain those points and condense the repeated enumeration.
+tokens used
+53,054
+**Lecturer’s feedback.** (1) **Partly met.** Tabel 3.1C now places adults dismissing children’s input under *Man* and lack of autonomy under *Method*. The table retains a fourth category and classifies an administrative bottleneck under *Material*. (2) **Partly met.** The new task table connects several *pendamping* duties to concrete contributions from *pengurus*. It leaves the *pembina* duties unmapped and gives little detail for the lecturer’s budgeting example. (3) **Answered, with an evidence problem.** The revision explicitly selects both groups and gives the joint session a clear purpose. The evidence supports inviting both groups, but it establishes the adults’ specific learning needs less firmly than the conclusion claims.
+
+### Material findings, ordered by impact
+
+1. **A child may be identifiable, and an instruction to insert names remains in the submission.** In §2.1, line 33, the interview row contains a single-letter identifier followed twice by “ISI NAMA INFORMANT SUJI LUPA.” Line 37 says initials protect confidentiality. The public document also gives the interview date, café, village, and the estimate that only two to four core officers are active. Together these details narrow the group considerably. The confirmed document decision specifies neutral codes I1–I3. Since no finding needs individual attribution, “tiga pengurus inti” alone would serve the analysis. Remove the identifier and placeholders, correct the confidentiality statement, and generalize the venue while retaining the template’s time-and-location information.
+
+2. **The recommendation attributes particular conduct and attitudes to adults whom the evidence does not identify.** In §1.1, line 18, and Tabel 3.1C, line 62, the paper attributes the competition cuts and unanswered proposals to the adults responsible for guiding the forum. Tabel 2.4, line 106, then states that *pembina dan pendamping* treated children as event helpers and failed to follow up. The interview establishes that adults cut the competition list and that a letter submitted through an intermediary did not emerge. It does not establish who cut the list, whether the intended recipient received the request, or why it stalled. One mentor was reportedly becoming more active. Tabel 2.3 correctly calls adult knowledge unknown, then §3.4 loses that qualification. Retain both participant groups and the joint exercise. Attribute the incidents to the actors actually identified, and present the adult KSA priorities as provisional until the proposed conversation confirms them.
+
+3. **The task analysis does not finish the lecturer’s requested duty-to-input mapping.** Tabel 2.2, line 74, lists the village head’s duties to establish the forum, form a supervisory team, and safeguard children’s rights. The continuation, lines 78–85, names both *pembina* and *pendamping* in its title, but its rows cover *pendamping* functions. The last row combines monitoring, evaluation, and funding, then explains only why funding and correspondence fall outside training. That leaves the reader unable to tell what the children contribute to budgeting or what becomes of monitoring and evaluation. Identify the responsible role for each selected duty, the specific input needed from *pengurus*, and the resulting learning or administrative need. Where a formal act requires no officer input, say so. For budgeting, distinguish a child-prepared statement of activity needs or estimated costs from the adult responsibility to secure funding. Pasal 8(2) also offers a concrete *pembina* example: members may recommend people for the supervisory team.
+
+4. **The recruitment diagnosis blurs ordinary membership and selection for office.** Tabel 3.1B, line 56, places “Anggota direkrut tanpa seleksi” opposite the statutory selection stages for *pengurus*. Tabel 2.4, line 107, again treats initial recruitment without selection as a defect. Pasal 17(1)–(2) provides for voluntary membership with written parent or guardian consent. Pasal 15 and Pasal 22 apply selection requirements to prospective officers. As written, a reader could introduce competitive screening for ordinary members while overlooking consent. Carry the distinction already present in §3.2 through the diagnosis and recommendations. For the proposed officer-selection team, Pasal 22(3) identifies the *pendamping*, previous-period *fasilitator*, and previous-period *pengurus*. The responsible-parties cell currently omits the latter two.
+
+5. **The person analysis applies officer standards to ordinary school-age members.** Tabel 2.2, lines 72–73, distinguishes officers who chair meetings and prepare selection from members who attend meetings, perform division tasks, and invite peers. Tabel 2.3, lines 93–95, puts both groups under the officer standards for all three rows. The adult row then follows, leaving no member-specific comparison. The limitation at line 98 acknowledges that members were not interviewed, but the table still presents their supposed gaps and §3.4 calls the entire child component “sesi pengurus.” Identify which activities both groups can use, which belong to officers, and which member needs remain to be checked. This preserves the stated participant scope without assigning officer deficits to every child.
+
+6. **Several youth KSA findings turn constraints or unmeasured attitudes into personal deficits.** Tabel 3.1C, line 62, declares “Komitmen pengurus yang tidak aktif rendah.” The interview records work obligations and difficulty contacting some officers. The lecturer’s note says “mungkin tidak punya komitmen.” Tabel 2.3, line 93, similarly says “tidak pernah rapat” where the field evidence specifies *this year*. At line 95, “Menunggu undangan” becomes an attitude deficit even though the officers had already initiated a request through an intermediary. At line 94, openness to children from other hamlets is explicitly unassessed. These distinctions change whether the response should be practice, a clearer submission route, or a scheduling adjustment. Preserve the observed behaviour and time period, distinguish practice needs from demonstrated inability, and label inclusion across hamlets as a design objective pending assessment.
+
+7. **Some explicit KSA priorities disappear between the task table and the final training row.** Tabel 2.3, lines 93 and 96, calls for recording meetings and practising adult facilitation of a child-led meeting. Tabel 2.4, line 106, names a meeting simulation for children and adult practice responding to presentations. Neither activity explicitly covers those two skills. The final row also names *tugas pendamping* where the identified knowledge need covers both *pembina* and *pendamping*. In the other direction, adult guidance during officer selection appears at lines 74 and 82, then disappears from the adult person analysis. Give each retained skill a corresponding action in line 106, such as producing minutes in the simulation or having an adult facilitate while children retain the decision. Mark adult selection support as provisional or give it a corresponding baseline and exercise.
+
+8. **The fishbone still has overlapping categories and an unresolved classification choice.** Tabel 3.1C, lines 62–64, follows the written template’s four-category example despite the lecturer naming three categories for the revision. Retaining environmental context has a basis in the prior assessment, whose §7.4 explicitly treats it as an aggravating condition. The current row, however, repeats the treatment of children as helpers under both *Man* and *Environment*, and its synthesis puts “prosedur desa” under *Material* although the same row puts the missing submission route under *Method*. Use the three requested categories for the main causal analysis and retain environmental constraints as context. Classify the correspondence route once under *Method* and reserve *Material* for resources such as funds and space.
+
+9. **The adult participant list does not reconcile two field accounts.** The prior assessment, §7.4, identifies mentoring support from the village government and SDN Kejapanan V. The TNA interview identifies former Karang Taruna officers and records that informants understood *pembina* and *pendamping* as the same people. The identity table and §1.2 list village officials and former Karang Taruna officers, while Tabel 3.1A, line 48, says simply that mentors come from former Karang Taruna officers. The school connection disappears without explanation. Pasal 10(a) establishes who may serve, not who currently holds the local appointment. Distinguish formal roles, the earlier MAP account, and the people recognized by the children. Make confirmation of current assignments part of identifying invitees, without presuming the school representative still serves.
+
+10. **The statutory duty to forward input is broader in the paper than in the regulation.** Tabel 2.2, lines 74 and 83, describes receiving member input and forwarding it to “pihak terkait,” then derives a requirement for a written activity proposal delivered directly. Pasal 11(3), transcript page 9, specifically concerns members’ input on the local implementation of children’s rights and forwarding it to the relevant *perangkat daerah*. The article does not prescribe a direct written route for every village activity proposal. Preserve the narrower legal duty and identify the written proposal as a locally proposed exercise. This also avoids treating use of an intermediary as evidence, by itself, of poor advocacy.
+
+11. **Some field details are more definite in the paper than in the authorized record.** In §1.1, line 16, the fine falls on “RT yang tidak mengirim anak.” *Klarifikasi Suji* describes a collective fine on all RTs in certain RWs if no child was sent. These are different mechanisms of pressure. Tabel 3.1B and Tabel 2.3 also present belief in a five-year term as established, although the interview note marks that item **[cek]**. Tabel 3.1A, line 50, assigns government working hours to the adult group even though some mentors are former Karang Taruna officers and adult availability was not measured. Correct the scope of the fine, qualify the unconfirmed interview detail, and describe adult scheduling as an arrangement to confirm.
+
+12. **The document-study trail is incomplete where the source of a claim matters.** In §2.1, line 34, “Telaah dokumen” repeats the method in the instrument column. The document list omits the news report used in Tabel 3.1A. The earlier group assessment supplies the priority scores, actor grid, and fishbone throughout §§1.1–1.2 and 3.1C, but appears only as “laporan asesmen kelompok” and has no identifiable reference entry. At line 47, the placement of the Hidayatie citation also makes it appear to support the SK. The article reports the village head’s account of child-friendly status, the forum, and the library. It does not document the decree. Identify the earlier report by title, distinguish the SK evidence from the news attribution, and describe the actual document-review procedure or instrument used. [Hidayatie article](https://jatimsatunews.com/2025/09/kejapanan-gempol-desa-ke-20-dinilai.html)
+
+### Editorial findings
+
+13. **Several expressions obscure the level of precision the evidence supports.** In §2.1, line 33, “mengukur pengetahuan, keterampilan, dan sikap” implies a measurement procedure, while the method elicited participants’ accounts and included no practice observation. In Tabel 3.1B, line 56, “sekitar 30-an” marks approximation twice. In Tabel 2.2, line 76, “Tugas pembina dan pendamping saling bergantung dengan tugas pengurus” leaves the direction of dependence unclear. Describe the interview as eliciting self-reports, use one marker of approximation, and identify who needs which contribution from whom.
+
+14. **Editorial preference: the explanation after Tabel 3.1C repeats the table’s structure.** Lines 62–64 first enumerate the causes, regroup them as “Pertama … Kedua … Ketiga,” and then map each root to a category again. The repeated machinery makes the substantive distinctions harder to find. The paragraph’s most useful contributions are the relationship to the earlier fishbone and the evidentiary limit on adult causes. Retain those points and condense the repeated enumeration.
