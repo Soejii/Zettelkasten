@@ -1,0 +1,76 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-27T20:30:00+07:00",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "inter-tight": {
+      "family": "Inter Tight",
+      "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;900&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "agenda",
+    "tes-awal",
+    "m1",
+    "m1-forum",
+    "m1-anggota",
+    "m1-kuis",
+    "m1-seleksi",
+    "m1-tangga",
+    "m2",
+    "m2-sk",
+    "m2-kuis",
+    "m2-tugas",
+    "m2-spes",
+    "m2-aktif",
+    "m3",
+    "m3-tanya",
+    "m4",
+    "m4-batas",
+    "m4-agenda",
+    "m4-usulan",
+    "m4-latihan",
+    "penutup-tes",
+    "sampai-jumpa"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Pembukaan, kesepakatan, dan tes awal",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Materi 1: mengenal Forum Anak, seleksi, dan tangga partisipasi",
+      "start": "m1"
+    },
+    "s3": {
+      "description": "Materi 2: struktur, uraian tugas, dan spesifikasi jabatan",
+      "start": "m2"
+    },
+    "s4": {
+      "description": "Materi 3: diskusi terpandu Forum Kita",
+      "start": "m3"
+    },
+    "s5": {
+      "description": "Materi 4: rapat pengurus untuk merancang lomba",
+      "start": "m4"
+    },
+    "s6": {
+      "description": "Penutup, tes akhir, dan tugas minggu ini",
+      "start": "penutup-tes"
+    }
+  },
+  "title": "Pelatihan Pengurus Forum Anak"
+}

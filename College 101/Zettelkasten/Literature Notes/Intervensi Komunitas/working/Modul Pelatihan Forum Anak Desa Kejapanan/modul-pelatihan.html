@@ -1,0 +1,556 @@
+<title>Modul Pelatihan Forum Anak Desa Kejapanan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap">
+<style>
+/* Layout: Swiss grid. Black ink on white, flush-left grotesk, thick black rules as structure, a narrow label column beside a wide text column, giant materi numerals. Single light theme by choice, no radius anywhere. */
+:root{--paper:#ffffff;--ink:#000000;--grey:#555555;--pale:#f0f0f0;
+  --font:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box;border-radius:0!important}
+body{background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 80px}
+a{color:var(--ink)}
+a:focus-visible,summary:focus-visible,.tbl:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+@media (min-width:1080px){.wrap{grid-template-columns:180px minmax(0,1fr);gap:48px}}
+main{min-width:0;display:grid;gap:72px}
+nav.toc{display:none}
+@media (min-width:1080px){nav.toc{display:block;position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;border-top:10px solid var(--ink);padding-top:10px}}
+nav.toc p{margin:0 0 10px;font-size:12px;font-weight:700}
+nav.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+nav.toc a{display:block;padding:4px 0;font-size:13.5px;text-decoration:none;border-bottom:1px solid var(--ink)}
+nav.toc a:hover{background:var(--ink);color:var(--paper)}
+nav.toc .sub a{padding-left:14px;font-size:13px}
+.toc-m{display:block;border-top:10px solid var(--ink);padding-top:10px}
+@media (min-width:1080px){.toc-m{display:none}}
+.toc-m summary{cursor:pointer;font-weight:700;font-size:14px}
+.toc-m ol{margin:10px 0 0;padding-left:20px;columns:2;column-gap:24px;font-size:14px}
+.sheet{border-top:10px solid var(--ink);padding-top:14px;min-width:0}
+.stack{display:grid;gap:14px;min-width:0}
+.stack-lg{display:grid;gap:32px;min-width:0}
+.stack>*,.stack-lg>*,.materi>*,.form>*{min-width:0}
+h1,h2,h3,h4{font-family:var(--font);text-wrap:balance;margin:0}
+h1{font-weight:900;font-size:clamp(44px,8.5vw,112px);line-height:.88;letter-spacing:-.045em;max-width:12ch}
+h2{font-weight:900;font-size:clamp(32px,5vw,60px);line-height:.92;letter-spacing:-.035em}
+h3{font-weight:900;font-size:clamp(22px,2.8vw,32px);line-height:1;letter-spacing:-.025em}
+h4,h3.label{font-size:12px;font-weight:700;letter-spacing:0;line-height:1.3;border-top:2px solid var(--ink);padding-top:6px;text-transform:none}
+p{margin:0;max-width:66ch}
+.eyebrow{font-size:12px;font-weight:700}
+.lede{font-size:20px;font-weight:500}
+.note{font-size:14px;color:var(--grey);max-width:66ch}
+header.sheet{display:grid;gap:22px}
+.ident{display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--ink);margin:0}
+.ident div{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:8px 0;border-bottom:1px solid var(--ink)}
+@media (min-width:700px){.ident div{grid-template-columns:160px minmax(0,1fr);gap:24px}}
+.ident dt{font-weight:700;font-size:13px}
+.ident dd{margin:0;font-size:15px}
+.competency{display:grid;gap:12px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0}
+.competency .name{font-weight:900;font-size:clamp(26px,3.6vw,40px);line-height:1;letter-spacing:-.03em}
+ol.kb,.goals,ol.steps{margin:0;padding:0;list-style:none;display:grid;gap:0;border-top:2px solid var(--ink)}
+ol.kb{counter-reset:kb}.goals{counter-reset:gl}ol.steps{counter-reset:st}
+ol.kb li,.goals li,ol.steps>li{position:relative;padding:9px 0 9px 44px;border-bottom:1px solid var(--ink)}
+ol.kb li{counter-increment:kb}.goals li{counter-increment:gl}ol.steps>li{counter-increment:st}
+ol.kb li::before{content:counter(kb,decimal-leading-zero)}
+.goals li::before{content:counter(gl,decimal-leading-zero)}
+ol.steps>li::before{content:counter(st,decimal-leading-zero)}
+ol.kb li::before,.goals li::before,ol.steps>li::before{position:absolute;left:0;top:11px;font-weight:700;font-size:12px;font-variant-numeric:tabular-nums}
+ol.steps ol{margin:8px 0 0;padding-left:20px;display:grid;gap:4px}
+ol.plain{margin:0;padding-left:22px;display:grid;gap:6px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:2px solid var(--ink)}
+@media (min-width:760px){.flow{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.flow .step{display:grid;gap:6px;align-content:start;padding:12px 0;border-bottom:1px solid var(--ink);min-width:0}
+@media (min-width:760px){.flow .step{padding:12px 14px 12px 12px;border-bottom:0;border-left:1px solid var(--ink)}.flow .step:first-child{border-left:0;padding-left:0}}
+.flow .step i{font-style:normal;font-size:12px;font-weight:500}
+.flow .step b{font-weight:900;font-size:20px;letter-spacing:-.02em;line-height:1}
+.flow .step span{font-size:14px}
+.tbl{max-width:100%;min-width:0;overflow-x:auto;border-top:2px solid var(--ink)}
+.tbl.wide table{min-width:640px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--ink)}
+th{font-size:12px;font-weight:700}
+td.num,th.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--ink);padding:1px 6px;white-space:nowrap}
+mark{background:var(--ink);color:var(--paper);padding:0 4px}
+.meeting-head{display:grid;gap:12px}
+.meeting-head .meta{display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--ink)}
+@media (min-width:700px){.meeting-head .meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
+.meeting-head .meta span{padding:8px 0;border-bottom:1px solid var(--ink);font-size:15px}
+.materi{display:grid;grid-template-columns:minmax(0,1fr);gap:20px 32px;padding-top:28px;border-top:6px solid var(--ink);min-width:0}
+@media (min-width:860px){.materi{display:block;position:relative;padding-left:232px}.materi>*+*{margin-top:20px}.materi>.materi-title{position:absolute;left:0;top:28px;width:200px;margin-top:0}.materi>.materi-title+*{margin-top:0}}
+.materi-title{display:grid;gap:8px;align-content:start}
+.mnum{font-weight:900;font-size:clamp(84px,12vw,150px);line-height:.78;letter-spacing:-.06em}
+.materi-title .tags{display:flex;flex-wrap:wrap;gap:4px}
+.spec{display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--ink);margin:0}
+.spec div{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:8px 0;border-bottom:1px solid var(--ink);min-width:0}
+@media (min-width:640px){.spec div{grid-template-columns:150px minmax(0,1fr);gap:20px}}
+.spec dt{font-size:13px;font-weight:700}
+.spec dd{margin:0;font-size:15px}
+.lecture{display:grid;gap:10px;background:var(--pale);padding:16px 18px}
+.lecture h4{border-top-color:var(--ink)}
+.lecture ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.example{font-style:italic;border-left:4px solid var(--ink);padding-left:12px}
+.form{border:2px dashed var(--ink);padding:16px;display:grid;gap:12px;min-width:0}
+.form table td:last-child{min-width:120px}
+.blank{color:var(--grey);font-size:13px}
+.refs p{padding-left:2em;text-indent:-2em;max-width:none}
+.foot{font-size:12px;font-weight:700;border-top:2px solid var(--ink);padding-top:8px}
+section[id],article[id]{scroll-margin-top:24px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<div class="wrap" lang="id">
+<nav class="toc" aria-label="Daftar isi">
+  <p>Isi modul</p>
+  <ol>
+    <li><a href="#kompetensi">Kompetensi</a></li>
+    <li><a href="#alur">Alur</a></li>
+    <li><a href="#pertemuan-1">Organisasi dan rapat</a></li>
+    <li class="sub"><a href="#materi-1">Materi 1</a></li>
+    <li class="sub"><a href="#materi-2">Materi 2</a></li>
+    <li class="sub"><a href="#materi-3">Materi 3</a></li>
+    <li class="sub"><a href="#materi-4">Materi 4</a></li>
+    <li><a href="#antarpertemuan">Tugas antarpertemuan</a></li>
+    <li><a href="#pertemuan-2">Pertemuan 2</a></li>
+    <li class="sub"><a href="#materi-5">Materi 5</a></li>
+    <li class="sub"><a href="#materi-6">Materi 6</a></li>
+    <li><a href="#evaluasi">Evaluasi</a></li>
+    <li><a href="#lampiran">Lampiran</a></li>
+    <li><a href="#pustaka">Daftar pustaka</a></li>
+  </ol>
+</nav>
+
+<main>
+<details class="sheet toc-m"><summary>Isi modul</summary><ol>
+<li><a href="#kompetensi">Kompetensi</a></li><li><a href="#alur">Alur</a></li><li><a href="#pertemuan-1">Organisasi dan rapat</a></li><li><a href="#materi-1">Materi 1</a></li><li><a href="#materi-2">Materi 2</a></li><li><a href="#materi-3">Materi 3</a></li><li><a href="#materi-4">Materi 4</a></li><li><a href="#antarpertemuan">Tugas antarpertemuan</a></li><li><a href="#pertemuan-2">Pertemuan 2</a></li><li><a href="#materi-5">Materi 5</a></li><li><a href="#materi-6">Materi 6</a></li><li><a href="#evaluasi">Evaluasi</a></li><li><a href="#lampiran">Lampiran</a></li><li><a href="#pustaka">Daftar pustaka</a></li>
+</ol></details>
+
+<!-- ============ HEADER ============ -->
+<header class="sheet stack">
+  <span class="eyebrow">Modul Pelatihan · Intervensi Komunitas</span>
+  <h1>Mengelola Kegiatan Organisasi Forum Anak</h1>
+  <p class="lede">Forum Anak Desa Kejapanan, Kecamatan Gempol, Kabupaten Pasuruan</p>
+  <dl class="ident">
+    <div><dt>Kelompok</dt><dd>Kelompok 1: Nizar Ardiyanto Dihan Priyatama (240811600550), Rafi Mahadika Sujianto (240811606606), Rafi Yusuf Novianto (240811610441)</dd></div>
+    <div><dt>Mata kuliah</dt><dd>Intervensi Komunitas</dd></div>
+    <div><dt>Sasaran</dt><dd>Lima anak dari Forum Anak Desa Kejapanan yang dapat hadir. TNA memperkirakan pengurus inti yang masih aktif berjumlah dua sampai empat orang</dd></div>
+    <div><dt>Dasar</dt><dd><em>Training Need Assessment</em> Forum Anak Desa Kejapanan, khususnya Tabel 2.3 baris pengurus inti</dd></div>
+    <div><dt>Waktu</dt><dd>Pertemuan 1: Sabtu, 28 November 2026, jam disepakati dengan pengurus. Pertemuan 2: sekitar satu minggu setelahnya, tanggal diputuskan pengurus pada Materi 4</dd></div>
+    <div><dt>Fasilitator</dt><dd>Mahasiswa 1 sebagai fasilitator utama, Mahasiswa 2 sebagai fasilitator pendamping yang mencatat jalannya kegiatan, dan Mahasiswa 3 sebagai petugas dokumentasi dan perlengkapan</dd></div>
+  </dl>
+  <p class="note">TNA menyarankan sesi anak pada hari Minggu atau sore hari sepulang sekolah karena pengurus masih bersekolah pada hari Sabtu. Pertemuan 1 diadakan pada hari Sabtu sebagai penyesuaian pelaksanaan, dengan jam yang disepakati bersama pengurus.</p>
+</header>
+
+<!-- ============ KOMPETENSI ============ -->
+<section class="sheet stack-lg" id="kompetensi">
+  <h2>Kompetensi yang Dilatih</h2>
+  <div class="competency">
+    <span class="name">Mengelola Kegiatan Organisasi Forum Anak</span>
+    <p><b>Definisi:</b> Kemampuan dalam menjalankan struktur Forum Anak, yaitu membagi tugas sesuai jabatan, bermusyawarah dalam rapat, menyampaikan usulan kegiatan secara langsung, serta melaksanakan dan mengevaluasi kegiatan bersama sesama pengurus.</p>
+  </div>
+  <div class="stack">
+    <h3 class="label">Perilaku kunci</h3>
+    <ol class="kb">
+      <li>Menjelaskan tugas tiap jabatan dalam SK serta ketentuan keanggotaan, seleksi, dan masa bakti pengurus.</li>
+      <li>Memimpin rapat dan mencatat hasilnya.</li>
+      <li>Memutuskan kegiatan melalui musyawarah pengurus.</li>
+      <li>Membagi tugas kegiatan sesuai jabatan.</li>
+      <li>Menyusun usulan kegiatan singkat beserta daftar kebutuhan dan biayanya, lalu menyampaikannya langsung kepada pendamping atau pembina.</li>
+      <li>Memberi umpan balik kepada sesama pengurus tentang pelaksanaan tugas tanpa merusak hubungan.</li>
+    </ol>
+  </div>
+  <div class="stack">
+    <h3 class="label">Tujuan umum</h3>
+    <ol class="plain">
+      <li>Peserta dapat menjelaskan tugas tiap jabatan Forum Anak serta ketentuan keanggotaan, seleksi, dan masa bakti pengurus.</li>
+      <li>Peserta mampu memimpin rapat yang menghasilkan keputusan dan pembagian tugas yang tercatat.</li>
+      <li>Peserta mampu menyusun usulan kegiatan beserta daftar kebutuhan dan biayanya, lalu menyampaikannya secara langsung kepada penerima yang dipilih.</li>
+      <li>Peserta mampu menerapkan keterampilan tersebut dalam pelaksanaan lomba dan memberi umpan balik kepada sesama pengurus.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ALUR ============ -->
+<section class="sheet stack-lg" id="alur">
+  <h2>Alur</h2>
+  <p>Pelatihan bergerak dari pengetahuan, ke keterampilan, ke penerapan, lalu ke sikap. Pengurus perlu mengetahui tugas tiap jabatan sebelum dapat membagi tugas dalam rapat. Pengurus juga perlu menjalani sendiri rapat dan lomba sebelum dapat memberi umpan balik yang konkret tentang tugas yang terlaksana dan yang terlewat.</p>
+  <p class="note">Setiap kotak memuat tahap, materi, dan KSA yang dibentuk.</p>
+  <div class="flow" role="list">
+    <div class="step" role="listitem"><i>Tahap 1 · Materi 1 dan Materi 2</i><b>Pengetahuan</b><span>Ketentuan keanggotaan, seleksi, dan masa bakti. Tugas dan spesifikasi tiap jabatan</span></div>
+    <div class="step" role="listitem"><i>Tahap 2 · Materi 3</i><b>Pemeriksaan kondisi awal</b><span>Pengalaman forum selama ini, hambatan, dan gagasan kegiatan</span></div>
+    <div class="step" role="listitem"><i>Tahap 3 · Materi 4</i><b>Keterampilan</b><span>Memimpin rapat, mencatat, membagi tugas, menyusun usulan beserta biaya, dan berlatih menyampaikannya</span></div>
+    <div class="step" role="listitem"><i>Tahap 4 · Tugas antarpertemuan dan Materi 5</i><b>Penerapan</b><span>Menyampaikan usulan secara langsung, lalu menjalankan lomba sesuai pembagian tugas</span></div>
+    <div class="step" role="listitem"><i>Tahap 5 · Materi 6</i><b>Sikap</b><span>Memberi umpan balik tentang pelaksanaan tugas dan merefleksikan keputusan yang dipegang pengurus</span></div>
+  </div>
+</section>
+
+<!-- ============ PERTEMUAN 1 ============ -->
+<section class="sheet stack-lg" id="pertemuan-1">
+  <div class="meeting-head">
+    <h2>Cara Kerja Organisasi dan Rapat Pengurus</h2>
+    <div class="meta"><span><b>Tempat:</b> Lumbung atau pendopo balai desa, disepakati dengan pengurus</span><span><b>Perkiraan durasi:</b> sekitar 4 jam 45 menit termasuk istirahat</span></div>
+  </div>
+
+  <!-- Pembukaan -->
+  <article class="materi">
+    <div class="materi-title"><h3>Pembukaan</h3></div>
+    <dl class="spec">
+      <div><dt>Waktu pelaksanaan</dt><dd>25 menit</dd></div>
+      <div><dt>Alat yang digunakan</dt><dd>Lembar tes awal atau tautan Google Form, bolpen, kertas plano, spidol</dd></div>
+    </dl>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Fasilitator dan peserta saling memperkenalkan diri dengan menyebut nama panggilan dan satu kegiatan yang disukai.</li>
+      <li>Fasilitator menjelaskan tujuan dua pertemuan secara singkat, yaitu mempelajari cara kerja organisasi lalu menjalankan satu kegiatan bersama.</li>
+      <li>Peserta dan fasilitator menyusun kesepakatan bersama tentang waktu, giliran berbicara, dan penggunaan telepon genggam. Kesepakatan ditulis di kertas plano dan ditempel.</li>
+      <li>Peserta mengerjakan tes awal secara mandiri selama 15 menit (Lampiran 1).</li>
+    </ol></div>
+  </article>
+
+  <!-- Materi 1 -->
+  <article class="materi" id="materi-1">
+    <div class="materi-title"><span class="mnum" aria-hidden="true">01</span><span class="eyebrow">Materi 1</span><h3>Mengenal Forum Anak</h3><div class="tags"><span class="chip">Perilaku kunci 1</span></div></div>
+    <div class="stack"><h4>Tujuan khusus</h4>
+    <ol class="goals">
+      <li>Peserta dapat membedakan ketentuan anggota dan pengurus Forum Anak.</li>
+      <li>Peserta dapat menyebutkan masa bakti pengurus dan mengurutkan empat tahapan seleksi pengurus.</li>
+      <li>Peserta dapat menempatkan pengalaman kegiatan forum selama ini pada tangga partisipasi.</li>
+    </ol></div>
+    <dl class="spec">
+      <div><dt>Waktu pelaksanaan</dt><dd>40 menit</dd></div>
+      <div><dt>Metode pembelajaran</dt><dd>Ceramah interaktif, kuis benar atau salah, dan diskusi</dd></div>
+      <div class="wide"><dt>Alat yang digunakan</dt><dd>Media presentasi atau kertas plano bergambar tangga partisipasi, kertas, dan bolpen</dd></div>
+    </dl>
+    <div class="lecture"><h4>Isi materi ceramah</h4>
+    <ol>
+      <li><b>Fungsi Forum Anak.</b> Forum Anak berfungsi sebagai sarana strategis bagi anak untuk berpartisipasi dalam proses pembangunan sesuai jenjang wilayahnya (<em>Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025</em>, 2025, Pasal 25).</li>
+      <li><b>Anggota.</b> Anggota berasal dari semua anak. Keterlibatan anggota didasarkan pada kesadaran diri, tanpa paksaan, dan dengan surat persetujuan dari orang tua atau wali (Pasal 17).</li>
+      <li><b>Pengurus.</b> Beberapa syarat pengurus adalah berusia 12 sampai 17 tahun, aktif dalam Forum Anak atas dasar kesadaran sendiri dan tanpa paksaan, bersedia mengikuti rangkaian seleksi, serta mengisi surat pernyataan kesediaan dengan melampirkan surat persetujuan dari orang tua atau wali. Syarat lainnya mencakup kewarganegaraan, pemahaman prinsip perlindungan anak, asal dari Kelompok Anak atau perseorangan, dan kesediaan menjaga nama baik diri dan forum (Pasal 15 ayat 1).</li>
+      <li><b>Seleksi pengurus.</b> Seleksi dijalankan oleh tim <em>ad hoc</em> melalui empat tahapan, yaitu seleksi administratif, seleksi substantif, wawancara, dan penetapan pengurus (Pasal 22 ayat 1). Di tingkat desa, tim seleksi pengurus terdiri atas pendamping, fasilitator periode sebelumnya, dan pengurus periode sebelumnya (Pasal 22 ayat 3).</li>
+      <li><b>Masa bakti.</b> Pengurus memiliki masa bakti paling lama dua tahun sejak ditetapkan dan dapat dipilih kembali dalam jabatan yang sama untuk satu kali masa jabatan (Pasal 14 ayat 7).</li>
+      <li><b>Tangga partisipasi.</b> Hart (1992) menggambarkan delapan anak tangga keterlibatan anak. Tiga anak tangga terbawah, yaitu manipulasi, dekorasi, dan tokenisme, bukan partisipasi. Lima anak tangga di atasnya adalah ditugaskan tetapi diberi informasi, dimintai pendapat dan diberi informasi, digagas orang dewasa dengan keputusan diambil bersama anak, digagas dan diarahkan anak, serta digagas anak dengan keputusan diambil bersama orang dewasa.</li>
+    </ol></div>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Fasilitator menyampaikan butir 1 sampai 5 secara singkat. Setiap butir diikuti satu pernyataan kuis, dan peserta menjawab "benar" atau "salah" secara lisan lalu menjelaskan alasannya.</li>
+      <li>Setiap peserta secara bergiliran menuliskan urutan empat tahapan seleksi pengurus di kertas. Fasilitator pendamping mencatat ketepatan urutan setiap peserta.</li>
+      <li>Fasilitator menempelkan gambar tangga partisipasi dan menjelaskan setiap anak tangga dengan contoh umum.</li>
+      <li>Peserta menuliskan dua atau tiga kegiatan forum selama ini pada kertas kecil, lalu menempelkannya pada anak tangga yang menurut mereka paling sesuai. Fasilitator menanyakan alasan penempatan tanpa mengoreksi pilihan peserta.</li>
+      <li>Fasilitator menutup dengan pertanyaan pengantar: "Keputusan apa saja yang ingin kalian pegang sendiri dalam kegiatan berikutnya?" Jawaban dicatat dan dipakai kembali pada Materi 6.</li>
+    </ol></div>
+  </article>
+
+  <!-- Materi 2 -->
+  <article class="materi" id="materi-2">
+    <div class="materi-title"><span class="mnum" aria-hidden="true">02</span><span class="eyebrow">Materi 2</span><h3>Struktur Organisasi, Uraian Tugas, dan Spesifikasi Jabatan</h3><div class="tags"><span class="chip">Perilaku kunci 1</span><span class="chip">Perilaku kunci 4</span></div></div>
+    <div class="stack"><h4>Tujuan khusus</h4>
+    <ol class="goals">
+      <li>Setiap peserta dapat menyebutkan jabatan dalam SK Forum Anak Desa Kejapanan yang memegang suatu tugas serta menjelaskan alasannya.</li>
+      <li>Peserta dapat menyebutkan pengetahuan, keterampilan, dan sikap yang dibutuhkan setiap jabatan.</li>
+      <li>Peserta dapat menandai status setiap jabatan dalam SK dan menyepakati siapa yang memegang tugas jabatan yang belum terisi selama kegiatan lomba.</li>
+    </ol></div>
+    <dl class="spec">
+      <div><dt>Waktu pelaksanaan</dt><dd>60 menit</dd></div>
+      <div><dt>Metode pembelajaran</dt><dd>Kuis tebak jabatan, pemetaan struktur, dan diskusi</dd></div>
+      <div class="wide"><dt>Alat yang digunakan</dt><dd>Salinan SK Forum Anak Desa Kejapanan, kertas plano, spidol tiga warna</dd></div>
+    </dl>
+    <div class="lecture"><h4>Isi materi ceramah</h4>
+      <p>Struktur kepengurusan Forum Anak disusun dengan mempertimbangkan kebutuhan dan kemampuan anak melalui musyawarah anggota (Pasal 22 ayat 4 dan 5). Lampiran II peraturan menegaskan bahwa struktur disesuaikan dengan kebutuhan pengurus setempat, sedangkan peran fasilitator terbatas pada memastikan kepengurusan berjalan. Contoh struktur dalam lampiran tersebut, yang berasal dari contoh kepengurusan tingkat nasional, memuat ketua, wakil ketua, dan beberapa divisi dengan koordinator dan anggota. SK Forum Anak Desa Kejapanan tidak memuat divisi. Struktur dalam SK terdiri atas ketua, wakil ketua, sekretaris, wakil sekretaris, bendahara, wakil bendahara, dan anggota, dengan kepala desa sebagai pelindung (Kepala Desa Kejapanan, 2025). Kuis karena itu memakai jabatan yang tercantum dalam SK, bukan contoh nasional.</p>
+      <p>Peraturan juga mengatur pemantauan dan evaluasi personalia di dalam kepengurusan. Ketua memantau dan mengevaluasi wakil ketua, sekretaris, dan/atau bendahara. Ketua, wakil ketua, sekretaris, dan/atau bendahara memantau koordinator bidang. Koordinator bidang memantau anggota bidangnya. Wakil ketua, sekretaris, dan/atau bendahara serta koordinator bidang secara bersama-sama memantau ketua (Pasal 43). Ketentuan ini menunjukkan bahwa pemantauan antarpengurus merupakan bagian dari cara kerja organisasi. Keterampilan memberi umpan balik yang dilatih pada Materi 6 berangkat dari temuan TNA bahwa pengurus enggan menegur sesama pengurus demi menjaga pertemanan.</p>
+      <p>SK tidak memuat uraian tugas setiap jabatan. Uraian tugas dan spesifikasi berikut karena itu merupakan usulan tim untuk didiskusikan bersama peserta.</p>
+    </div>
+    <div tabindex="0" role="region" aria-label="Tabel, dapat digeser ke samping" class="tbl wide"><table>
+      <thead><tr><th>Jabatan</th><th>Uraian tugas</th><th>Spesifikasi jabatan</th></tr></thead>
+      <tbody>
+        <tr><td><b>Ketua</b></td><td>Memimpin rapat, mengoordinasikan pembagian tugas, memantau pelaksanaan tugas wakil ketua, sekretaris, dan bendahara, serta mewakili forum saat menyampaikan usulan</td><td>K: tugas tiap jabatan dan ketentuan Forum Anak. S: memimpin rapat dan membagi tugas. A: berinisiatif dan bersedia memberi umpan balik</td></tr>
+        <tr><td><b>Wakil ketua</b></td><td>Membantu ketua dan menggantikan ketua yang berhalangan</td><td>K: tugas tiap jabatan. S: mengoordinasikan pekerjaan beberapa orang. A: siap mengambil alih tanggung jawab saat dibutuhkan</td></tr>
+        <tr><td><b>Sekretaris</b></td><td>Mencatat hasil rapat, mengelola data anggota, dan menyiapkan usulan tertulis</td><td>K: isi notulen dan usulan. S: mencatat secara ringkas dan rapi. A: teliti</td></tr>
+        <tr><td><b>Wakil sekretaris</b></td><td>Membantu sekretaris mencatat rapat dan menyimpan dokumen forum, serta menggantikan sekretaris yang berhalangan</td><td>K: isi notulen. S: mencatat dan menyimpan dokumen. A: teliti</td></tr>
+        <tr><td><b>Bendahara</b></td><td>Mencatat uang masuk dan keluar serta menyusun daftar kebutuhan dan perkiraan biaya</td><td>K: cara mencatat kas. S: menghitung biaya. A: jujur dan terbuka</td></tr>
+        <tr><td><b>Wakil bendahara</b></td><td>Membantu bendahara mencatat uang dan menyimpan bukti belanja, serta menggantikan bendahara yang berhalangan</td><td>K: cara mencatat kas. S: menyimpan bukti pengeluaran. A: jujur</td></tr>
+        <tr><td><b>Anggota</b></td><td>Menghadiri rapat dan menjalankan tugas yang dibagikan dalam rapat</td><td>K: tugas yang diterima. S: bekerja sama dalam tim. A: hadir dan menyelesaikan tugas</td></tr>
+      </tbody>
+    </table></div>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Fasilitator menuliskan daftar jabatan dalam SK di kertas plano.</li>
+      <li>Fasilitator membacakan tugas dari kolom uraian tugas satu per satu secara acak. Peserta menjawab bergiliran dengan menyebut jabatan yang memegang tugas tersebut beserta alasannya, sehingga setiap peserta mendapat giliran yang sama. Fasilitator pendamping mencatat ketepatan jawaban dan penjelasan setiap peserta, lalu fasilitator utama membahas jawaban yang berbeda dengan tabel di atas.</li>
+      <li>Peserta menuliskan pengetahuan, keterampilan, dan sikap yang menurut mereka dibutuhkan setiap jabatan, lalu membandingkannya dengan kolom spesifikasi.</li>
+      <li>Peserta menggambar struktur forum sesuai SK pada kertas plano. Dengan spidol berbeda, peserta menandai jabatan yang pemegangnya masih aktif, yang tidak aktif, dan yang statusnya belum diketahui. Jabatan dengan status belum diketahui tidak dianggap kosong.</li>
+      <li>Fasilitator bertanya: "Selama lomba nanti, tugas jabatan yang pemegangnya tidak aktif dikerjakan siapa?" Peserta menyepakati pembagian tugas tersebut khusus untuk kegiatan lomba. Gagasan perubahan kepengurusan yang lebih lama dicatat sebagai usulan untuk dibahas forum bersama pendamping.</li>
+    </ol></div>
+  </article>
+
+  <!-- Materi 3 -->
+  <article class="materi" id="materi-3">
+    <div class="materi-title"><span class="mnum" aria-hidden="true">03</span><span class="eyebrow">Materi 3</span><h3>Diskusi Terpandu "Forum Kita"</h3><div class="tags"><span class="chip">Pemeriksaan kondisi awal</span></div></div>
+    <div class="stack"><h4>Tujuan khusus</h4>
+    <ol class="goals">
+      <li>Peserta dapat menceritakan kegiatan forum selama ini dan siapa yang memutuskannya.</li>
+      <li>Peserta dapat menyebutkan hambatan yang membuat forum sulit berjalan.</li>
+      <li>Peserta dapat mengemukakan gagasan kegiatan yang ingin dijalankan forum.</li>
+    </ol></div>
+    <dl class="spec">
+      <div><dt>Waktu pelaksanaan</dt><dd>30 menit</dd></div>
+      <div><dt>Alat yang digunakan</dt><dd>Kertas plano, kertas tempel tiga warna, spidol</dd></div>
+      <div class="wide"><dt>Metode pembelajaran</dt><dd>Diskusi kelompok terarah dengan lima peserta. Materi ini sekaligus menjadi pemeriksaan kondisi awal pengurus.</dd></div>
+    </dl>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Fasilitator utama memandu, sedangkan fasilitator pendamping mencatat pokok jawaban tanpa nama.</li>
+      <li>Fasilitator menyampaikan aturan diskusi: semua jawaban diterima, setiap peserta mendapat giliran, dan fasilitator tidak menilai jawaban.</li>
+      <li>Fasilitator mengajukan empat pertanyaan secara berurutan:
+        <ol>
+          <li>"Selama ini Forum Anak melakukan kegiatan apa saja, dan siapa yang memutuskan kegiatan itu?"</li>
+          <li>"Apa yang membuat forum sulit berjalan?" Peserta menulis satu hambatan pada satu kertas tempel, lalu bersama-sama mengelompokkannya.</li>
+          <li>"Kalau forum bebas memilih, kegiatan apa yang ingin kalian buat?"</li>
+          <li>"Apa yang dibutuhkan supaya kegiatan itu berjalan, dan kepada siapa kalian perlu meminta izin atau bantuan?"</li>
+        </ol>
+      </li>
+      <li>Fasilitator merangkum hasil diskusi di kertas plano. Gagasan yang dapat diwujudkan dalam bentuk lomba dibawa ke Materi 4, sedangkan gagasan lain disimpan sebagai bahan kegiatan forum berikutnya.</li>
+    </ol></div>
+  </article>
+
+  <!-- Materi 4 -->
+  <article class="materi" id="materi-4">
+    <div class="materi-title"><span class="mnum" aria-hidden="true">04</span><span class="eyebrow">Materi 4</span><h3>Rapat Pengurus: Memutuskan dan Merancang Lomba</h3><div class="tags"><span class="chip">Perilaku kunci 2</span><span class="chip">3</span><span class="chip">4</span><span class="chip">5</span></div></div>
+    <div class="stack"><h4>Tujuan khusus</h4>
+    <ol class="goals">
+      <li>Setiap peserta mampu memimpin satu bagian rapat hingga menghasilkan keputusan.</li>
+      <li>Setiap peserta mampu mencatat keputusan satu bagian rapat pada lembar notulen.</li>
+      <li>Peserta mampu menyusun usulan kegiatan beserta daftar kebutuhan, jumlah, harga satuan, total biaya, dan batas jumlah peserta lomba.</li>
+      <li>Setiap peserta mampu berargumen tentang penerima usulan dan menyampaikan bagiannya dalam latihan penyampaian usulan.</li>
+    </ol></div>
+    <dl class="spec">
+      <div><dt>Waktu pelaksanaan</dt><dd>90 menit</dd></div>
+      <div><dt>Metode pembelajaran</dt><dd>Rapat pengurus, debat singkat, dan bermain peran</dd></div>
+      <div class="wide"><dt>Alat yang digunakan</dt><dd>Lembar notulen (Lampiran 2), lembar usulan kegiatan (Lampiran 3), hasil Materi 2 dan Materi 3, kalkulator atau telepon genggam, bolpen</dd></div>
+    </dl>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Fasilitator menyampaikan batasan kegiatan: anggaran Rp300.000 dari tim, paling banyak tiga jenis lomba, durasi sekitar dua jam, sasaran anak desa yang lebih muda, dan waktu pelaksanaan sekitar satu minggu lagi.</li>
+      <li><b>Bagian rapat 1: bentuk kegiatan.</b> Satu peserta memimpin dan satu peserta lain mencatat. <mark>Para peserta memilih jenis lomba dalam batas anggaran Rp300.000</mark>, menentukan sasaran, batas jumlah peserta lomba sesuai tempat, perlengkapan, dan pengawasan, serta tanggal, jam, dan tempat, lalu mencatat keputusannya.</li>
+      <li><b>Bagian rapat 2: pembagian tugas dan biaya.</b> Pemimpin dan pencatat diganti oleh dua peserta lain. Para peserta menyepakati pembagian tugas beserta jabatan atau tugas sementara dari Materi 2 untuk setiap tugas, termasuk siapa yang memimpin pengarahan pada hari lomba. Pengurus menyusun daftar kebutuhan dengan jumlah, harga satuan, dan total, serta menyusun versi kecil kegiatan dan langkah apabila peserta yang datang melebihi batas.</li>
+      <li><b>Bagian rapat 3: penerima usulan.</b> Peserta yang belum memimpin atau mencatat memimpin bagian ini. Fasilitator dan peserta lebih dulu memastikan siapa pendamping yang kini bertugas. Setiap peserta lalu berargumen selama dua menit untuk satu pilihan penerima usulan, yaitu pendamping atau pembina. Para peserta menyepakati penerima usulan dan alasannya.</li>
+      <li>Peserta mengisi lembar usulan kegiatan berdasarkan notulen dan membagi bagian penyampaian. Setiap peserta memegang satu bagian, yaitu kegiatan dan tujuannya, sasaran, waktu dan tempat, kebutuhan dan biaya, serta bantuan yang diminta.</li>
+      <li><b>Latihan penyampaian.</b> Seorang fasilitator berperan sebagai penerima usulan. Setiap peserta menyampaikan bagiannya, lalu fasilitator pemeran mengajukan dua pertanyaan yang mungkin ditanyakan penerima sebenarnya.</li>
+      <li>Refleksi singkat: "Keputusan apa saja yang tadi kalian ambil sendiri?"</li>
+    </ol></div>
+  </article>
+
+  <!-- Penutup 1 -->
+  <article class="materi">
+    <div class="materi-title"><h3>Penutup</h3></div>
+    <dl class="spec"><div class="wide"><dt>Waktu pelaksanaan</dt><dd>25 menit</dd></div></dl>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Peserta mengerjakan tes akhir dengan soal yang sama dengan tes awal (Lampiran 1).</li>
+      <li>Peserta mengisi lembar refleksi bagian Pertemuan 1 (Lampiran 4).</li>
+      <li>Fasilitator menjelaskan tugas antarpertemuan dan menuliskannya di lembar usulan.</li>
+    </ol></div>
+  </article>
+</section>
+
+<!-- ============ ANTARPERTEMUAN ============ -->
+<section class="sheet stack-lg" id="antarpertemuan">
+  <div class="meeting-head"><span class="eyebrow">Antara Pertemuan 1 dan 2</span><h2>Tugas Antarpertemuan</h2></div>
+  <div tabindex="0" role="region" aria-label="Tabel, dapat digeser ke samping" class="tbl wide"><table>
+    <thead><tr><th>Tugas</th><th>Pelaksana</th><th>Waktu</th></tr></thead>
+    <tbody>
+      <tr><td>Menyampaikan usulan kegiatan secara langsung kepada penerima yang dipilih, dengan pembagian bagian seperti pada latihan penyampaian, lalu mengisi catatan penyampaian pada lembar usulan</td><td>Para peserta, ditemani fasilitator apabila diminta</td><td>Paling lambat dua hari setelah Pertemuan 1</td></tr>
+      <tr><td>Memastikan tempat lomba dapat dipakai</td><td>Tim, berdasarkan tanggapan atas usulan</td><td>Sebelum undangan disebar</td></tr>
+      <tr><td>Menyebarkan undangan lomba ke semua dusun</td><td>Pengurus, dibantu tim</td><td>Setelah tempat dipastikan</td></tr>
+      <tr><td>Membeli perlengkapan sesuai daftar kebutuhan dan mencatat pengeluarannya</td><td>Tim bersama pengurus yang memegang tugas keuangan</td><td>Sebelum hari lomba</td></tr>
+    </tbody>
+  </table></div>
+  <p>Catatan penyampaian memuat penerima, waktu, bagian yang disampaikan setiap peserta, ada atau tidaknya bantuan dari fasilitator, tanggapan penerima, dan sumber keterangan, yaitu pengamatan fasilitator atau laporan peserta. Keberhasilan tugas pertama dinilai dari tindakan setiap pengurus menyampaikan bagiannya secara langsung, bukan dari ada atau tidaknya persetujuan. Persetujuan bergantung pada penerima, sedangkan penyampaian langsung adalah keterampilan yang dilatih.</p>
+</section>
+
+<!-- ============ PERTEMUAN 2 ============ -->
+<section class="sheet stack-lg" id="pertemuan-2">
+  <div class="meeting-head">
+    <span class="eyebrow">Pertemuan 2</span>
+    <h2>Hari Lomba dan Rapat Evaluasi</h2>
+    <div class="meta"><span><b>Tempat:</b> sesuai keputusan pengurus pada Materi 4 dan yang telah dipastikan tim</span><span><b>Perkiraan durasi:</b> sekitar 4 jam termasuk istirahat</span></div>
+  </div>
+
+  <!-- Materi 5 -->
+  <article class="materi" id="materi-5">
+    <div class="materi-title"><span class="mnum" aria-hidden="true">05</span><span class="eyebrow">Materi 5</span><h3>Pelaksanaan Lomba</h3><div class="tags"><span class="chip">Penerapan</span><span class="chip">Perilaku kunci 4</span></div></div>
+    <div class="stack"><h4>Tujuan khusus</h4>
+    <ol class="goals">
+      <li>Peserta yang ditunjuk pada Materi 4 mampu memimpin pengarahan sebelum lomba berdasarkan pembagian tugas yang telah disepakati.</li>
+      <li>Setiap peserta mampu menjalankan tugasnya sesuai notulen Materi 4.</li>
+      <li>Peserta mampu memutuskan penyesuaian, termasuk beralih ke versi kecil kegiatan, apabila kondisi di lapangan berbeda dari rencana.</li>
+    </ol></div>
+    <dl class="spec">
+      <div><dt>Waktu pelaksanaan</dt><dd>150 menit, terdiri atas 30 menit persiapan dan pengarahan serta 120 menit lomba</dd></div>
+      <div><dt>Metode pembelajaran</dt><dd>Praktik langsung</dd></div>
+      <div class="wide"><dt>Alat yang digunakan</dt><dd>Perlengkapan lomba sesuai daftar kebutuhan, hadiah, daftar hadir peserta lomba, notulen Materi 4</dd></div>
+    </dl>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Peserta yang ditunjuk pada Materi 4 memimpin pengarahan bersama tim. Pengarahan membahas susunan acara, pembagian tugas, batas jumlah peserta lomba, dan rencana apabila peserta lebih sedikit atau lebih banyak dari perkiraan.</li>
+      <li>Mahasiswa 1 menjaga keselamatan dan mengawasi anak peserta lomba selama acara. Mahasiswa 3 membantu menyiapkan perlengkapan dan mendokumentasikan kegiatan. Mahasiswa 2 mencatat jalannya lomba dan membantu pengawasan apabila keselamatan anak memerlukannya.</li>
+      <li>Pengurus membuka acara, memandu setiap lomba, dan mengumumkan pemenang.</li>
+      <li>Apabila ada perubahan, misalnya peserta sedikit, pelaksanaan terlambat, atau perlengkapan kurang, pengurus memutuskan penyesuaiannya, termasuk beralih ke versi kecil kegiatan.</li>
+      <li>Mahasiswa 2 mencatat kejadian yang dapat dipakai sebagai bahan umpan balik pada Materi 6, misalnya tugas yang berjalan sesuai rencana, tugas yang terlewat, dan keputusan penyesuaian.</li>
+    </ol></div>
+  </article>
+
+  <!-- Materi 6 -->
+  <article class="materi" id="materi-6">
+    <div class="materi-title"><span class="mnum" aria-hidden="true">06</span><span class="eyebrow">Materi 6</span><h3>Rapat Evaluasi dan Umpan Balik</h3><div class="tags"><span class="chip">Perilaku kunci 2</span><span class="chip">6</span></div></div>
+    <div class="stack"><h4>Tujuan khusus</h4>
+    <ol class="goals">
+      <li>Setiap peserta mampu memberi umpan balik kepada pengurus lain tentang satu tugas yang terlaksana dan satu tugas yang terlewat beserta akibatnya.</li>
+      <li>Setiap peserta mampu menanyakan pandangan pengurus lain dan menyepakati langkah perbaikan.</li>
+      <li>Peserta mampu menyusun laporan singkat kegiatan sebagai latihan pelaporan.</li>
+    </ol></div>
+    <dl class="spec">
+      <div><dt>Waktu pelaksanaan</dt><dd>60 menit</dd></div>
+      <div><dt>Metode pembelajaran</dt><dd>Rapat evaluasi, latihan umpan balik berpasangan, dan diskusi</dd></div>
+      <div class="wide"><dt>Alat yang digunakan</dt><dd>Notulen Materi 4, catatan Materi 5, lembar laporan singkat, lembar refleksi, bolpen</dd></div>
+    </dl>
+    <div class="lecture"><h4>Isi materi ceramah</h4>
+      <p>Umpan balik yang baik membahas tugas, bukan pribadi, dan disampaikan dengan kata-kata yang sopan. Umpan balik disusun dalam empat langkah: menyebut tugas yang dibicarakan, menjelaskan akibatnya bagi kegiatan, menanyakan pandangan orang yang diberi umpan balik, dan menyepakati langkah berikutnya.</p>
+      <p class="example">Contoh: "Tadi daftar peserta lomba belum disiapkan saat acara dimulai, jadi lomba pertama terlambat. Menurutmu apa yang membuatnya terlambat? Lain kali bagaimana kalau daftar peserta disiapkan sehari sebelumnya?"</p>
+    </div>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Peserta yang tidak memimpin pengarahan memimpin rapat evaluasi, dan satu peserta lain mencatat. Peserta membandingkan rencana pada notulen Materi 4 dengan pelaksanaan lomba.</li>
+      <li>Fasilitator menjelaskan empat langkah umpan balik dan contohnya.</li>
+      <li><b>Latihan umpan balik.</b> Setiap peserta secara bergiliran memberi umpan balik kepada peserta lain tentang satu tugas yang terlaksana dan satu tugas yang terlewat, lalu menyepakati langkah perbaikan. Apabila tidak ada tugas yang terlewat, peserta memakai contoh daftar peserta di atas sebagai kasus andaian.</li>
+      <li>Fasilitator mengajak peserta kembali ke jawaban penutup Materi 1 dan bertanya: "Keputusan apa saja dalam lomba ini yang benar-benar kalian pegang sendiri, dan keputusan apa yang datang dari tim?"</li>
+      <li>Peserta menyusun laporan singkat kegiatan, yaitu nama kegiatan, waktu, tempat, jumlah peserta lomba, pembagian tugas, penggunaan biaya, hal yang berjalan baik, dan hal yang perlu diperbaiki. Laporan ini merupakan hasil latihan. Pelaporan kegiatan Forum Anak secara resmi diatur tersendiri, yaitu diserahkan kepada pendamping paling lama 14 hari setelah kegiatan berakhir dengan tembusan kepada tim pengawas, lalu dipublikasikan melalui laman situs resmi Forum Anak nasional (Pasal 44). Pengurus memutuskan apakah salinan laporan latihan ini akan dibagikan kepada pendamping.</li>
+    </ol></div>
+  </article>
+
+  <!-- Penutup 2 -->
+  <article class="materi">
+    <div class="materi-title"><h3>Penutup Pertemuan 2</h3></div>
+    <dl class="spec"><div class="wide"><dt>Waktu pelaksanaan</dt><dd>15 menit</dd></div></dl>
+    <div class="stack"><h4>Langkah pelaksanaan</h4>
+    <ol class="steps">
+      <li>Peserta mengisi lembar refleksi bagian Pertemuan 2 (Lampiran 4).</li>
+      <li>Fasilitator menyampaikan secara lisan hal-hal yang sudah dilakukan peserta dengan baik selama dua pertemuan.</li>
+      <li>Fasilitator menyampaikan bahwa materi yang belum dilatihkan, seperti rekrutmen anggota dan seleksi pengurus, dapat menjadi langkah berikutnya bagi forum bersama pendamping.</li>
+    </ol></div>
+  </article>
+</section>
+
+<!-- ============ EVALUASI ============ -->
+<section class="sheet stack-lg" id="evaluasi">
+  <h2>Evaluasi Pelatihan</h2>
+  <div tabindex="0" role="region" aria-label="Tabel, dapat digeser ke samping" class="tbl wide"><table>
+    <thead><tr><th>Aspek</th><th>Instrumen</th><th>Waktu</th><th>Indikator keberhasilan</th></tr></thead>
+    <tbody>
+      <tr><td><b>Pengetahuan dan keterampilan</b></td><td>Tes awal dan tes akhir (Lampiran 1). Bagian A mengukur uraian tugas dan spesifikasi jabatan. Bagian B mengukur rapat, pembagian tugas, serta penyusunan dan penyampaian usulan melalui satu kasus</td><td>Pembukaan dan Penutup Pertemuan 1</td><td>Skor tes akhir setiap peserta lebih tinggi daripada tes awal pada Bagian A dan Bagian B. Peserta yang sudah memperoleh skor penuh pada tes awal dianggap mencapai indikator</td></tr>
+      <tr><td><b>Sikap dan reaksi</b></td><td>Lembar refleksi (Lampiran 4)</td><td>Akhir setiap pertemuan</td><td>Peserta dapat menyebutkan keputusan yang dipegang sendiri dan merumuskan apa yang akan dikatakan kepada teman pengurus yang tidak menjalankan tugas</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Dengan lima peserta, hasil evaluasi dibaca per orang dan tidak dirata-ratakan.</p>
+</section>
+
+<!-- ============ LAMPIRAN ============ -->
+<section class="sheet stack-lg" id="lampiran">
+  <h2>Lampiran</h2>
+
+  <div class="stack">
+    <h3>Lampiran 1. Tes Awal dan Tes Akhir</h3>
+    <p>Tes awal dan tes akhir memakai lembar yang sama. Bagian A mengukur pengetahuan tentang uraian tugas dan spesifikasi jabatan. Bagian B mengukur keterampilan rapat, pembagian tugas, serta penyusunan dan penyampaian usulan melalui satu kasus. Kasus kerja bakti sengaja dibuat berbeda dari lomba agar peserta tidak menyalin hasil rapat.</p>
+    <div class="form">
+      <h4>Lembar peserta</h4>
+      <p><b>TES AWAL DAN TES AKHIR</b><br>Pelatihan Pengurus Forum Anak Desa Kejapanan</p>
+      <p>Kerjakan sendiri. Tidak ada jawaban yang membuatmu dihukum. Tulis apa yang kamu tahu sekarang.</p>
+      <p><b>Bagian A. Jabatan di Forum Anak Kalian.</b> Tuliskan jabatan yang ada di Forum Anak kalian. Untuk setiap jabatan, isi tugasnya dan apa yang dibutuhkan orang yang memegang jabatan itu.</p>
+      <div tabindex="0" role="region" aria-label="Tabel, dapat digeser ke samping" class="tbl"><table>
+        <thead><tr><th class="num">No</th><th>Jabatan</th><th>Tugasnya (apa yang dikerjakan)</th><th>Yang dibutuhkan (harus tahu apa, bisa apa, bersikap bagaimana)</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td></td><td></td><td></td></tr>
+          <tr><td class="num">2</td><td></td><td></td><td></td></tr>
+          <tr><td class="num">3</td><td></td><td></td><td></td></tr>
+          <tr><td class="num">4</td><td></td><td></td><td></td></tr>
+          <tr><td class="num">5</td><td></td><td></td><td></td></tr>
+          <tr><td class="num">6</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table></div>
+      <p class="blank">Jumlah baris disesuaikan dengan jumlah jabatan dalam SK.</p>
+      <p><b>Bagian B. Kasus.</b> Forum Anak ingin mengadakan kerja bakti di lingkungan desa bulan depan.</p>
+      <ol class="plain">
+        <li>Bagaimana kalian memutuskan kegiatan ini bersama pengurus lain? Tuliskan langkah-langkahnya.</li>
+        <li>Buat pembagian tugasnya: siapa mengerjakan apa, dan kapan harus selesai.</li>
+        <li>Tuliskan apa saja yang dibutuhkan untuk kegiatan ini dan perkiraan biayanya.</li>
+        <li>Kepada siapa usulan kegiatan ini kalian sampaikan, dan bagaimana cara menyampaikannya?</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="stack">
+    <h3>Lampiran 2. Lembar Notulen Rapat</h3>
+    <div class="form"><div tabindex="0" role="region" aria-label="Tabel, dapat digeser ke samping" class="tbl"><table>
+      <thead><tr><th>Bagian</th><th>Isi</th></tr></thead>
+      <tbody>
+        <tr><td>Tanggal, waktu, dan tempat</td><td></td></tr>
+        <tr><td>Yang hadir</td><td class="blank">Jabatan, tanpa nama</td></tr>
+        <tr><td>Agenda</td><td class="blank">Bagian rapat 1, 2, dan 3</td></tr>
+        <tr><td>Pemimpin dan pencatat setiap bagian</td><td></td></tr>
+        <tr><td>Keputusan setiap bagian</td><td></td></tr>
+        <tr><td>Pembagian tugas</td><td class="blank">Tugas, penanggung jawab, jabatan atau tugas sementara, batas waktu</td></tr>
+        <tr><td>Hal yang belum diputuskan</td><td></td></tr>
+      </tbody>
+    </table></div></div>
+  </div>
+
+  <div class="stack">
+    <h3>Lampiran 3. Lembar Usulan Kegiatan</h3>
+    <div class="form"><div tabindex="0" role="region" aria-label="Tabel, dapat digeser ke samping" class="tbl"><table>
+      <thead><tr><th>Bagian</th><th>Isi</th></tr></thead>
+      <tbody>
+        <tr><td>Nama kegiatan</td><td></td></tr>
+        <tr><td>Tujuan kegiatan</td><td></td></tr>
+        <tr><td>Sasaran dan batas jumlah peserta</td><td></td></tr>
+        <tr><td>Langkah apabila peserta melebihi batas</td><td></td></tr>
+        <tr><td>Tanggal, jam, dan tempat</td><td></td></tr>
+        <tr><td>Susunan acara</td><td></td></tr>
+        <tr><td>Pembagian tugas</td><td></td></tr>
+        <tr><td>Daftar kebutuhan</td><td class="blank">Barang, jumlah, harga satuan, total</td></tr>
+        <tr><td>Total biaya</td><td class="blank">Paling banyak Rp300.000</td></tr>
+        <tr><td>Versi kecil kegiatan</td><td class="blank">Apa yang dikurangi apabila peserta sedikit atau biaya lebih besar</td></tr>
+        <tr><td>Penerima usulan dan alasannya</td><td></td></tr>
+        <tr><td>Pembagian bagian penyampaian</td><td class="blank">Bagian yang disampaikan setiap peserta</td></tr>
+        <tr><td>Catatan penyampaian</td><td class="blank">Penerima, waktu, bagian yang disampaikan setiap peserta, bantuan fasilitator, tanggapan, dan sumber keterangan</td></tr>
+      </tbody>
+    </table></div></div>
+  </div>
+
+  <div class="stack">
+    <h3>Lampiran 4. Lembar Refleksi</h3>
+    <div class="form">
+      <h4>Pertemuan 1</h4>
+      <ol class="plain">
+        <li>Hal baru apa yang kamu ketahui tentang Forum Anak hari ini?</li>
+        <li>Keputusan apa yang hari ini kamu ambil sendiri?</li>
+        <li>Apa yang masih membuatmu ragu untuk menyampaikan usulan secara langsung?</li>
+      </ol>
+      <h4>Pertemuan 2</h4>
+      <ol class="plain">
+        <li>Bagian mana dari lomba yang paling kamu banggakan?</li>
+        <li>Kalau lain kali ada teman pengurus yang tidak menjalankan tugasnya, apa yang akan kamu katakan kepadanya?</li>
+        <li>Kegiatan apa yang ingin forum jalankan berikutnya?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUSTAKA ============ -->
+<section class="sheet stack refs" id="pustaka">
+  <h2>Daftar Pustaka</h2>
+  <p>Hart, R. (1992). <em>Children's participation: From tokenism to citizenship</em> (Innocenti Essays No. 4). UNICEF International Child Development Centre.</p>
+  <p>Kepala Desa Kejapanan. (2025). <em>Surat keputusan Kepala Desa Kejapanan tentang pembentukan Forum Anak Desa Kejapanan Kecamatan Gempol Kabupaten Pasuruan</em> (No. Reg. 470/148/424.303.2012/2025).</p>
+  <p><em>Peraturan Menteri Pemberdayaan Perempuan dan Perlindungan Anak Nomor 3 Tahun 2025 tentang Penyelenggaraan Partisipasi Anak melalui Forum Anak</em>. (2025). <a href="https://peraturan.bpk.go.id/Details/318209/permen-pppa-no-3-tahun-2025" style="word-break:break-all">https://peraturan.bpk.go.id/Details/318209/permen-pppa-no-3-tahun-2025</a></p>
+</section>
+
+<p class="foot">Kelompok 1 · Intervensi Komunitas · 2026</p>
+</main>
+</div>

@@ -1,0 +1,270 @@
+<title>Pilih Gaya Modul</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;900&family=Instrument+Serif:ital@0;1&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;700&family=Anton&family=Archivo:wght@400;600;800&display=swap">
+<style>
+/* Layout: a plain picker column; each option is a full-width specimen of the same module page, black ink on white, no radius anywhere. Single theme by choice. */
+:root{--paper:#ffffff;--ink:#000000;--grey:#5c5c5c;--hair:#000000;--pale:#efefef;
+  --ui:"Inter Tight",Arial,Helvetica,sans-serif;color-scheme:light}
+*{box-sizing:border-box;border-radius:0!important}
+body{background:var(--paper);color:var(--ink);font-family:var(--ui);font-size:16px;line-height:1.55;margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 72px}
+.wrap{max-width:1100px;margin:0 auto;display:grid;gap:56px}
+a{color:var(--ink)}
+a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.intro{display:grid;gap:12px;border-top:6px solid var(--ink);padding-top:14px}
+.intro h1{font-family:var(--ui);font-weight:900;font-size:clamp(34px,6vw,64px);line-height:.95;letter-spacing:-.03em;margin:0}
+.intro p{margin:0;max-width:62ch}
+.status{font-size:14px;border:1px solid var(--ink);padding:10px 12px;max-width:62ch}
+.opt{display:grid;gap:16px}
+.opt-head{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;border-top:2px solid var(--ink);padding-top:12px}
+@media (min-width:760px){.opt-head{grid-template-columns:80px minmax(0,1fr) 240px;align-items:start}}
+.opt-letter{font-family:var(--ui);font-weight:900;font-size:56px;line-height:.9}
+.opt-head h2{margin:0;font-size:24px;font-weight:700;letter-spacing:-.01em}
+.opt-head p{margin:4px 0 0;font-size:14.5px;max-width:60ch}
+.refs{font-size:13px;display:grid;gap:4px}
+.refs b{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.pick{font-family:var(--ui);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;
+  background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:12px 16px;cursor:pointer;width:100%}
+.pick:hover,.pick[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.specimen{border:1px solid var(--ink);overflow:hidden;min-width:0}
+.notes{display:grid;gap:8px;border-top:6px solid var(--ink);padding-top:14px}
+.notes label{font-weight:700}
+.notes textarea{font:inherit;border:2px solid var(--ink);padding:10px;min-height:90px;width:100%;resize:vertical;background:var(--paper);color:var(--ink)}
+.notes .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.notes button{width:auto}
+
+/* ===== A. SWISS GRID ===== */
+.a{font-family:"Inter Tight",Arial,sans-serif;padding:clamp(18px,4vw,48px);display:grid;gap:28px;background:#fff;color:#000}
+.a .mast{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;border-top:10px solid #000;padding-top:10px;font-size:12px;font-weight:500;letter-spacing:.02em}
+@media (min-width:700px){.a .mast{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.a h3{font-weight:900;font-size:clamp(40px,7.5vw,92px);line-height:.88;letter-spacing:-.045em;margin:0;max-width:11ch}
+.a .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px 24px}
+@media (min-width:700px){.a .grid{grid-template-columns:160px minmax(0,1fr) minmax(0,1fr)}}
+.a .lab{font-size:12px;font-weight:700;border-top:2px solid #000;padding-top:6px}
+.a .num{font-weight:900;font-size:120px;line-height:.8;letter-spacing:-.06em}
+.a ol{margin:0;padding-left:0;list-style:none;counter-reset:a;display:grid;gap:10px;border-top:2px solid #000;padding-top:8px}
+.a ol li{counter-increment:a;display:grid;grid-template-columns:28px minmax(0,1fr);font-size:15px}
+.a ol li::before{content:counter(a,decimal-leading-zero);font-weight:700;font-size:12px;padding-top:3px}
+.a .facts{display:grid;gap:0;border-top:2px solid #000}
+.a .facts div{display:grid;grid-template-columns:110px minmax(0,1fr);border-bottom:1px solid #000;padding:6px 0;font-size:14px}
+.a .facts dt{font-weight:700}.a .facts dd{margin:0}
+.a .bar{display:flex;height:18px}.a .bar span{background:#000}.a .bar span+span{box-shadow:inset 3px 0 0 #fff}.a .bar .r{background:#fff;outline:1px solid #000;outline-offset:-1px}
+
+/* ===== B. MAJALAH SERIF ===== */
+.b{font-family:"Source Serif 4",Georgia,serif;padding:clamp(18px,4vw,48px);display:grid;gap:26px;background:#fff;color:#000}
+.b .mast{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #000;padding-bottom:8px;
+  font-family:"Inter Tight",Arial,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.b .kick{font-family:"Inter Tight",Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.b h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(40px,7vw,86px);line-height:.98;letter-spacing:-.01em;margin:0}
+.b h3 em{font-style:italic}
+.b .deck{font-size:20px;font-style:italic;max-width:46ch;margin:0}
+.b .body{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;border-top:1px solid #000;padding-top:18px}
+@media (min-width:760px){.b .body{grid-template-columns:200px minmax(0,1fr)}}
+.b aside{font-family:"Inter Tight",Arial,sans-serif;font-size:13px;display:grid;gap:12px;align-content:start}
+.b aside div{border-top:1px solid #000;padding-top:6px}
+.b aside b{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase}
+.b .text p{margin:0 0 12px;font-size:17px;line-height:1.6;max-width:60ch}
+.b .text p.drop::first-letter{font-family:"Instrument Serif",Georgia,serif;float:left;font-size:4.4em;line-height:.8;padding:6px 8px 0 0}
+.b .text ol{margin:0;padding-left:22px;font-size:16.5px;display:grid;gap:8px;max-width:60ch}
+.b .pull{font-family:"Instrument Serif",Georgia,serif;font-size:28px;line-height:1.15;border-top:3px double #000;border-bottom:3px double #000;padding:12px 0;margin:6px 0 14px;max-width:30ch}
+
+/* ===== C. JURNAL BRUTALIS ===== */
+.c{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:#000;display:grid}
+.c .mast{display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:2px solid #000;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;font-weight:700;text-transform:uppercase}
+.c .mast span{padding:10px 14px}.c .mast span+span{border-left:2px solid #000}
+.c h3{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:700;text-transform:uppercase;font-size:clamp(26px,4.6vw,52px);line-height:1.02;letter-spacing:-.03em;margin:0;padding:18px 14px;border-bottom:2px solid #000}
+.c .cells{display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:700px){.c .cells{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.c .cell{padding:12px 14px;border-bottom:2px solid #000;font-size:14px;min-width:0}
+@media (min-width:700px){.c .cell+.cell{border-left:2px solid #000}}
+.c .cell b{display:block;font-family:"JetBrains Mono",monospace;font-size:11px;text-transform:uppercase;margin-bottom:4px}
+.c .steps{margin:0;padding:0;list-style:none}
+.c .steps li{display:grid;grid-template-columns:56px minmax(0,1fr);border-bottom:2px solid #000;font-size:15px}
+.c .steps li span{font-family:"JetBrains Mono",monospace;font-weight:700;padding:12px 14px;border-right:2px solid #000}
+.c .steps li p{margin:0;padding:12px 14px}
+.c .steps li:hover{background:#000;color:#fff}.c .steps li:hover span{border-color:#fff}
+.c .foot{font-family:"JetBrains Mono",monospace;font-size:12px;padding:10px 14px}
+.c .foot a{color:#0000ee}
+
+/* ===== D. POSTER KONTRAS ===== */
+.d{font-family:"Archivo",Arial,sans-serif;background:#fff;color:#000;display:grid}
+.d .band{background:#000;color:#fff;padding:clamp(16px,4vw,40px);display:grid;gap:10px}
+.d .band .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.d .big{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:end}
+@media (min-width:700px){.d .big{grid-template-columns:auto minmax(0,1fr);gap:24px}}
+.d .numeral{font-family:"Anton",Impact,sans-serif;font-size:clamp(120px,22vw,260px);line-height:.78}
+.d h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,6vw,72px);line-height:.92;margin:0;letter-spacing:.005em}
+.d .split{display:grid;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.d .split{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
+.d .split>div{padding:clamp(16px,3vw,32px);min-width:0}
+.d .split>div+div{border-top:4px solid #000}
+@media (min-width:760px){.d .split>div+div{border-top:0;border-left:4px solid #000}}
+.d h4{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:26px;text-transform:uppercase;margin:0 0 10px}
+.d ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}
+.d .meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:4px solid #000;margin-top:16px}
+.d .meta div{padding:10px 0;font-size:14px}.d .meta b{display:block;font-weight:800;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.d ol{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:14px}
+.d ol li{counter-increment:d;display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;font-size:15.5px}
+.d ol li::before{content:counter(d);font-family:"Anton",Impact,sans-serif;font-size:40px;line-height:.9}
+.d mark{background:#000;color:#fff;padding:0 4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap" lang="id">
+  <header class="intro">
+    <h1>Pilih gaya modul</h1>
+    <p>Empat arah hitam-putih tanpa sudut membulat, masing-masing diambil dari referensi desain editorial. Setiap contoh memakai potongan yang sama dari modul, yaitu Materi 4. Tekan "Pilih gaya ini" di bawah gaya yang kamu mau, tulis catatan kalau perlu, lalu bilang ke Claude bahwa sudah memilih.</p>
+    <p class="status" id="status" role="status">Belum ada pilihan.</p>
+  </header>
+
+  <!-- A -->
+  <section class="opt" id="opt-a" aria-labelledby="h-a">
+    <div class="opt-head">
+      <div class="opt-letter">A</div>
+      <div><h2 id="h-a">Grid Swiss</h2><p>Huruf grotesk tebal rata kiri, grid asimetris dengan kolom label sempit, garis hitam tebal sebagai struktur, nomor materi raksasa. Paling "rapi dan tegas".</p></div>
+      <div class="refs"><b>Referensi</b>
+        <a href="https://www.thegraphicdesignschool.com/design-history/swiss-style-movement/">Swiss Style / International Typographic Style</a>
+        <a href="https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann">Josef Müller-Brockmann, Grid Systems (1981)</a>
+      </div>
+    </div>
+    <div class="specimen"><article class="a">
+      <div class="mast"><span>Modul Pelatihan</span><span>Forum Anak Desa Kejapanan</span><span>Pertemuan 1</span><span>Kelompok 1, 2026</span></div>
+      <h3>Rapat Pengurus: Memutuskan dan Merancang Lomba</h3>
+      <div class="grid">
+        <div><div class="num">04</div></div>
+        <div style="display:grid;gap:14px"><span class="lab">Tujuan khusus</span>
+          <ol><li>Setiap peserta mampu memimpin satu bagian rapat hingga menghasilkan keputusan.</li><li>Setiap peserta mampu mencatat keputusan satu bagian rapat pada lembar notulen.</li></ol></div>
+        <div style="display:grid;gap:14px"><span class="lab">Pelaksanaan</span>
+          <dl class="facts"><div><dt>Waktu</dt><dd>90 menit</dd></div><div><dt>Metode</dt><dd>Rapat pengurus, debat singkat, bermain peran</dd></div><div><dt>Alat</dt><dd>Lembar notulen, lembar usulan, bolpen</dd></div></dl></div>
+        <div><span class="lab">Susunan</span></div>
+        <div style="grid-column:span 2;display:grid;gap:8px"><div class="bar"><span style="flex:20"></span><span style="flex:40"></span><span style="flex:60"></span><span class="r" style="flex:15"></span><span style="flex:30"></span><span style="flex:90"></span><span style="flex:25"></span></div><span style="font-size:12px">Pertemuan 1, 280 menit, digambar sesuai durasi</span></div>
+      </div>
+    </article></div>
+    <button class="pick" type="button" data-pick="A" aria-pressed="false">Pilih gaya ini: A, Grid Swiss</button>
+  </section>
+
+  <!-- B -->
+  <section class="opt" id="opt-b" aria-labelledby="h-b">
+    <div class="opt-head">
+      <div class="opt-letter">B</div>
+      <div><h2 id="h-b">Majalah Serif</h2><p>Judul serif besar dengan miring, huruf awal besar (drop cap), kolom catatan di pinggir, garis tipis dan garis ganda untuk kutipan. Paling terasa seperti majalah cetak.</p></div>
+      <div class="refs"><b>Referensi</b>
+        <a href="https://chrislemke.github.io/website_designs/examples/Editorial_Magazine_Layout.html">Editorial Magazine Layout, design reference</a>
+        <a href="https://www.canva.com/learn/editorial-design/">50 editorial designs from around the world</a>
+      </div>
+    </div>
+    <div class="specimen"><article class="b">
+      <div class="mast"><span>Modul Pelatihan · Forum Anak Desa Kejapanan</span><span>Pertemuan 1</span></div>
+      <div style="display:grid;gap:12px"><span class="kick">Materi 4</span>
+        <h3>Rapat Pengurus: <em>Memutuskan</em> dan Merancang Lomba</h3>
+        <p class="deck">Dua pengurus bergantian memimpin dan mencatat, lalu menyusun usulan kegiatan beserta biayanya.</p></div>
+      <div class="body">
+        <aside><div><b>Waktu</b>90 menit</div><div><b>Metode</b>Rapat pengurus, debat singkat, bermain peran</div><div><b>Alat</b>Lembar notulen, lembar usulan kegiatan, bolpen</div></aside>
+        <div class="text">
+          <p class="drop">Fasilitator menyampaikan batasan kegiatan: anggaran Rp300.000 dari tim, paling banyak tiga jenis lomba, durasi sekitar dua jam, sasaran anak desa yang lebih muda, dan waktu pelaksanaan sekitar satu minggu lagi.</p>
+          <p class="pull">Kedua pengurus memilih jenis lomba dalam batas anggaran Rp300.000.</p>
+          <ol><li>Bagian rapat 1: Peserta A memimpin dan Peserta B mencatat.</li><li>Bagian rapat 2: peran ditukar, Peserta B memimpin dan Peserta A mencatat.</li></ol>
+        </div>
+      </div>
+    </article></div>
+    <button class="pick" type="button" data-pick="B" aria-pressed="false">Pilih gaya ini: B, Majalah Serif</button>
+  </section>
+
+  <!-- C -->
+  <section class="opt" id="opt-c" aria-labelledby="h-c">
+    <div class="opt-head">
+      <div class="opt-letter">C</div>
+      <div><h2 id="h-c">Jurnal Brutalis</h2><p>Huruf monospace kapital, semua bagian dikotak garis 2 piksel, tanpa bayangan, baris langkah berbalik hitam saat disentuh. Paling mentah dan "jujur".</p></div>
+      <div class="refs"><b>Referensi</b>
+        <a href="https://superdesign.dev/styles/brutalism">Brutalist web design, CSS recipe</a>
+        <a href="https://open-design.ai/showcase/brutalist-journal-website-design/">Brutalist journal website</a>
+      </div>
+    </div>
+    <div class="specimen"><article class="c">
+      <div class="mast"><span>Modul pelatihan / Forum Anak Desa Kejapanan</span><span>P1 / M4</span></div>
+      <h3>Rapat pengurus: memutuskan dan merancang lomba</h3>
+      <div class="cells"><div class="cell"><b>Waktu</b>90 menit</div><div class="cell"><b>Metode</b>Rapat pengurus, debat singkat, bermain peran</div><div class="cell"><b>Alat</b>Lembar notulen, lembar usulan, bolpen</div></div>
+      <ol class="steps">
+        <li><span>01</span><p>Fasilitator menyampaikan batasan kegiatan: anggaran Rp300.000, paling banyak tiga jenis lomba, sekitar dua jam.</p></li>
+        <li><span>02</span><p>Bagian rapat 1. Peserta A memimpin dan Peserta B mencatat. Kedua pengurus memilih jenis lomba dalam batas anggaran.</p></li>
+        <li><span>03</span><p>Bagian rapat 2. Peran ditukar. Pembagian tugas, daftar kebutuhan, dan versi kecil kegiatan.</p></li>
+      </ol>
+      <div class="foot">Lampiran 3: <a href="#opt-c">lembar notulen</a> · Lampiran 4: <a href="#opt-c">lembar usulan</a></div>
+    </article></div>
+    <button class="pick" type="button" data-pick="C" aria-pressed="false">Pilih gaya ini: C, Jurnal Brutalis</button>
+  </section>
+
+  <!-- D -->
+  <section class="opt" id="opt-d" aria-labelledby="h-d">
+    <div class="opt-head">
+      <div class="opt-letter">D</div>
+      <div><h2 id="h-d">Poster Kontras</h2><p>Pita hitam penuh dengan huruf sempit raksasa, angka materi sebesar poster, isi dibelah dua kolom dengan garis tebal. Paling berani dan mencolok.</p></div>
+      <div class="refs"><b>Referensi</b>
+        <a href="https://www.behance.net/gallery/195364733/Black-White-Magazine-Layout-(Download)">Black &amp; White Magazine Layout, Behance</a>
+        <a href="https://www.subframe.com/tips/editorial-website-design-examples">Editorial website design examples</a>
+      </div>
+    </div>
+    <div class="specimen"><article class="d">
+      <div class="band">
+        <div class="top"><span>Modul Pelatihan · Forum Anak Desa Kejapanan</span><span>Pertemuan 1</span></div>
+        <div class="big"><div class="numeral">4</div><h3>Rapat Pengurus: Memutuskan dan Merancang Lomba</h3></div>
+      </div>
+      <div class="split">
+        <div><h4>Tujuan khusus</h4><ul><li>Setiap peserta mampu memimpin satu bagian rapat hingga menghasilkan keputusan.</li><li>Setiap peserta mampu mencatat keputusan satu bagian rapat pada lembar notulen.</li></ul>
+          <div class="meta"><div><b>Waktu</b>90 menit</div><div><b>Metode</b>Rapat, debat, bermain peran</div></div></div>
+        <div><h4>Langkah</h4><ol><li>Fasilitator menyampaikan batasan kegiatan: anggaran Rp300.000, paling banyak tiga jenis lomba, sekitar dua jam.</li><li>Peserta A memimpin dan Peserta B mencatat. <mark>Kedua pengurus memilih jenis lomba dalam batas anggaran Rp300.000.</mark></li><li>Peran ditukar. Pembagian tugas, daftar kebutuhan, dan versi kecil kegiatan.</li></ol></div>
+      </div>
+    </article></div>
+    <button class="pick" type="button" data-pick="D" aria-pressed="false">Pilih gaya ini: D, Poster Kontras</button>
+  </section>
+
+  <section class="notes" aria-labelledby="h-n">
+    <h2 id="h-n" style="margin:0;font-size:24px">Catatan untuk Claude</h2>
+    <label for="catatan">Mau campur gaya, atau ada yang perlu diubah? Tulis di sini.</label>
+    <textarea id="catatan" placeholder="Contoh: pakai B, tapi angka materinya sebesar D"></textarea>
+    <div class="row"><button class="pick" type="button" id="simpan">Simpan catatan</button><span id="note-status" role="status"></span></div>
+  </section>
+</div>
+
+<script>
+(function(){
+  var statusEl=document.getElementById('status');
+  var noteStatus=document.getElementById('note-status');
+  var buttons=[].slice.call(document.querySelectorAll('[data-pick]'));
+  var names={A:'Grid Swiss',B:'Majalah Serif',C:'Jurnal Brutalis',D:'Poster Kontras'};
+  var current={gaya:null,catatan:''};
+  var docRef=null;
+  function render(){
+    buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-pick')===current.gaya));});
+    statusEl.textContent=current.gaya?('Pilihan tersimpan: '+current.gaya+', '+(names[current.gaya]||'')+'.'):'Belum ada pilihan.';
+  }
+  function save(patch,msgEl,okMsg){
+    var next={gaya:current.gaya,catatan:current.catatan};
+    for(var k in patch) next[k]=patch[k];
+    if(!docRef){msgEl.textContent='Penyimpanan tidak tersedia di tampilan ini. Sebutkan pilihanmu langsung di chat.';current=next;render();return;}
+    msgEl.textContent='Menyimpan...';
+    docRef.set({gaya:next.gaya||'',catatan:next.catatan||'',waktu:new Date().toISOString()}).then(function(){
+      current=next;render();msgEl.textContent=okMsg;
+    }).catch(function(){msgEl.textContent='Gagal menyimpan. Sebutkan pilihanmu langsung di chat.';});
+  }
+  buttons.forEach(function(b){b.addEventListener('click',function(){
+    var g=b.getAttribute('data-pick');
+    save({gaya:g},statusEl,'Pilihan tersimpan: '+g+', '+names[g]+'. Bilang ke Claude kalau sudah.');
+  });});
+  document.getElementById('simpan').addEventListener('click',function(){
+    save({catatan:document.getElementById('catatan').value},noteStatus,'Catatan tersimpan.');
+  });
+  if(window.claude&&window.claude.use){
+    window.claude.use('db').then(function(db){
+      if(!db) return;
+      docRef=db.doc('pilihan/gaya');
+      docRef.get().then(function(snap){
+        var d=snap&&snap.data&&snap.data();
+        if(d){current.gaya=d.gaya||null;current.catatan=d.catatan||'';document.getElementById('catatan').value=current.catatan;render();}
+      }).catch(function(){});
+    }).catch(function(){});
+  }
+})();
+</script>
