@@ -33,6 +33,12 @@ College 101/
 - Each source has its own folder whose PDF and faithful Markdown transcript share a citation basename, such as `counseling a comprehensive profession - (gladding, 2018).md`. Read the `.md` transcript (grep headings, then read the relevant range) instead of re-extracting the PDF; `<!-- page N -->` markers give the PDF page, and printed book page numbers appear in running headers.
 - Treat Fafnir as read-only from this vault. Its own `AGENTS.md` governs it: git there is manual, and nothing is committed, moved, or converted without Suji's request.
 
+## Citing sources
+
+- Every paper cited in Suji's writing is downloaded as a PDF, ingested into Fafnir with the `college-pdf-ingest` skill, and read in full from its transcript before it goes into the text. Reading it online (web fetch, Hound, Crossref, abstracts) never counts as verification, even when the page shows the full text.
+- If the download is blocked (publishers and PubMed Central often return a bot page to `curl`), ask Suji to download the PDF into `~/Downloads`. Do not fall back to the web text.
+- In group assignments, verify only the citations in Suji's own sections. Teammates' citations are their responsibility: do not check, fix, or flag them.
+
 ## Note Types
 
 **Literature Notes** (`Literature Notes/`) — organized by course/subject folder:
