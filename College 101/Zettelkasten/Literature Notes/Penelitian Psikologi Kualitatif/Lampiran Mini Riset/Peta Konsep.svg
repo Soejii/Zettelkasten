@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1480" viewBox="0 0 1200 1480" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a5a00"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="1480" fill="#ffffff"/>
+
+  <text x="600" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f3a5f">Melanjutkan atau Menghentikan Scrolling saat Jeda Belajar</text>
+  <text x="600" y="70" text-anchor="middle" font-size="15" fill="#444">Peta konsep pengalaman tiga mahasiswa (R, RR, A) dan dua significant other (SO1, SO2)</text>
+
+  <rect x="150" y="100" width="900" height="110" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="600" y="130" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 1. Jeda dibuka oleh kejenuhan dan kekosongan</text>
+  <text x="600" y="160" text-anchor="middle" font-size="14">Kejenuhan dan kebuntuan  •  Waktu tunggu dan waktu kosong</text>
+  <text x="600" y="186" text-anchor="middle" font-size="14">Masuk lewat pesan dan notifikasi  •  Orang lain menarik atau menahan perhatian</text>
+
+  <rect x="150" y="250" width="900" height="140" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="600" y="278" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 2. Niat jeda: dari hitungan menit sampai tanpa batas</text>
+  <rect x="175" y="294" width="270" height="56" rx="8" fill="#ffffff" stroke="#1f3a5f"/>
+  <text x="310" y="318" text-anchor="middle" font-size="13">Diukur dengan pengatur waktu</text>
+  <text x="310" y="338" text-anchor="middle" font-size="13" font-weight="bold">(RR)</text>
+  <rect x="465" y="294" width="270" height="56" rx="8" fill="#ffffff" stroke="#1f3a5f"/>
+  <text x="600" y="318" text-anchor="middle" font-size="13">Diukur dengan suasana hati</text>
+  <text x="600" y="338" text-anchor="middle" font-size="13" font-weight="bold">(R)</text>
+  <rect x="755" y="294" width="270" height="56" rx="8" fill="#ffffff" stroke="#1f3a5f"/>
+  <text x="890" y="318" text-anchor="middle" font-size="13">Tanpa batas waktu</text>
+  <text x="890" y="338" text-anchor="middle" font-size="13" font-weight="bold">(A)</text>
+  <text x="600" y="375" text-anchor="middle" font-size="14">Harapan: menyegarkan pikiran dan mengusir bosan</text>
+
+  <rect x="300" y="430" width="600" height="70" rx="35" fill="#f4f4f4" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="600" y="460" text-anchor="middle" font-size="15" font-weight="bold">Menggeser layar</text>
+  <text x="600" y="482" text-anchor="middle" font-size="13">ditahan oleh konten yang menarik, dekat dengan diri, dan kolom komentar</text>
+
+  <rect x="150" y="540" width="900" height="110" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="600" y="568" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 3. Menyadari bahwa waktu telah lewat</text>
+  <text x="600" y="597" text-anchor="middle" font-size="14">Isyarat luar: pengatur waktu, jam, durasi video  •  Rasa sudah terlalu lama</text>
+  <text x="600" y="623" text-anchor="middle" font-size="14">Perasaan: sayang dan sedih (RR), biasa saja dan santai (R, A), panik bila tenggat dekat</text>
+
+  <rect x="290" y="690" width="620" height="100" rx="12" fill="#fff3d6" stroke="#8a5a00" stroke-width="3"/>
+  <text x="600" y="725" text-anchor="middle" font-size="18" font-weight="bold" fill="#8a5a00">Penimbang utama: jarak tenggat dan beban tugas</text>
+  <text x="600" y="755" text-anchor="middle" font-size="14">Selama tenggat terasa jauh, melampaui jeda terasa aman</text>
+  <text x="600" y="777" text-anchor="middle" font-size="13" fill="#555">(R, RR, A, dikuatkan SO1)</text>
+
+  <rect x="60" y="840" width="500" height="180" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="310" y="870" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 4. Tetap melanjutkan</text>
+  <text x="310" y="905" text-anchor="middle" font-size="14">Menunggu suasana hati atau giliran (R)</text>
+  <text x="310" y="935" text-anchor="middle" font-size="14">Sadar, tetapi terus terbawa (A)</text>
+  <text x="310" y="965" text-anchor="middle" font-size="14">Menyesal sambil membenarkan istirahat (RR)</text>
+  <text x="310" y="1000" text-anchor="middle" font-size="13" fill="#555">Penimbang: tenggat jauh, tugas ringan atau hampir selesai</text>
+
+  <rect x="640" y="840" width="500" height="180" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="890" y="870" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 5. Cara berhenti</text>
+  <text x="890" y="900" text-anchor="middle" font-size="14">Dorongan menonton habis, konten berulang</text>
+  <text x="890" y="926" text-anchor="middle" font-size="14">Teringat tujuan (RR)</text>
+  <text x="890" y="952" text-anchor="middle" font-size="14">Menutup aplikasi, menyingkirkan ponsel (R, RR)</text>
+  <text x="890" y="978" text-anchor="middle" font-size="14">Berpindah aplikasi lalu kembali (A)</text>
+  <text x="890" y="1004" text-anchor="middle" font-size="14" font-style="italic">Ditegur teman (SO1, SO2)</text>
+
+  <rect x="640" y="1065" width="500" height="120" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="890" y="1095" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 6. Sesudah berhenti</text>
+  <text x="890" y="1124" text-anchor="middle" font-size="14">Kembali ke tugas  •  Beralih ke hiburan lain</text>
+  <text x="890" y="1152" text-anchor="middle" font-size="14">Meraih ponsel lagi tak lama kemudian</text>
+  <text x="890" y="1172" text-anchor="middle" font-size="12" fill="#555">(A, dikuatkan SO1)</text>
+
+  <rect x="150" y="1230" width="900" height="140" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="600" y="1260" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 7. Menilai jeda dan dampaknya</text>
+  <text x="600" y="1290" text-anchor="middle" font-size="14">Bermakna bila ada yang dibawa keluar  •  Jeda yang tidak bermanfaat</text>
+  <text x="600" y="1316" text-anchor="middle" font-size="14">Tugas tertunda dan materi terlewat (R, A, SO1)  •  Bacaan dan film panjang tak selesai (A)</text>
+  <text x="600" y="1342" text-anchor="middle" font-size="14">Upaya berubah: jeda pendek (RR), menjauhkan ponsel (R), belum ada pengganti (A)</text>
+
+  <g stroke="#1f3a5f" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <line x1="600" y1="210" x2="600" y2="246"/>
+    <line x1="600" y1="390" x2="600" y2="426"/>
+    <line x1="600" y1="500" x2="600" y2="536"/>
+    <line x1="600" y1="650" x2="600" y2="686"/>
+    <path d="M450,790 L360,836"/>
+    <path d="M750,790 L840,836"/>
+    <line x1="890" y1="1020" x2="890" y2="1061"/>
+    <path d="M760,1185 L700,1226"/>
+    <path d="M60,930 L45,930 L45,465 L296,465"/>
+  </g>
+  <text x="170" y="455" font-size="13" fill="#1f3a5f" text-anchor="middle">kembali menggeser</text>
+  <text x="355" y="805" font-size="13" fill="#1f3a5f" text-anchor="end">tenggat jauh</text>
+  <text x="845" y="805" font-size="13" fill="#1f3a5f" text-anchor="start">tenggat dekat, konten habis, ditegur</text>
+
+  <g stroke="#8a5a00" stroke-width="2" fill="none" stroke-dasharray="8,6" marker-end="url(#b)">
+    <path d="M1140,1125 L1175,1125 L1175,155 L1054,155"/>
+    <path d="M150,1300 L25,1300 L25,320 L146,320"/>
+  </g>
+  <text x="1190" y="640" font-size="13" fill="#8a5a00" transform="rotate(90 1190 640)" text-anchor="middle">jeda terulang</text>
+  <text x="14" y="800" font-size="13" fill="#8a5a00" transform="rotate(-90 14 800)" text-anchor="middle">penilaian tidak selalu mengubah jeda berikutnya</text>
+
+  <g font-size="13">
+    <line x1="230" y1="1420" x2="290" y2="1420" stroke="#1f3a5f" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="300" y="1425">alur pengalaman</text>
+    <line x1="480" y1="1420" x2="540" y2="1420" stroke="#8a5a00" stroke-width="2" stroke-dasharray="8,6" marker-end="url(#b)"/>
+    <text x="550" y="1425">pengulangan dan umpan balik</text>
+    <text x="800" y="1425" font-style="italic">miring: dari data significant other</text>
+    <text x="600" y="1455" text-anchor="middle" fill="#555">R = partisipan 1, RR = partisipan 2, A = partisipan 3</text>
+  </g>
+</svg>
