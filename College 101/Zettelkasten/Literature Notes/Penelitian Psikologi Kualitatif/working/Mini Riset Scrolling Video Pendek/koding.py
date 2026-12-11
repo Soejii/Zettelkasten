@@ -6,7 +6,7 @@ PARTICIPANTS = {
     },
     "P2": {
         "file": "verbatim W1 P2 - partisipan 2 (RR).md",
-        "prefix": "W1.P2.01nov26",
+        "prefix": "W1.P2.27okt26",
         "title": "Partisipan 2 (RR)",
     },
     "P3": {
@@ -21,7 +21,7 @@ PARTICIPANTS = {
     },
     "SO2": {
         "file": "verbatim W1 SO2 - significant other partisipan 2.md",
-        "prefix": "W1.SO2.01nov26",
+        "prefix": "W1.SO2.27okt26",
         "title": "Significant other Partisipan 2 (SO2)",
     },
 }

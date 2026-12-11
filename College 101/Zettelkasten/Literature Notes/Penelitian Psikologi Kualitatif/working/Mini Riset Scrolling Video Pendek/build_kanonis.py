@@ -12,6 +12,9 @@ intro = intro.replace("Gambaran itu akan bersumber", "Gambaran itu bersumber")
 start = proposal.index("## Daftar pustaka")
 end = proposal.index("## Lampiran")
 refs = [l for l in proposal[start + 1:end] if l.strip()]
+refs = [l.replace("*Proceedings of the ACM on Human-Computer Interaction, 8*(CSCW1), 1–46.", "*Proceedings of the ACM on Human-Computer Interaction, 8*(CSCW1), Article 122.") for l in refs]
+if not any("Article 122" in l for l in refs):
+    raise SystemExit("Hossain reference not updated")
 
 body = "\n\n".join([
     head,

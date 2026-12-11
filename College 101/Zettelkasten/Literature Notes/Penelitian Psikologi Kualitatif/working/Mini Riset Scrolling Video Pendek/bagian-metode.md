@@ -23,7 +23,7 @@ Setiap partisipan utama diminta mengajukan satu *significant other*, yaitu orang
 
 ### Lokasi penelitian
 
-Pengambilan data berlangsung di Kota Malang pada 27 Oktober dan 1 November 2026. Wawancara dilakukan secara tatap muka di kafe atau tempat lain yang disepakati bersama partisipan. Suasana yang santai diharapkan membuat partisipan lebih nyaman bercerita.
+Pengambilan data berlangsung di Kota Malang pada 27 Oktober 2026. Wawancara dilakukan secara tatap muka di kafe atau tempat lain yang disepakati bersama partisipan. Suasana yang santai diharapkan membuat partisipan lebih nyaman bercerita.
 
 ### Teknik pengumpulan data
 
