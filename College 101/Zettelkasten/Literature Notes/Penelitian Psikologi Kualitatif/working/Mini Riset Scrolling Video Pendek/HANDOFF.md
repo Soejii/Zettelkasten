@@ -15,7 +15,7 @@ Started 2026-12-11. Suji: "do it all yourself, tell me which decision you make a
 - Section drafts: `bagian-hasil.md` (done, 48 quotes verified).
 
 ## Analysis decisions
-- Inductive coding per transcript (Materi 8 PDF 8), then cross-case categorisation, then the concept map. This matches the course's Tahap 1 to 3 and IPA's idiographic-then-comparative order.
+- Inductive coding per transcript (Materi 8 PDF 8), then cross-case categorisation, then the concept map. This matches the course's Tahap 1 to 3. On 2026-12-11 Bu Mutia said only thematic analysis is graded, so the analysis is now framed as Braun & Clarke (2006) thematic analysis inside the hermeneutic phenomenology design; IPA and Eatough & Smith were removed.
 - 7 themes, 28 categories, ordered along the experience: pemicu, niat, kesadaran, melanjutkan, berhenti, sesudah, penilaian dan dampak.
 - Core finding: deadline distance and task load, not the intended break length, decide whether students keep going. Only RR holds a timed intention (Pomodoro). R measures the break by mood, and A sets no limit.
 - Each participant experiences continuation differently: R waits for mood, A is aware but carried along (habit), RR regrets it while justifying the rest.

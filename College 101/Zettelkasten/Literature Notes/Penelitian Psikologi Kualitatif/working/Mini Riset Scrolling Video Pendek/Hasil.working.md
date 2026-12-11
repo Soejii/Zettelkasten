@@ -11,7 +11,7 @@
 - Analisis induktif dari kata-kata partisipan (Materi 8 PDF 8). Model Tran et al. (2019) dan teori pendukung dipakai di Diskusi, bukan sebagai kategori yang dicari.
 - Tema disusun mengikuti urutan pengalaman (pemicu, niat, kesadaran, melanjutkan, berhenti, sesudah, penilaian) karena urutan itulah yang muncul dari kode dan sejajar dengan empat rumusan masalah.
 - Dampak (arahan asisten dosen) menjadi Tema 7 bersama penilaian partisipan, ditulis sebagai penuturan partisipan, bukan klaim sebab-akibat.
-- Kategori yang hanya didukung satu partisipan dipertahankan bila memperlihatkan variasi idiografis yang bermakna (prinsip IPA), dan disebut sebagai milik satu partisipan.
+- Kategori yang hanya didukung satu partisipan dipertahankan bila memperlihatkan variasi idiografis yang bermakna, dan disebut sebagai milik satu partisipan.
 - Data *significant other* hanya menguatkan atau membandingkan perilaku yang tampak.
 - Kutipan diverifikasi otomatis terhadap verbatim (`cek_kutipan.py`).
 

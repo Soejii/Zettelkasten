@@ -15,6 +15,8 @@ refs = [l for l in proposal[start + 1:end] if l.strip()]
 refs = [l.replace("*Proceedings of the ACM on Human-Computer Interaction, 8*(CSCW1), 1–46.", "*Proceedings of the ACM on Human-Computer Interaction, 8*(CSCW1), Article 122.") for l in refs]
 if not any("Article 122" in l for l in refs):
     raise SystemExit("Hossain reference not updated")
+BRAUN = "Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. *Qualitative Research in Psychology, 3*(2), 77–101. https://doi.org/10.1191/1478088706qp063oa"
+refs.insert(next(i for i, l in enumerate(refs) if l.startswith("Chiossi")), BRAUN)
 
 body = "\n\n".join([
     head,
