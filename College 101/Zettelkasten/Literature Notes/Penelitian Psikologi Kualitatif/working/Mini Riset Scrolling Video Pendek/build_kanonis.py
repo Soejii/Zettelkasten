@@ -33,11 +33,25 @@ for r in refs:
     (cited if hit else uncited).append(r)
 
 doc = body + "\n\n## Daftar pustaka\n\n" + "\n\n".join(cited) + "\n"
-(COURSE / "Mini Riset Scrolling Video Pendek.md").write_text(doc, encoding="utf-8")
-
 guide_start = proposal.index("### Lampiran 1. Pedoman wawancara")
 guide_end = next(i for i, l in enumerate(proposal) if l.startswith("### Lampiran 2"))
 guide = "\n".join(proposal[guide_start + 1:guide_end]).strip()
+GUIDE_EDITS = [
+    ("1. Memperkenalkan diri dan pengamat, mempersilakan partisipan", "1. Memperkenalkan diri, mempersilakan partisipan"),
+    (", termasuk demonstrasi *think-aloud* dan permintaan menunjukkan catatan waktu penggunaan aplikasi.", ", termasuk demonstrasi *think-aloud*."),
+    ("5. Meminta partisipan menyiapkan catatan pengalaman tiga hari dan ponselnya.", "5. Meminta partisipan menyiapkan ponselnya untuk demonstrasi."),
+    (" (Partisipan dapat melihat catatan pengalaman yang telah dibuatnya.)", ""),
+    ("1. Memperkenalkan diri dan pengamat, mempersilakan *significant other*", "1. Memperkenalkan diri, mempersilakan *significant other*"),
+]
+for old, new in GUIDE_EDITS:
+    if guide.count(old) != 1:
+        raise SystemExit(f"guide edit not found exactly once: {old}")
+    guide = guide.replace(old, new)
+for banned in ("catatan pengalaman", "pengamat,", "waktu penggunaan aplikasi"):
+    if banned in guide:
+        raise SystemExit(f"guide still mentions: {banned}")
+(COURSE / "Mini Riset Scrolling Video Pendek.md").write_text(doc, encoding="utf-8")
+
 (COURSE / "Lampiran Mini Riset" / "Panduan Wawancara.md").write_text("# Panduan Wawancara\n\n" + guide + "\n", encoding="utf-8")
 
 print("uncited references dropped:")

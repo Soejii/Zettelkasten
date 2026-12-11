@@ -23,7 +23,7 @@
   <text x="310" y="318" text-anchor="middle" font-size="13">Diukur dengan pengatur waktu</text>
   <text x="310" y="338" text-anchor="middle" font-size="13" font-weight="bold">(RR)</text>
   <rect x="465" y="294" width="270" height="56" rx="8" fill="#ffffff" stroke="#1f3a5f"/>
-  <text x="600" y="318" text-anchor="middle" font-size="13">Diukur dengan suasana hati</text>
+  <text x="600" y="318" text-anchor="middle" font-size="13">Batas longgar yang dirasakan</text>
   <text x="600" y="338" text-anchor="middle" font-size="13" font-weight="bold">(R)</text>
   <rect x="755" y="294" width="270" height="56" rx="8" fill="#ffffff" stroke="#1f3a5f"/>
   <text x="890" y="318" text-anchor="middle" font-size="13">Tanpa batas waktu</text>
@@ -40,9 +40,9 @@
   <text x="600" y="623" text-anchor="middle" font-size="14">Perasaan: sayang dan sedih (RR), biasa saja dan santai (R, A), panik bila tenggat dekat</text>
 
   <rect x="290" y="690" width="620" height="100" rx="12" fill="#fff3d6" stroke="#8a5a00" stroke-width="3"/>
-  <text x="600" y="725" text-anchor="middle" font-size="18" font-weight="bold" fill="#8a5a00">Penimbang utama: jarak tenggat dan beban tugas</text>
-  <text x="600" y="755" text-anchor="middle" font-size="14">Selama tenggat terasa jauh, melampaui jeda terasa aman</text>
-  <text x="600" y="777" text-anchor="middle" font-size="13" fill="#555">(R, RR, A, dikuatkan SO1)</text>
+  <text x="600" y="725" text-anchor="middle" font-size="18" font-weight="bold" fill="#8a5a00">Sering langsung berhenti, bila lanjut menimbang tugas</text>
+  <text x="600" y="755" text-anchor="middle" font-size="14">Jarak tenggat (R, A) dan bobot tugas (RR)</text>
+  <text x="600" y="777" text-anchor="middle" font-size="13" fill="#555">(tenggat dikuatkan SO1)</text>
 
   <rect x="60" y="840" width="500" height="180" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
   <text x="310" y="870" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 4. Tetap melanjutkan</text>
@@ -53,11 +53,11 @@
 
   <rect x="640" y="840" width="500" height="180" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
   <text x="890" y="870" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 5. Cara berhenti</text>
-  <text x="890" y="900" text-anchor="middle" font-size="14">Dorongan menonton habis, konten berulang</text>
+  <text x="890" y="900" text-anchor="middle" font-size="14">Dorongan habis, konten berulang (R, A)</text>
   <text x="890" y="926" text-anchor="middle" font-size="14">Teringat tujuan (RR)</text>
   <text x="890" y="952" text-anchor="middle" font-size="14">Menutup aplikasi, menyingkirkan ponsel (R, RR)</text>
   <text x="890" y="978" text-anchor="middle" font-size="14">Berpindah aplikasi lalu kembali (A)</text>
-  <text x="890" y="1004" text-anchor="middle" font-size="14" font-style="italic">Ditegur teman (SO1, SO2)</text>
+  <text x="890" y="1004" text-anchor="middle" font-size="14" font-style="italic">Ditegur atau diajak teman (SO1, SO2)</text>
 
   <rect x="640" y="1065" width="500" height="120" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
   <text x="890" y="1095" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 6. Sesudah berhenti</text>
@@ -67,7 +67,7 @@
 
   <rect x="150" y="1230" width="900" height="140" rx="12" fill="#e8f0fa" stroke="#1f3a5f" stroke-width="2"/>
   <text x="600" y="1260" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Tema 7. Menilai jeda dan dampaknya</text>
-  <text x="600" y="1290" text-anchor="middle" font-size="14">Bermakna bila ada yang dibawa keluar  •  Jeda yang tidak bermanfaat</text>
+  <text x="600" y="1290" text-anchor="middle" font-size="14">Terhubung dengan kehidupan di luar layar  •  Jeda yang tidak bermanfaat</text>
   <text x="600" y="1316" text-anchor="middle" font-size="14">Tugas tertunda dan materi terlewat (R, A, SO1)  •  Bacaan dan film panjang tak selesai (A)</text>
   <text x="600" y="1342" text-anchor="middle" font-size="14">Upaya berubah: jeda pendek (RR), menjauhkan ponsel (R), belum ada pengganti (A)</text>
 
@@ -83,8 +83,8 @@
     <path d="M60,930 L45,930 L45,465 L296,465"/>
   </g>
   <text x="170" y="455" font-size="13" fill="#1f3a5f" text-anchor="middle">kembali menggeser</text>
-  <text x="355" y="805" font-size="13" fill="#1f3a5f" text-anchor="end">tenggat jauh</text>
-  <text x="845" y="805" font-size="13" fill="#1f3a5f" text-anchor="start">tenggat dekat, konten habis, ditegur</text>
+  <text x="355" y="805" font-size="13" fill="#1f3a5f" text-anchor="end">tenggat jauh, tugas ringan</text>
+  <text x="845" y="805" font-size="13" fill="#1f3a5f" text-anchor="start">sadar, tenggat dekat, konten habis, ditegur</text>
 
   <g stroke="#8a5a00" stroke-width="2" fill="none" stroke-dasharray="8,6" marker-end="url(#b)">
     <path d="M1140,1125 L1175,1125 L1175,155 L1054,155"/>

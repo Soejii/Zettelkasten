@@ -48,3 +48,9 @@ Started 2026-12-11. Suji: "do it all yourself, tell me which decision you make a
 5. A is a UM student. UM was added to the Hasil and Metode (program sarjana dan sarjana terapan).
 6. The interviews being shorter than 60 minutes, and the leading questions, must NOT appear in the paper. All interview durations were removed (Tabel 1, Metode, Hasil, Diskusi limitations).
 - Suji said "go ham": external review dispatched on the CLAUDE.md default reviewer, codex deepseek-flash at high.
+
+## Review round 1 (2026-12-11)
+- Reviews: codex deepseek-flash high (`review-findings-codex.md`), then Suji asked for an Opus 5.5 medium subagent (`review-findings-opus.md`). Opus findings were verified against the transcripts and were stronger.
+- Suji: "delete [the diary] and go with the fixes". The diary, screen-time and observer lines were removed from `Panduan Wawancara.md`. Suji pasted three diary entries said to be from R, RR, A. They contradict the interviews (wrong week, RR "skripsi", A's limits and Reels), so they were NOT used. Never add them.
+- Fixed: R has a loose felt limit (.051, .115), not "no intention". Awareness often stops the break (.111, P3 .151). R and A weigh the deadline, RR weighs task load (.058). RR's breaks open by timer. Repeated content ends the session only for A. Meaningfulness is R and RR only. SO1 counter-evidence (.026 games/WA, .056 rarely told off) added. Prompted answers are reported as answers to prompts. "Memperluas Tran" softened. The conclusion now answers all four research questions. Metode got a niat definition, the theory role, actual consent wording, and softer reflexivity. K3.4 renumbered to K3.3. Map labels updated.
+- Still open for Suji: recruitment procedure, SO2 crowded setting with RR nearby (limitation?), the RR/SO2 interview date, R's age, the Hossain preprint vs published version.

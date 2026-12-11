@@ -8,11 +8,11 @@ Pedoman ini memandu secara umum jalannya wawancara. Urutan dan rumusan pertanyaa
 
 **Pembukaan (sebelum perekaman)**
 
-1. Memperkenalkan diri dan pengamat, mempersilakan partisipan memesan makanan dan minuman, lalu berbincang ringan untuk membangun suasana yang nyaman.
-2. Menjelaskan kembali tujuan dan jalannya wawancara, termasuk demonstrasi *think-aloud* dan permintaan menunjukkan catatan waktu penggunaan aplikasi.
+1. Memperkenalkan diri, mempersilakan partisipan memesan makanan dan minuman, lalu berbincang ringan untuk membangun suasana yang nyaman.
+2. Menjelaskan kembali tujuan dan jalannya wawancara, termasuk demonstrasi *think-aloud*.
 3. Memastikan lembar persetujuan keikutsertaan telah ditandatangani dan meminta izin untuk mulai merekam suara.
 4. Menyampaikan bahwa tidak ada jawaban yang benar atau salah, dan partisipan boleh tidak menjawab pertanyaan apa pun.
-5. Meminta partisipan menyiapkan catatan pengalaman tiga hari dan ponselnya.
+5. Meminta partisipan menyiapkan ponselnya untuk demonstrasi.
 
 **Tema 1. Profil partisipan**
 
@@ -30,7 +30,7 @@ Pertanyaan utama: **Dapatkah Anda menceritakan tentang diri Anda dan bagaimana b
 
 **Tema 2. Siklus penggunaan jangka pendek: pemicu memulai**
 
-Pertanyaan utama: **Dapatkah Anda menceritakan salah satu jeda belajar yang berlangsung lebih lama daripada yang Anda niatkan, mulai dari sebelum Anda membuka aplikasi?** (Partisipan dapat melihat catatan pengalaman yang telah dibuatnya.)
+Pertanyaan utama: **Dapatkah Anda menceritakan salah satu jeda belajar yang berlangsung lebih lama daripada yang Anda niatkan, mulai dari sebelum Anda membuka aplikasi?**
 
 | Sub tema | Pertanyaan pendalaman |
 |---|---|
@@ -121,7 +121,7 @@ Pertanyaan utama: **Sekarang saya ingin meminta Anda menunjukkan cara Anda biasa
 
 **Pembukaan (sebelum perekaman)**
 
-1. Memperkenalkan diri dan pengamat, mempersilakan *significant other* memesan makanan dan minuman, menjelaskan tujuan wawancara, dan memastikan lembar persetujuan telah ditandatangani.
+1. Memperkenalkan diri, mempersilakan *significant other* memesan makanan dan minuman, menjelaskan tujuan wawancara, dan memastikan lembar persetujuan telah ditandatangani.
 2. Menyampaikan bahwa pertanyaan hanya menyangkut kebiasaan yang pernah dilihat secara langsung, bukan perasaan atau pikiran partisipan utama.
 3. Meminta izin untuk mulai merekam suara.
 

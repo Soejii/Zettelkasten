@@ -15,9 +15,11 @@ Penelitian ini melibatkan tiga partisipan utama dan dua *significant other*. Par
 3. Pernah tetap melanjutkan *scrolling* setelah menyadari bahwa jeda belajar telah berlangsung lebih lama daripada yang diniatkan.
 4. Bersedia mengikuti wawancara.
 
+Niat jeda dalam kriteria ketiga tidak dibatasi pada lama waktu yang ditetapkan dengan angka. Niat itu juga mencakup batas yang hanya dirasakan, sehingga jeda dianggap melampaui niat ketika partisipan merasakan bahwa jedanya sudah berlangsung lebih lama daripada yang semestinya.
+
 Partisipan dipilih secara purposif sesuai kriteria tersebut. Dalam IPA, sampel dianjurkan kecil dan homogen agar setiap partisipan dapat ditelaah secara idiografis sebelum pengalaman mereka dibandingkan, dan jumlah partisipan umumnya berada pada kisaran yang kecil (Eatough & Smith, 2017). Ketiga partisipan berasal dari program studi Psikologi, Pendidikan Bahasa Inggris, dan Teknologi Rekayasa Sistem Elektronika, dengan angkatan 2023 sampai 2025. Karakteristik mereka diuraikan pada bagian Hasil.
 
-Setiap partisipan utama diminta mengajukan satu *significant other*, yaitu orang terdekat yang sering berinteraksi dengannya dan mengetahui kebiasaan belajar serta penggunaan video pendeknya. *Significant other* partisipan pertama adalah teman kuliah yang sering belajar bersama sejak semester pertama, sedangkan *significant other* partisipan kedua adalah teman satu unit kegiatan mahasiswa. *Significant other* partisipan ketiga belum dapat diwawancarai karena sedang tidak berada di Malang. Seluruh partisipan diberi penjelasan tentang tujuan penelitian, hak untuk menolak menjawab atau menghentikan wawancara, dan perekaman suara sebelum wawancara dimulai. Identitas partisipan disamarkan dengan inisial R, RR, dan A.
+Setiap partisipan utama diminta mengajukan satu *significant other*, yaitu orang terdekat yang sering berinteraksi dengannya dan mengetahui kebiasaan belajar serta penggunaan video pendeknya. *Significant other* partisipan pertama adalah teman kuliah yang sering belajar bersama sejak semester pertama, sedangkan *significant other* partisipan kedua adalah teman satu unit kegiatan mahasiswa. *Significant other* partisipan ketiga belum dapat diwawancarai karena sedang tidak berada di Malang. Sebelum wawancara, setiap partisipan dan *significant other* diberi penjelasan tentang tujuan wawancara, dimintai izin untuk merekam suara, dan dijamin kerahasiaan identitasnya. Identitas partisipan disamarkan dengan inisial R, RR, dan A.
 
 ### Lokasi penelitian
 
@@ -38,11 +40,11 @@ Data dikumpulkan melalui wawancara mendalam semiterstruktur dengan partisipan ut
 Analisis dilakukan melalui langkah berikut, yang sejalan dengan prinsip IPA untuk menelaah setiap partisipan secara idiografis sebelum membandingkan antarpartisipan (Eatough & Smith, 2017).
 
 1. Setiap transkrip dibaca berulang kali untuk memahami alur cerita partisipan.
-2. Pada tahap pengodean, ungkapan partisipan yang bermakna bagi pertanyaan penelitian diberi kode secara induktif, yaitu dengan label yang bersumber dari kata-kata partisipan sendiri, lalu dilengkapi interpretasi awal. Pengodean dilakukan per transkrip sebelum beralih ke transkrip berikutnya.
+2. Pada tahap pengodean, ungkapan partisipan yang bermakna bagi pertanyaan penelitian diberi kode secara induktif, yaitu dengan label yang sedapat mungkin bersumber dari kata-kata partisipan sendiri, lalu dilengkapi interpretasi awal. Pengodean dilakukan per transkrip sebelum beralih ke transkrip berikutnya.
 3. Pada tahap kategorisasi, kode dari seluruh partisipan dikelompokkan menurut kesamaan makna menjadi kategori, lalu kategori yang berkaitan dihimpun menjadi tema. Pola pada setiap kategori dinarasikan dari gabungan verbatim, kode, dan interpretasi awal, termasuk persamaan dan perbedaan antarpartisipan, serupa dengan perbandingan struktur tema pada Karhulahti et al. (2022).
 4. Pada tahap penyusunan struktur temuan, hubungan antartema ditentukan berdasarkan alur yang tampak dalam data dan digambarkan dalam peta konsep.
 
-Model Tran et al. (2019) dan teori pendukung tidak dipakai sebagai kategori yang harus ditemukan, tetapi baru dipakai pada tahap pembahasan untuk menafsirkan temuan. Data *significant other* dikode dengan cara yang sama, lalu dibandingkan dengan penuturan partisipan utama pada aspek perilaku yang dapat diamati. Perbandingan ini dipakai untuk keabsahan data dan tidak membentuk tema tersendiri tentang pengalaman batin partisipan. Hasil setiap tahap didokumentasikan dalam lampiran Output Tahap 1, Output Tahap 2, dan Peta Konsep.
+Model Tran et al. (2019) dan teori pendukung membentuk pedoman wawancara, tetapi tidak dipakai sebagai kode atau kategori yang harus ditemukan. Keduanya baru dipakai kembali pada tahap pembahasan untuk menafsirkan temuan. Data *significant other* dikode dengan cara yang sama, lalu dibandingkan dengan penuturan partisipan utama pada aspek perilaku yang dapat diamati. Perbandingan ini dipakai untuk keabsahan data dan tidak membentuk tema tersendiri tentang pengalaman batin partisipan. Hasil setiap tahap didokumentasikan dalam lampiran Output Tahap 1, Output Tahap 2, dan Peta Konsep.
 
 ### Keabsahan data
 
@@ -54,4 +56,4 @@ Transferabilitas menyangkut sejauh mana hasil penelitian dapat dialihkan ke kont
 
 Dependabilitas menyangkut konsistensi proses analisis dengan standar desain yang dipakai, sedangkan konfirmabilitas menyangkut netralitas, yaitu bahwa tafsiran berakar pada data dan bukan pada preferensi peneliti (Korstjens & Moser, 2018). Kedua kriteria ini dijaga melalui jejak audit (*audit trail*) berupa rekaman, transkrip verbatim berkode baris, dokumen pengodean, dokumen kategorisasi, dan peta konsep. Setiap kutipan dalam bagian Hasil disertai kode baris sehingga dapat ditelusuri ke transkripnya.
 
-Refleksivitas menuntut peneliti menyadari perannya dalam pengumpulan, analisis, dan penafsiran data, serta praduga yang dibawanya ke dalam penelitian (Korstjens & Moser, 2018). Dalam penelitian ini, refleksivitas dijalankan dengan memeriksa apakah suatu tafsiran lebih banyak bersumber dari dugaan peneliti daripada dari penuturan partisipan.
+Refleksivitas menuntut peneliti menyadari perannya dalam pengumpulan, analisis, dan penafsiran data, serta praduga yang dibawanya ke dalam penelitian (Korstjens & Moser, 2018). Dalam penelitian ini, peneliti berupaya menjaga refleksivitas dengan memeriksa kembali apakah suatu tafsiran lebih banyak bersumber dari dugaan peneliti daripada dari penuturan partisipan.

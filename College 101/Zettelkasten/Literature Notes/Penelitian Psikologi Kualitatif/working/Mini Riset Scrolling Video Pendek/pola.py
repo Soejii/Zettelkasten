@@ -6,8 +6,8 @@ PATTERNS = {
         "SO1 adalah teman kuliah R sejak semester pertama yang sering belajar bersama. SO2 mengenal RR dari unit kegiatan sejak awal 2026 dan jarang melihat RR belajar, sehingga pengamatannya lebih banyak berasal dari situasi berkumpul.",
     ],
     "K1.1": [
-        "Jeda tidak dimulai karena waktu istirahat tiba, tetapi karena partisipan merasa pikirannya sudah mentok: jenuh dan sampai batas (R), terlalu terstimulasi dan capek (RR), atau pusing, panas, dan malas (A).",
-        "Bagi A, tugas yang membosankan membuat jeda lebih sering dan lebih panjang. Jeda dengan demikian dialami sebagai jawaban atas kebuntuan, bukan sebagai bagian dari rencana belajar.",
+        "R dan A tidak memulai jeda karena waktu istirahat tiba, tetapi karena merasa pikirannya sudah mentok: jenuh dan sampai batas (R), atau pusing, panas, dan malas (A). Jeda RR dibuka oleh pengatur waktu, tetapi ia juga baru membuka ponsel ketika sudah terlalu terstimulasi dan capek.",
+        "Bagi A, tugas yang membosankan membuat jeda lebih sering dan lebih panjang. Bagi R dan A, jeda dialami sebagai jawaban atas kebuntuan, bukan sebagai bagian dari rencana belajar.",
     ],
     "K1.2": [
         "Selain kejenuhan, video pendek mengisi celah yang tidak dapat dipakai untuk tugas: menunggu bagian teman dalam tugas kelompok (R), menunggu unggahan kode selesai (A), atau waktu kosong di kelas, saat bangun tidur, dan menjelang tidur.",
@@ -16,7 +16,7 @@ PATTERNS = {
     ],
     "K1.3": [
         "Video pendek jarang menjadi pintu pertama. R dan RR membuka pesan lebih dahulu (WhatsApp, notifikasi, DM, streak), lalu masuk ke video pendek bila tidak ada yang perlu dibalas.",
-        "RR bahkan sudah memegang ponsel satu sampai dua menit sebelum pengatur waktunya berbunyi. A langsung masuk ke konten. Jalan masuk melalui pesan membuat awal jeda terasa seperti urusan kecil yang wajar.",
+        "RR bahkan sudah memegang ponsel satu sampai dua menit sebelum waktu jedanya tiba. A langsung masuk ke konten. Jalan masuk melalui pesan membuat awal jeda terasa seperti urusan kecil yang wajar.",
     ],
     "K1.4": [
         "Orang di sekitar dapat menarik perhatian ke ponsel atau justru menahannya. RR terbawa oleh teman yang sudah lebih dulu beristirahat dan merasa perlu menanggapi mereka. Diskusi kelompok menahan R dari ponsel, sedangkan kelas biasa tidak.",
@@ -27,8 +27,8 @@ PATTERNS = {
         "Akhir jeda pun disiapkan, dengan kembali memegang laptop satu sampai dua menit sebelum jeda berakhir.",
     ],
     "K2.2": [
-        "R dan A tidak membuka jeda dengan target menit. R menunggu suasana hatinya terkumpul kembali atau bagian teman selesai, sedangkan A menegaskan tidak pernah menetapkan lama istirahat.",
-        "SO1 juga tidak pernah mendengar R mengumumkan jeda, karena R langsung mengambil ponsel. Bagi kedua partisipan ini, jeda tidak dapat melampaui niat dalam arti menit karena niat durasinya memang tidak ada. Yang mereka sadari kemudian adalah rasa sudah terlalu lama.",
+        "R dan A tidak membuka jeda dengan target menit. R menunggu suasana hatinya terkumpul kembali atau bagian teman selesai, sedangkan A menegaskan tidak pernah menetapkan lama istirahat. Namun, R tetap merasakan batas: ia menyadari saat waktu istirahatnya sudah habis dan mengakui jedanya kadang lebih dari jam yang sudah ditentukan.",
+        "SO1 juga tidak pernah mendengar R mengumumkan jeda, karena R langsung mengambil ponsel. Niat R berupa batas longgar yang dirasakan, bukan diukur. A tidak memiliki batas sama sekali, sehingga yang ia sadari kemudian hanyalah rasa sudah terlalu lama.",
     ],
     "K2.3": [
         "Harapan dari jeda adalah menyegarkan pikiran (RR dan A) atau mengusir bosan dan mencari sesuatu yang menarik (R). Ketiganya memaknai video pendek sebagai hiburan.",
@@ -39,37 +39,38 @@ PATTERNS = {
         "Bagi RR, pengatur waktu yang tidak berbunyi berarti jeda dapat lewat tanpa terasa.",
     ],
     "K3.2": [
-        "Pada R dan A, kesadaran muncul sebagai perasaan sudah terlalu lama, lalu baru diperiksa ke jam atau layar. R menggambarkannya sebagai momen ketika ia berpikir sudah lama sekali menggeser. A menyadarinya setelah unggahan kodenya sudah lama selesai.",
-        "Jeda satu sesi dapat berlangsung setengah sampai satu jam, dan R mengakui bahwa jeda sebenarnya lebih panjang daripada perkiraannya. RR juga menyebut menggeser layar membuat waktu tidak terasa.",
+        "Pada R dan A, kesadaran muncul sebagai perasaan sudah terlalu lama, lalu baru diperiksa ke jam atau layar. R menggambarkannya sebagai momen ketika ia berpikir sudah lama sekali menggeser. A menyadarinya setelah unggahan kodenya sudah lama selesai. Kesadaran ini sering langsung diikuti penghentian, seperti pada R yang saat itu merasa harus berhenti.",
+        "R mengakui bahwa jeda sebenarnya kadang lebih panjang daripada yang ia perkirakan dan tentukan. Ketika pewawancara menawarkan perkiraan setengah sampai satu jam, R membenarkannya, dan A membenarkan perkiraan satu jam. RR juga menyebut menggeser layar membuat waktu tidak terasa.",
     ],
-    "K3.4": [
-        "Perasaan saat menyadari waktu berbeda tajam antarpartisipan dan bergantung pada tenggat. RR merasa sayang dan sedih karena waktu belajar terlewat, meskipun hanya satu menit.",
-        "R merasa biasa saja selama tenggat masih jauh, dan A merasa santai. A baru panik ketika tenggat tinggal beberapa jam. Kesadaran yang sama dapat terasa ringan atau berat menurut seberapa dekat tenggat.",
+    "K3.3": [
+        "Perasaan saat menyadari waktu berbeda tajam antarpartisipan. RR merasa sayang dan sedih karena waktu belajar terlewat, meskipun hanya satu menit. Ketika ditanya tentang tugas yang menunggu, ia merasa bingung harus mulai dari mana, lalu mengatasinya dengan menyusun prioritas.",
+        "R merasa biasa saja selama tenggat masih jauh, dan A memilih santai ketika ditanya perasaannya. A baru panik ketika tenggat tinggal beberapa jam. Bagi R dan A, kesadaran yang sama dapat terasa ringan atau berat menurut seberapa dekat tenggat.",
     ],
     "K4.1": [
-        "Penimbang yang paling konsisten pada ketiga partisipan adalah jarak tenggat dan sisa beban tugas, bukan lama jeda yang sudah lewat. R terus menggeser karena tenggat masih lama, jadi menurutnya tugas masih bisa dikerjakan nanti, atau karena tugasnya tinggal sedikit.",
-        "RR yang paling disiplin pun lebih longgar pada pengatur waktunya ketika tugas ringan atau hampir selesai. A tidak bisa terdistraksi hanya ketika tenggat tinggal sekitar lima jam, sementara skripsinya masih terasa santai. SO1 juga baru menegur R untuk kedua kalinya ketika tenggat mendekat.",
-        "Selama tenggat terasa jauh, melampaui waktu jeda dialami sebagai hal yang aman.",
+        "Ketika partisipan tetap melanjutkan setelah sadar, yang ditimbang adalah tugas yang menunggu, bukan lama jeda yang sudah lewat. R dan A menimbang jarak tenggat, sedangkan RR menimbang bobot tugas. R terus menggeser karena tenggat masih lama, jadi menurutnya tugas masih bisa dikerjakan nanti, atau karena tugasnya tinggal sedikit.",
+        "RR menimbang bobot tugasnya dan lebih longgar pada pengatur waktunya ketika tugas ringan atau hampir selesai. Seperti R, A menimbang tenggat. Ia tidak bisa terdistraksi hanya ketika tenggat tinggal sekitar lima jam, sementara skripsinya masih terasa santai. SO1 juga baru menegur R untuk kedua kalinya ketika tenggat mendekat.",
+        "Bagi R dan A, melampaui waktu jeda dialami sebagai hal yang aman selama tenggat terasa jauh.",
     ],
     "K4.2": [
         "Konten yang sedang tayang ikut menahan partisipan. Video yang menarik atau sesuai minat ditonton sampai habis (R dan RR). Bagi A, video yang terasa dekat dengan kehidupannya, kutipan kata-kata, dan kolom komentar membuat ia bertahan lama pada satu video.",
         "Demonstrasi A memperlihatkan pola ini secara langsung: membuka komentar untuk memahami video, membaca kutipan sampai habis, lalu menggeser yang tidak menarik. Emosinya juga berganti cepat, dari menangis karena video sedih menjadi tertawa karena video lucu.",
+        "Daya tarik juga dapat habis. Bagi RR, konten yang muncul berulang kali membuatnya menggeser ke video berikutnya, bukan menutup aplikasi.",
     ],
     "K4.3": [
         "Pada R, melanjutkan setelah sadar dibenarkan oleh kesiapan yang belum datang. Ia tahu waktu istirahatnya sudah habis, tetapi suasana hatinya belum terkumpul atau temannya belum selesai.",
         "Menjauhkan ponsel menjadi cara R mencegah jeda berlanjut, dan menunggu giliran dalam tugas kelompok menjadi alasan yang sah untuk tetap menggeser.",
     ],
     "K4.4": [
-        "A menuturkan bentuk kelanjutan yang paling sulit dijelaskan. Ia sadar saat membuka TikTok, mengakui membuka TikTok sudah menjadi kebiasaan, dan sadar ketika jedanya sudah lama, tetapi tidak tahu mengapa ia terus melanjutkan.",
-        "Ketika ditanya perasaannya, A tidak menemukan kata-kata. Hambatannya ia sebut dua: sulit mengendalikan diri dan tidak ada kegiatan lain yang sama menyenangkan. Kesadaran hadir, tetapi tidak menggerakkan perubahan.",
+        "A menuturkan bentuk kelanjutan yang paling sulit dijelaskan. Ia menegaskan sadar saat membuka TikTok dan sadar ketika jedanya sudah lama, tetapi tidak tahu mengapa ia terus melanjutkan. Ketika pewawancara menyebut perilakunya kebiasaan, A mengiyakan, lalu menegaskan bahwa ia tetap sadar.",
+        "Ketika ditanya apakah kesulitannya ada pada mengendalikan diri atau pada menemukan kegiatan lain, A menjawab keduanya. Kesadaran hadir, tetapi tidak menggerakkan perubahan.",
     ],
     "K4.5": [
         "RR mengalami kelanjutan dengan cara yang lain. Ketika terus menggeser setelah sadar, ia menyesal, merasa waktu terbuang, dan berpikir lebih baik langsung mengerjakan.",
         "Namun, ia tetap membenarkan jeda karena otak perlu istirahat. Penyesalan dan pembenaran hadir bersamaan.",
     ],
     "K5.1": [
-        "Berhenti sering terjadi bukan karena waktu habis, tetapi karena dorongan menonton sudah habis. R berhenti ketika keinginannya menggeser sudah hilang atau konten menarik sudah tidak ada. RR bosan ketika konten berulang. A berhenti ketika kutipan yang sama muncul terus, lalu baru melihat jam.",
-        "Kejenuhan pada konten menjadi isyarat berhenti yang lebih kuat daripada jam.",
+        "Berhenti sering terjadi bukan karena waktu habis, tetapi karena dorongan menonton sudah habis. R berhenti ketika keinginannya menggeser sudah hilang atau konten menarik sudah tidak ada. A berhenti ketika kutipan yang sama muncul terus, lalu baru melihat jam.",
+        "Bagi R dan A, kejenuhan pada konten dapat menjadi isyarat berhenti yang sama kuatnya dengan jam.",
     ],
     "K5.2": [
         "RR menuturkan isyarat berhenti dari dalam dirinya: bayangan beasiswa yang ingin ia raih. Ketika bayangan itu muncul di tengah menonton, ia segera pindah ke tugas meskipun mengakui menggeser itu enak.",
@@ -84,7 +85,7 @@ PATTERNS = {
         "Penghentian dialami sebagai perpindahan tempat menonton, bukan akhir dari jeda.",
     ],
     "K5.5": [
-        "Kedua significant other menuturkan isyarat berhenti yang hampir tidak disebut partisipan utama, yaitu teguran teman. SO1 menegur R ketika kebiasaannya menghambat tugas kelompok, dan R menurut tanpa melawan meskipun nanti terdistraksi lagi. SO2 melihat RR berhenti karena ditegur, topik obrolan menarik, atau ada yang mengalihkan perhatiannya, dan tidak ingat RR berhenti atas kemauan sendiri.",
+        "Kedua significant other menuturkan isyarat berhenti yang hampir tidak disebut partisipan utama, yaitu teguran atau ajakan teman. SO1 menegur R ketika kebiasaannya menghambat tugas kelompok, dan R menurut tanpa melawan meskipun nanti terdistraksi lagi. Namun, SO1 juga menuturkan bahwa R lebih sering menyadarinya sendiri dan jarang perlu ditegur berkali-kali. SO2 melihat RR berhenti karena ditegur, topik obrolan menarik, atau ada yang mengalihkan perhatiannya, dan tidak ingat RR berhenti atas kemauan sendiri.",
         "Perbedaan ini perlu dibaca dengan hati-hati karena SO2 mengamati RR dalam situasi berkumpul, bukan saat RR belajar dengan pengatur waktunya.",
     ],
     "K6.1": [
@@ -100,7 +101,7 @@ PATTERNS = {
         "Jeda karena itu lebih tepat dipahami sebagai rangkaian yang berulang daripada satu kejadian dengan awal dan akhir yang jelas.",
     ],
     "K7.1": [
-        "Jeda dinilai bermakna bila ada sesuatu yang dapat dibawa keluar: informasi baru (R), bahan obrolan dengan teman (RR), atau tren yang juga diikuti teman (A).",
+        "R dan RR menilai jeda bermakna bila ada sesuatu yang dapat dibawa keluar: informasi baru (R) atau bahan obrolan dengan teman (RR). A mengaitkan tontonannya dengan teman dan tren kekinian, tetapi tidak menilai apakah hal itu bermanfaat.",
         "Nilai itu tidak terletak pada hiburan semata, tetapi pada hubungan tontonan dengan kehidupan di luar layar.",
     ],
     "K7.2": [
@@ -109,7 +110,7 @@ PATTERNS = {
     ],
     "K7.3": [
         "R dan A sendiri mengaitkan kebiasaan ini dengan tugas yang tertunda, keteteran, hasil yang kurang maksimal, dan materi kelas yang tidak masuk. A juga merasa segar setelah jeda, tetapi justru tidak fokus lagi pada tugasnya.",
-        "SO1 menguatkan penuturan R. Menurut SO1, R tertinggal beberapa bab dibanding dirinya saat belajar bersama, sering bermain ponsel saat teman presentasi, dan bertanya soal tugas yang tidak ia simak. RR tidak menuturkan dampak serupa.",
+        "SO1 juga melihat R tertinggal beberapa bab dibanding dirinya saat belajar bersama, sering bermain ponsel saat teman presentasi, dan bertanya soal tugas yang tidak ia simak, meskipun menurut SO1 yang paling sering mengalihkan R adalah gim dan WhatsApp, bukan TikTok. RR tidak menuturkan dampak pada tugasnya.",
     ],
     "K7.4": [
         "A menuturkan dampak yang meluas ke luar jeda belajar. Novel yang ia beli untuk mengurangi waktu menggeser tidak selesai karena ia malas membaca, film panjang sering dijeda untuk menggeser lalu baru dilanjutkan besok atau tidak sama sekali, dan video yang terlalu panjang langsung ia lewati.",
