@@ -14,11 +14,11 @@
 
 | No. | Nama Anggota | NIM |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | Farrel Danendra | 260811661473 |
+| 2 | Priscila Ines Tira | 240811604611 |
+| 3 | Rachel Riatta Vanesia Manurung | 240811607644 |
+| 4 | Rafi Mahadika Sujianto | 240811606606 |
+| 5 | Rafi Yusuf Novianto | 240811610441 |
 
 ### 1. Latar Belakang dan Rasional
 
@@ -114,7 +114,7 @@ Modul terdiri atas empat sesi tatap muka dalam format kelompok. Sesi 1 sampai Se
 | 5 | Peta *technoference*: pasangan mencatat situasi nyata dan pemicunya | Lembar kerja | Lembar Kerja 1 | 25 menit |
 | 6 | Refleksi dan penutup | Refleksi | Kartu refleksi | 15 menit |
 
-Kartu situasi berisi kejadian sehari-hari, misalnya ponsel dibuka saat makan malam, notifikasi pekerjaan pada malam hari, menggulir media sosial sebelum tidur, atau pasangan menjawab pesan ketika sedang diajak berbicara. Satu set kartu yang sama digunakan untuk suami dan istri karena McDaniel dan Drouin (2019) tidak menemukan perbedaan antara laki-laki dan perempuan dalam kaitan *technoference* harian dengan kualitas hubungan.
+Kartu situasi berisi kejadian sehari-hari, misalnya ponsel dibuka saat makan malam, notifikasi pekerjaan pada malam hari, *scroll* media sosial sebelum tidur, atau pasangan menjawab pesan ketika sedang diajak berbicara. Satu set kartu yang sama digunakan untuk suami dan istri karena McDaniel dan Drouin (2019) tidak menemukan perbedaan antara laki-laki dan perempuan dalam kaitan *technoference* harian dengan kualitas hubungan.
 
 #### Sesi 2: Bicara tanpa Diam dan tanpa Menyerang
 
@@ -164,7 +164,7 @@ Panduan ini mengikuti urutan kegiatan dan alokasi waktu pada Rincian Sesi. Nomor
 2. Siapkan satu set kartu situasi untuk setiap pasangan, serta lembar kerja sesuai jumlah pengisi. Lembar Kerja 1, Lembar Kerja 3, dan Lembar Pemantauan dibutuhkan satu untuk setiap pasangan. Lembar Kerja 2 dibutuhkan satu untuk setiap orang.
 3. Siapkan kuesioner pra dan pasca serta formulir umpan balik (lihat bagian Evaluasi), daftar periksa *role-play*, lembar rekap capaian, dan daftar kontak peserta untuk mengirim pesan pengingat.
 4. Siapkan kartu refleksi kosong, yaitu kartu atau kertas kecil yang diisi oleh setiap orang tanpa menuliskan nama. Pertanyaan refleksi untuk setiap sesi tercantum pada Bahan Refleksi Diri di buku pegangan. Kartu refleksi dikumpulkan sebagai bahan evaluasi proses, sehingga isinya tidak perlu ditunjukkan kepada pasangan.
-5. Siapkan salindia (PPT) untuk setiap ceramah materi. Isi salindia diambil dari bagian Inti, Contoh, dan Ingat pada setiap materi di buku pegangan.
+5. Siapkan *slide* (PPT) untuk setiap ceramah materi. Isi *slide* diambil dari bagian Inti, Contoh, dan Ingat pada setiap materi di buku pegangan.
 6. Pada setiap sesi, tempatkan pasangan duduk berdampingan dan beri jarak antarpasangan agar latihan berpasangan tidak terdengar terlalu jelas oleh pasangan lain.
 
 #### Sesi 1: Mengenali *Technoference* dalam Hubungan Kami
@@ -623,7 +623,7 @@ Situasi berikut sering ditemui dalam keseharian pasangan.
 
 - Ponsel dibuka saat makan malam bersama.
 - Notifikasi pekerjaan dibalas pada malam hari.
-- Media sosial digulir sebelum tidur.
+- Media sosial di-*scroll* sebelum tidur.
 - Pesan dibalas ketika pasangan sedang mengajak bicara.
 
 **Ingat**
@@ -753,9 +753,9 @@ Kartu situasi dipakai dua kali. Pada Sesi 1, Anda berdua memilih kartu yang pali
 
 | No. | Situasi |
 |---|---|
-| 1 | Saat makan malam bersama, salah satu dari Anda membuka ponsel di meja dan mulai menggulir layar. |
+| 1 | Saat makan malam bersama, salah satu dari Anda membuka ponsel di meja dan mulai *scroll* layar. |
 | 2 | Pukul sepuluh malam, notifikasi pekerjaan masuk dan salah satu dari Anda langsung membalasnya. |
-| 3 | Menjelang tidur, salah satu dari Anda menggulir media sosial, sementara yang lain ingin mengobrol. |
+| 3 | Menjelang tidur, salah satu dari Anda *scroll* media sosial, sementara yang lain ingin mengobrol. |
 | 4 | Salah satu dari Anda sedang bercerita, sementara yang lain membalas pesan sambil sesekali mengangguk. |
 | 5 | Saat jalan-jalan berdua pada akhir pekan, salah satu dari Anda sibuk memotret dan mengunggahnya ke media sosial. |
 | 6 | Saat Anda berdua bersantai di teras pada sore hari, salah satu dari Anda asyik bermain gim di ponsel dan tidak menanggapi ajakan mengobrol. |
