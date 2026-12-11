@@ -66,7 +66,7 @@ Data dianalisis dengan *interpretative phenomenological analysis* (IPA). IPA ber
 
 ### Karakteristik partisipan dan cara merekrut
 
-Penelitian ini melibatkan tiga partisipan utama dan dua *significant other*. Partisipan utama adalah mahasiswa aktif program sarjana yang memenuhi kriteria berikut.
+Penelitian ini melibatkan tiga partisipan utama dan dua *significant other*. Partisipan utama adalah mahasiswa aktif program sarjana dan sarjana terapan Universitas Negeri Malang yang memenuhi kriteria berikut.
 
 1. Berusia minimal 18 tahun.
 2. Menggunakan TikTok atau Instagram Reels saat jeda belajar atau jeda mengerjakan tugas. Penggunaan kedua platform sekaligus tidak disyaratkan.
@@ -85,11 +85,11 @@ Pengambilan data berlangsung di Kota Malang pada 27 Oktober dan 1 November 2026.
 
 Data dikumpulkan melalui wawancara mendalam semiterstruktur dengan partisipan utama, demonstrasi *think-aloud*, dan wawancara dengan *significant other*.
 
-**Wawancara mendalam.** Pedoman wawancara disusun mengikuti empat rumusan masalah, yaitu awal jeda dan niat yang menyertainya, munculnya kesadaran bahwa jeda melampaui niat, pertimbangan untuk tetap melanjutkan, serta cara berhenti dan apa yang dilakukan sesudahnya. Aspek-aspek dari model Tran et al. (2019) dan ketiga teori pendukung diterjemahkan menjadi pertanyaan terbuka, sedangkan cerita partisipan menentukan urutan dan kedalaman wawancara. Wawancara dengan partisipan utama berlangsung 24 sampai 38 menit, direkam dengan izin partisipan, dan ditranskripsi secara verbatim. Setiap baris transkrip diberi kode yang memuat sesi wawancara, partisipan, tanggal, dan nomor baris, misalnya W1.P1.27okt26.051.
+**Wawancara mendalam.** Pedoman wawancara disusun mengikuti empat rumusan masalah, yaitu awal jeda dan niat yang menyertainya, munculnya kesadaran bahwa jeda melampaui niat, pertimbangan untuk tetap melanjutkan, serta cara berhenti dan apa yang dilakukan sesudahnya. Aspek-aspek dari model Tran et al. (2019) dan ketiga teori pendukung diterjemahkan menjadi pertanyaan terbuka, sedangkan cerita partisipan menentukan urutan dan kedalaman wawancara. Wawancara dengan partisipan utama direkam dengan izin partisipan, lalu ditranskripsi secara verbatim. Setiap baris transkrip diberi kode yang memuat sesi wawancara, partisipan, tanggal, dan nomor baris, misalnya W1.P1.27okt26.051.
 
 **Demonstrasi *think-aloud*.** Di tengah wawancara, partisipan diminta memperagakan cara mereka biasanya menggunakan TikTok atau Instagram Reels saat jeda belajar pada ponselnya sendiri sambil menuturkan apa yang mereka pikirkan. Prosedur ini mengadaptasi demonstrasi penggunaan ponsel dengan teknik *think-aloud* pada Tran et al. (2019). Demonstrasi dilakukan oleh partisipan pertama dan ketiga. Layar ponsel tidak direkam, dan tuturan selama demonstrasi ditafsirkan dengan mempertimbangkan bahwa demonstrasi tersebut bukan jeda yang sebenarnya.
 
-**Wawancara dengan *significant other*.** Wawancara semiterstruktur yang lebih singkat, sekitar 12 sampai 18 menit, dilakukan dengan setiap *significant other* tentang kebiasaan jeda belajar partisipan utama yang mereka amati, termasuk berapa lama jeda biasanya berlangsung dan bagaimana partisipan biasanya berhenti atau melanjutkan *scrolling*. Karena *significant other* hanya dapat mengamati perilaku yang tampak, wawancara ini tidak menanyakan apa yang dirasakan atau dipikirkan partisipan utama.
+**Wawancara dengan *significant other*.** Wawancara semiterstruktur yang lebih singkat dilakukan dengan setiap *significant other* tentang kebiasaan jeda belajar partisipan utama yang mereka amati, termasuk berapa lama jeda biasanya berlangsung dan bagaimana partisipan biasanya berhenti atau melanjutkan *scrolling*. Karena *significant other* hanya dapat mengamati perilaku yang tampak, wawancara ini tidak menanyakan apa yang dirasakan atau dipikirkan partisipan utama.
 
 ### Teknik analisis data
 
@@ -112,13 +112,13 @@ Transferabilitas menyangkut sejauh mana hasil penelitian dapat dialihkan ke kont
 
 Dependabilitas menyangkut konsistensi proses analisis dengan standar desain yang dipakai, sedangkan konfirmabilitas menyangkut netralitas, yaitu bahwa tafsiran berakar pada data dan bukan pada preferensi peneliti (Korstjens & Moser, 2018). Kedua kriteria ini dijaga melalui jejak audit (*audit trail*) berupa rekaman, transkrip verbatim berkode baris, dokumen pengodean, dokumen kategorisasi, dan peta konsep. Setiap kutipan dalam bagian Hasil disertai kode baris sehingga dapat ditelusuri ke transkripnya.
 
-Refleksivitas menuntut peneliti menyadari perannya dalam pengumpulan, analisis, dan penafsiran data, serta praduga yang dibawanya ke dalam penelitian (Korstjens & Moser, 2018). Dalam penelitian ini, refleksivitas dijalankan dengan memeriksa apakah suatu tafsiran lebih banyak bersumber dari dugaan peneliti, termasuk dugaan yang terbawa dalam pertanyaan wawancara, daripada dari penuturan partisipan.
+Refleksivitas menuntut peneliti menyadari perannya dalam pengumpulan, analisis, dan penafsiran data, serta praduga yang dibawanya ke dalam penelitian (Korstjens & Moser, 2018). Dalam penelitian ini, refleksivitas dijalankan dengan memeriksa apakah suatu tafsiran lebih banyak bersumber dari dugaan peneliti daripada dari penuturan partisipan.
 
 ## Hasil
 
 ### Gambaran umum partisipan
 
-Tiga mahasiswa menjadi partisipan utama, dan dua di antaranya didampingi oleh seorang *significant other*. Ketiga partisipan berasal dari program studi dan angkatan yang berbeda, sehingga situasi belajar mereka juga berbeda. Tabel 1 merangkum karakteristik mereka.
+Tiga mahasiswa Universitas Negeri Malang menjadi partisipan utama, dan dua di antaranya didampingi oleh seorang *significant other*. Ketiga partisipan berasal dari program studi dan angkatan yang berbeda, sehingga situasi belajar mereka juga berbeda. Tabel 1 merangkum karakteristik mereka.
 
 **Tabel 1**
 
@@ -126,11 +126,11 @@ Tiga mahasiswa menjadi partisipan utama, dan dua di antaranya didampingi oleh se
 
 | Partisipan | Program studi dan angkatan | Usia | Platform utama | Situasi belajar | *Significant other* | Wawancara |
 |---|---|---|---|---|---|---|
-| R (P1) | Psikologi, 2024 | Tidak disebutkan | TikTok dan Instagram | Di kos atau kafe, sering bersama teman dan dalam tugas kelompok | SO1, teman kuliah sejak semester pertama | 27 Oktober 2026, 24 menit |
-| RR (P2) | Pendidikan Bahasa Inggris, 2025 | 20 tahun | TikTok dan Instagram Reels | Di kafe atau di kos mulai pukul 21.00, dengan teknik Pomodoro, aktif di unit kegiatan paduan suara | SO2, teman satu unit kegiatan sejak awal 2026 | 1 November 2026, 38 menit |
-| A (P3) | Teknologi Rekayasa Sistem Elektronika, 2023 | 21 tahun | TikTok | Di kos pada malam hari, banyak mengoding, sedang mengerjakan skripsi | Belum diwawancarai | 27 Oktober 2026, 34 menit |
+| R (P1) | Psikologi, 2024 | Tidak disebutkan | TikTok dan Instagram | Di kos atau kafe, sering bersama teman dan dalam tugas kelompok | SO1, teman kuliah sejak semester pertama | 27 Oktober 2026 |
+| RR (P2) | Pendidikan Bahasa Inggris, 2025 | 20 tahun | TikTok dan Instagram Reels | Di kafe atau di kos mulai pukul 21.00, dengan teknik Pomodoro, aktif di unit kegiatan paduan suara | SO2, teman satu unit kegiatan sejak awal 2026 | 1 November 2026 |
+| A (P3) | Teknologi Rekayasa Sistem Elektronika, 2023 | 21 tahun | TikTok | Di kos pada malam hari, banyak mengoding, sedang mengerjakan skripsi | Belum diwawancarai | 27 Oktober 2026 |
 
-R belajar pada malam hari dan biasanya beristirahat setelah menyelesaikan satu tugas. RR membatasi waktu belajarnya dengan jam yang jelas, misalnya pukul 21.00 sampai 24.00, dan memakai pengatur waktu di laptop. A hanya belajar ketika ada tugas atau menjelang ujian, dan pada semester akhir ini kuliahnya tinggal tiga hari seminggu. Wawancara SO1 berlangsung sekitar 18 menit dan wawancara SO2 sekitar 12 menit. SO1 sering belajar bersama R, sedangkan SO2 lebih banyak bertemu RR dalam kegiatan unit dan makan bersama, sehingga pengamatan SO2 tentang kebiasaan belajar RR terbatas.
+R belajar pada malam hari dan biasanya beristirahat setelah menyelesaikan satu tugas. RR membatasi waktu belajarnya dengan jam yang jelas, misalnya pukul 21.00 sampai 24.00, dan memakai pengatur waktu di laptop. A hanya belajar ketika ada tugas atau menjelang ujian, dan pada semester akhir ini kuliahnya tinggal tiga hari seminggu. SO1 sering belajar bersama R, sedangkan SO2 lebih banyak bertemu RR dalam kegiatan unit dan makan bersama, sehingga pengamatan SO2 tentang kebiasaan belajar RR terbatas.
 
 ### Peta konsep utama
 
@@ -256,7 +256,7 @@ R dan A menuturkan dampak berupa tugas yang tertunda dan dikerjakan mendekati te
 
 Secara teoretis, penelitian ini memperluas model Tran et al. (2019) dalam dua hal. Pertama, kesadaran akan waktu tidak selalu mengakhiri sesi, karena dalam jeda belajar kesadaran itu ditimbang terhadap tenggat. Kedua, kelanjutan setelah sadar dialami dalam bentuk yang berbeda, yaitu sebagai kebiasaan yang terus berjalan, sebagai keputusan yang dibenarkan, dan sebagai kompromi yang disesali. Secara praktis, mahasiswa dan konselor di perguruan tinggi dapat memperhatikan dua hal. Pertama, jeda yang diberi batas waktu tampak lebih mudah diakhiri daripada jeda yang dibuka oleh kebosanan atau pesan masuk, sejalan dengan Hossain et al. (2024). Kedua, alasan "tenggat masih lama" perlu dikenali sebagai saat jeda mulai memanjang. Bagi mahasiswa seperti A, pendampingan juga perlu membantu menemukan kegiatan pengganti yang sama menyenangkan, karena menurut A hambatan utamanya ada di situ.
 
-Penelitian ini memiliki sejumlah keterbatasan. Partisipan hanya tiga orang dari program studi dan tahap studi yang berbeda, sehingga sampel tidak sehomogen yang dianjurkan dalam IPA (Eatough & Smith, 2017). Wawancara berlangsung 24 sampai 38 menit, lebih singkat daripada rencana minimal 60 menit, dan beberapa pertanyaan diajukan dalam bentuk tertutup atau sudah memuat dugaan pewawancara, sehingga sebagian jawaban singkat perlu ditafsirkan dengan hati-hati. *Significant other* partisipan ketiga belum diwawancarai, dan SO2 lebih banyak mengamati RR dalam situasi berkumpul daripada saat belajar, sehingga triangulasi sumber terbatas. Seluruh data juga berupa penuturan dan pengamatan, bukan catatan penggunaan yang terekam. Penelitian selanjutnya dapat melibatkan partisipan yang lebih homogen, misalnya dari satu angkatan, melakukan wawancara yang lebih panjang atau berulang, dan membedakan sejak awal mahasiswa yang menjadwalkan jedanya dari mahasiswa yang tidak.
+Penelitian ini memiliki sejumlah keterbatasan. Partisipan hanya tiga orang dari program studi dan tahap studi yang berbeda, sehingga sampel tidak sehomogen yang dianjurkan dalam IPA (Eatough & Smith, 2017). *Significant other* partisipan ketiga belum diwawancarai, dan SO2 lebih banyak mengamati RR dalam situasi berkumpul daripada saat belajar, sehingga triangulasi sumber terbatas. Seluruh data juga berupa penuturan dan pengamatan, bukan catatan penggunaan yang terekam. Penelitian selanjutnya dapat melibatkan partisipan yang lebih homogen, misalnya dari satu angkatan, melakukan wawancara berulang, dan membedakan sejak awal mahasiswa yang menjadwalkan jedanya dari mahasiswa yang tidak.
 
 Sebagai simpulan, pengalaman melanjutkan atau menghentikan *scrolling* saat jeda belajar pada ketiga partisipan tidak terutama ditentukan oleh lama jeda yang direncanakan, tetapi oleh seberapa dekat tenggat terasa. Kesadaran bahwa waktu telah lewat dapat muncul tanpa menghentikan jeda, dan kelanjutan sesudahnya dialami sebagai kebiasaan, pilihan, atau kompromi yang berbeda pada setiap mahasiswa.
 

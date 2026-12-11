@@ -2,7 +2,7 @@
 
 ### Gambaran umum partisipan
 
-Tiga mahasiswa menjadi partisipan utama, dan dua di antaranya didampingi oleh seorang *significant other*. Ketiga partisipan berasal dari program studi dan angkatan yang berbeda, sehingga situasi belajar mereka juga berbeda. Tabel 1 merangkum karakteristik mereka.
+Tiga mahasiswa Universitas Negeri Malang menjadi partisipan utama, dan dua di antaranya didampingi oleh seorang *significant other*. Ketiga partisipan berasal dari program studi dan angkatan yang berbeda, sehingga situasi belajar mereka juga berbeda. Tabel 1 merangkum karakteristik mereka.
 
 **Tabel 1**
 
@@ -10,11 +10,11 @@ Tiga mahasiswa menjadi partisipan utama, dan dua di antaranya didampingi oleh se
 
 | Partisipan | Program studi dan angkatan | Usia | Platform utama | Situasi belajar | *Significant other* | Wawancara |
 |---|---|---|---|---|---|---|
-| R (P1) | Psikologi, 2024 | Tidak disebutkan | TikTok dan Instagram | Di kos atau kafe, sering bersama teman dan dalam tugas kelompok | SO1, teman kuliah sejak semester pertama | 27 Oktober 2026, 24 menit |
-| RR (P2) | Pendidikan Bahasa Inggris, 2025 | 20 tahun | TikTok dan Instagram Reels | Di kafe atau di kos mulai pukul 21.00, dengan teknik Pomodoro, aktif di unit kegiatan paduan suara | SO2, teman satu unit kegiatan sejak awal 2026 | 1 November 2026, 38 menit |
-| A (P3) | Teknologi Rekayasa Sistem Elektronika, 2023 | 21 tahun | TikTok | Di kos pada malam hari, banyak mengoding, sedang mengerjakan skripsi | Belum diwawancarai | 27 Oktober 2026, 34 menit |
+| R (P1) | Psikologi, 2024 | Tidak disebutkan | TikTok dan Instagram | Di kos atau kafe, sering bersama teman dan dalam tugas kelompok | SO1, teman kuliah sejak semester pertama | 27 Oktober 2026 |
+| RR (P2) | Pendidikan Bahasa Inggris, 2025 | 20 tahun | TikTok dan Instagram Reels | Di kafe atau di kos mulai pukul 21.00, dengan teknik Pomodoro, aktif di unit kegiatan paduan suara | SO2, teman satu unit kegiatan sejak awal 2026 | 1 November 2026 |
+| A (P3) | Teknologi Rekayasa Sistem Elektronika, 2023 | 21 tahun | TikTok | Di kos pada malam hari, banyak mengoding, sedang mengerjakan skripsi | Belum diwawancarai | 27 Oktober 2026 |
 
-R belajar pada malam hari dan biasanya beristirahat setelah menyelesaikan satu tugas. RR membatasi waktu belajarnya dengan jam yang jelas, misalnya pukul 21.00 sampai 24.00, dan memakai pengatur waktu di laptop. A hanya belajar ketika ada tugas atau menjelang ujian, dan pada semester akhir ini kuliahnya tinggal tiga hari seminggu. Wawancara SO1 berlangsung sekitar 18 menit dan wawancara SO2 sekitar 12 menit. SO1 sering belajar bersama R, sedangkan SO2 lebih banyak bertemu RR dalam kegiatan unit dan makan bersama, sehingga pengamatan SO2 tentang kebiasaan belajar RR terbatas.
+R belajar pada malam hari dan biasanya beristirahat setelah menyelesaikan satu tugas. RR membatasi waktu belajarnya dengan jam yang jelas, misalnya pukul 21.00 sampai 24.00, dan memakai pengatur waktu di laptop. A hanya belajar ketika ada tugas atau menjelang ujian, dan pada semester akhir ini kuliahnya tinggal tiga hari seminggu. SO1 sering belajar bersama R, sedangkan SO2 lebih banyak bertemu RR dalam kegiatan unit dan makan bersama, sehingga pengamatan SO2 tentang kebiasaan belajar RR terbatas.
 
 ### Peta konsep utama
 

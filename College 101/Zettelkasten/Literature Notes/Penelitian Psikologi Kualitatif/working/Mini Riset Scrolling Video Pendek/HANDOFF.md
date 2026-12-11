@@ -39,3 +39,12 @@ Started 2026-12-11. Suji: "do it all yourself, tell me which decision you make a
 - Metode removed the diary, observation, screen-time records, member checking and second-coder claims, pending Suji's answers. Parry et al. (2021) dropped from the references (cited only for screen time).
 - Audit passed: 0 semicolons, 0 em dashes, 25 references reconciled both ways, abstracts 195 and 184 words, every quote verified.
 - Not done: external review of the assembled article, Word export (needs the UAS template from Suji), peer assessment form, recordings appendix (audio files are Suji's).
+
+## Suji's answers (2026-12-11)
+1. No 3-day diary was done (the proposal had promised one). The observation notes and screen-time records were not done either. The paper stays without them.
+2. SO3 was not interviewed. The paper says so.
+3. No member checking yet. Left out of the paper.
+4. A group member will review the codes. Add a second-coder sentence to the Metode only once that has actually happened.
+5. A is a UM student. UM was added to the Hasil and Metode (program sarjana dan sarjana terapan).
+6. The interviews being shorter than 60 minutes, and the leading questions, must NOT appear in the paper. All interview durations were removed (Tabel 1, Metode, Hasil, Diskusi limitations).
+- Suji said "go ham": external review dispatched on the CLAUDE.md default reviewer, codex deepseek-flash at high.
