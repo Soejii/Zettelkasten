@@ -23,6 +23,7 @@ body = "\n\n".join([
     (HERE / "bagian-metode.md").read_text(encoding="utf-8").strip(),
     (HERE / "bagian-hasil.md").read_text(encoding="utf-8").strip(),
     (HERE / "bagian-diskusi.md").read_text(encoding="utf-8").strip(),
+    (HERE / "bagian-penutup.md").read_text(encoding="utf-8").strip(),
 ])
 
 cited, uncited = [], []
